@@ -1,0 +1,139 @@
+{
+  "provider": "ambientCG",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://docs.ambientcg.com/license/",
+  "assets": [
+    {
+      "id": "Fabric080",
+      "file": "Fabric080_1K-JPG.zip",
+      "bytes": 4902996,
+      "sha256": "da9abb243db64d405f9e8044fe999bce77df421ee060d89006092ca1711cf3c8",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Fabric080",
+      "download": "https://ambientcg.com/get?file=Fabric080_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Fabric083",
+      "file": "Fabric083_1K-JPG.zip",
+      "bytes": 8064054,
+      "sha256": "ba787bb3b1808765b542aec11a950fc105bb72281c64f81eec43ddfdfccc4f8f",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Fabric083",
+      "download": "https://ambientcg.com/get?file=Fabric083_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Leather005",
+      "file": "Leather005_1K-JPG.zip",
+      "bytes": 7549784,
+      "sha256": "dc4fd89ed1118c0bb930776423991cf0949d7d370c30309d2fa7f88a6055ccb5",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Leather005",
+      "download": "https://ambientcg.com/get?file=Leather005_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Leather039",
+      "file": "Leather039_1K-JPG.zip",
+      "bytes": 7783448,
+      "sha256": "c59bdb7bfb40185cd2f0db6201124771e92cb0994be9d1382eb94175ac99f632",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Leather039",
+      "download": "https://ambientcg.com/get?file=Leather039_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Wood006",
+      "file": "Wood006_1K-JPG.zip",
+      "bytes": 5611312,
+      "sha256": "bcf00048f1b3f47bb171d4f5d5f7bf1b014c61834731848fb57e0453475f9920",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Wood006",
+      "download": "https://ambientcg.com/get?file=Wood006_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Bricks001",
+      "file": "Bricks001_1K-JPG.zip",
+      "bytes": 5019484,
+      "sha256": "d4e4109f305b7d1094e1c18b2f7f6a3468c62477de915ff66975fd0155b6873c",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Bricks001",
+      "download": "https://ambientcg.com/get?file=Bricks001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Concrete001",
+      "file": "Concrete001_1K-JPG.zip",
+      "bytes": 4555947,
+      "sha256": "3d5e2b03b31865d6f277ff03e313c96d747d2c67602e96d88bb9cd6d7740f7db",
+      "archiveMembers": 9,
+      "source": "https://ambientcg.com/view?id=Concrete001",
+      "download": "https://ambientcg.com/get?file=Concrete001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Ground001",
+      "file": "Ground001_1K-JPG.zip",
+      "bytes": 6235206,
+      "sha256": "2c675ed66ac9cea6ce86a5bad5d5ef70a1565a0a65f6c4e0cece01ce496c468a",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Ground001",
+      "download": "https://ambientcg.com/get?file=Ground001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Grass001",
+      "file": "Grass001_1K-JPG.zip",
+      "bytes": 10710313,
+      "sha256": "902f447a64171c8099589642d5bf2d1d6e52c40e94d957eb78eae722084b0cfb",
+      "archiveMembers": 11,
+      "source": "https://ambientcg.com/view?id=Grass001",
+      "download": "https://ambientcg.com/get?file=Grass001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Metal001",
+      "file": "Metal001_1K-JPG.zip",
+      "bytes": 4715830,
+      "sha256": "3b2fa45ea9fd3b8d2c80656b12a8de4e3e45753952a9b9b5948f09bd3dd5a270",
+      "archiveMembers": 11,
+      "source": "https://ambientcg.com/view?id=Metal001",
+      "download": "https://ambientcg.com/get?file=Metal001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Marble001",
+      "file": "Marble001_1K-JPG.zip",
+      "bytes": 5861258,
+      "sha256": "76468a81047917a4f4d6c8c789c828e6e39c8a4e9b71e904787d79752e0fa34e",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Marble001",
+      "download": "https://ambientcg.com/get?file=Marble001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Rock001",
+      "file": "Rock001_1K-JPG.zip",
+      "bytes": 5884025,
+      "sha256": "9cfbfd3ebc97ddfa281dc209c584472c81da8d675173590382a165728e16d6da",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Rock001",
+      "download": "https://ambientcg.com/get?file=Rock001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    }
+  ]
+}

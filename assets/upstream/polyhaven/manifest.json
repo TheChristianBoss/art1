@@ -1,0 +1,325 @@
+{
+  "provider": "Poly Haven",
+  "credit": "Assets from Poly Haven",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://polyhaven.com/license",
+  "apiTerms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+  "assets": [
+    {
+      "id": "poly_haven_studio",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/poly_haven_studio",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "poly_haven_studio_1k.hdr",
+          "bytes": 1682195,
+          "sha256": "dfc8505761018d644997a803f332339328af2b53e82023fb3bec37cefdf43b83",
+          "providerMD5": "a1065f613cb6e0388d82a99dcee23d3b",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/poly_haven_studio_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "story_studio_01",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/story_studio_01",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "story_studio_01_1k.hdr",
+          "bytes": 1390936,
+          "sha256": "79dd23a397bd35d80b56a781d80c500cadeb6b0d7e4018961251c6031de14a1c",
+          "providerMD5": "5a394655c900cba32054230679d77814",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/story_studio_01_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "story_studio_05",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/story_studio_05",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "story_studio_05_1k.hdr",
+          "bytes": 1377985,
+          "sha256": "9f2438169705859ed17dea999778878e9688e184c078f53ef4add950d58a2ab7",
+          "providerMD5": "1bacfac9b161d5c3ce08eea380299fe9",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/story_studio_05_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "studio_garden",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/studio_garden",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "studio_garden_1k.hdr",
+          "bytes": 1852715,
+          "sha256": "98a54e535dcae3f4a4859b151432ae17eacfd0f14412439717acdabf86fa0f8b",
+          "providerMD5": "c0d116ecccca1eea60ae3946d5e8af52",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_garden_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "sunset_forest",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/sunset_forest",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "sunset_forest_1k.hdr",
+          "bytes": 1843297,
+          "sha256": "189502addad02ba43449b895de66bcdf115e7150536d9150d9a7ba05e1d15b11",
+          "providerMD5": "3bcad1eb36180f203d0bb644a3a682ed",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/sunset_forest_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "hochsal_forest",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/hochsal_forest",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "hochsal_forest_1k.hdr",
+          "bytes": 1777723,
+          "sha256": "854c1c63b8b7822c6cc32c75580f2dc9ed3fdbfe8ca28be3bd02ce8a56c4a861",
+          "providerMD5": "3baf55b349880ed2c6acc97819b13c6a",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/hochsal_forest_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "misty_pines",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/misty_pines",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "misty_pines_1k.hdr",
+          "bytes": 1798128,
+          "sha256": "08498ace1298518032d26899d42b1fb405ffebb9ee8c447642922001de5a1808",
+          "providerMD5": "5bd07b8385458b8421dd581b02afad61",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/misty_pines_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "wooden_studio_12",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/wooden_studio_12",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "wooden_studio_12_1k.hdr",
+          "bytes": 1585020,
+          "sha256": "07548fb85e055517c09b5bc78614649b56ed7a37847a38600dab00be0b280530",
+          "providerMD5": "2d2bc0d3a64204d2f22a141a7bdf3ed8",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/wooden_studio_12_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "painted_wooden_chair_01",
+      "category": "models",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/painted_wooden_chair_01",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "painted_wooden_chair_01_1k.gltf",
+          "bytes": 2785,
+          "sha256": "34f55ebe1851b89c045dc62d4461c848de3b93c0668e752a2b5f6cbed2d91a5e",
+          "providerMD5": "28e739db9799cdadf820ead2b486d463",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_chair_01/painted_wooden_chair_01_1k.gltf"
+        },
+        {
+          "path": "textures/painted_wooden_chair_01_diff_1k.jpg",
+          "bytes": 168040,
+          "sha256": "de67d1f8a0318616a7ee769cbe5c513301c2b25056542d011bb4359498f9e25d",
+          "providerMD5": "94c34f4a211eec5bd30017564e09be4c",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_diff_1k.jpg"
+        },
+        {
+          "path": "textures/painted_wooden_chair_01_nor_gl_1k.jpg",
+          "bytes": 140110,
+          "sha256": "27301c3ac6a7daf9e0ba418ec85feaa44cc898e61d048211bca57133f22e1807",
+          "providerMD5": "5150e3034d2f69b0d7f0576955e51e3e",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_nor_gl_1k.jpg"
+        },
+        {
+          "path": "painted_wooden_chair_01.bin",
+          "bytes": 37112,
+          "sha256": "eaf952048db1e770c45898049b8abe28deb83d3dbbaad81d5e7e43e22a322295",
+          "providerMD5": "7fd011acaef4730770108a7932191768",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/painted_wooden_chair_01/painted_wooden_chair_01.bin"
+        },
+        {
+          "path": "textures/painted_wooden_chair_01_arm_1k.jpg",
+          "bytes": 144503,
+          "sha256": "9d2de0ea0d630e8e5af05424b1f41b1ae4a80465d27a78eb471cd7f8556db84e",
+          "providerMD5": "2ee02ed8f2dda4303428eaf6443f928a",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_arm_1k.jpg"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "WoodenTable_03",
+      "category": "models",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/WoodenTable_03",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "WoodenTable_03_1k.gltf",
+          "bytes": 9950,
+          "sha256": "d7e7fc5f8941a45c5135cdad7b449ef47447dafe093a1fa6ad4f0d1c5d5046b1",
+          "providerMD5": "7edc11c61cfdf9e47441c6a2b3059db7",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WoodenTable_03/WoodenTable_03_1k.gltf"
+        },
+        {
+          "path": "textures/WoodenTable_03_diff_1k.jpg",
+          "bytes": 154264,
+          "sha256": "88647e80098da0c70e395e105bf9652602c8688999e0b4c23ff2886854f59e46",
+          "providerMD5": "ecae62b62687a36123e7bbd839cb60cb",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_03/WoodenTable_03_diff_1k.jpg"
+        },
+        {
+          "path": "WoodenTable_03.bin",
+          "bytes": 118172,
+          "sha256": "16464ee143ae686f3a53c30b810ba9a5c3715964b597bbed40bad2b1df52d66d",
+          "providerMD5": "6178a4601d760a85a4e9dcc62909704c",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/WoodenTable_03/WoodenTable_03.bin"
+        },
+        {
+          "path": "textures/WoodenTable_03_nor_gl_1k.jpg",
+          "bytes": 127455,
+          "sha256": "354496d5b0f5f41d6b658944b5ac3b759fb11c27231eee1a68f4e6e7d82f2eb3",
+          "providerMD5": "e1f3bc98701e2023e04693a161a1f19e",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_03/WoodenTable_03_nor_gl_1k.jpg"
+        },
+        {
+          "path": "textures/WoodenTable_03_arm_1k.jpg",
+          "bytes": 228450,
+          "sha256": "ef53d9a12a08e09aaff3cb2e5c0d68274c5565e2a332d54e406030da042a28fe",
+          "providerMD5": "8660444d93aa788ec5358fe9a7a10476",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WoodenTable_03/WoodenTable_03_arm_1k.jpg"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "potted_plant_04",
+      "category": "models",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/potted_plant_04",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "potted_plant_04_1k.gltf",
+          "bytes": 7081,
+          "sha256": "b3a3bc3e97da75844999c4da07b7104b6c023f729a7c045979929b9504184339",
+          "providerMD5": "077d481764145f6e5e256593aab427bb",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_04/potted_plant_04_1k.gltf"
+        },
+        {
+          "path": "potted_plant_04.bin",
+          "bytes": 241800,
+          "sha256": "158c1d27503d4845eb3573f00c01ae3f4f77f1d6ca8754c67bf1762745946f7f",
+          "providerMD5": "03774ca8e28e2aa30fb26cb68d5e0093",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_04/potted_plant_04.bin"
+        },
+        {
+          "path": "textures/potted_plant_04_nor_gl_1k.jpg",
+          "bytes": 817786,
+          "sha256": "66e4627f6691a2d8104a6c53a39b41daddbd5bad8103e73f372c39166a3dcb07",
+          "providerMD5": "1c0b87906fd92c7b7ce5508110976474",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_nor_gl_1k.jpg"
+        },
+        {
+          "path": "textures/potted_plant_04_arm_1k.jpg",
+          "bytes": 478413,
+          "sha256": "7f3288345570ef700c851ea382ed267490ffc8c901ccc31f2ec5507e4d098e48",
+          "providerMD5": "ed0030c6085bba45b6f63f3043b0b237",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_arm_1k.jpg"
+        },
+        {
+          "path": "textures/potted_plant_04_diff_1k.jpg",
+          "bytes": 577545,
+          "sha256": "8693a971557fbafb12a24a2e23c1a04ab6b04ecdc4d26808c5ad3516a4971f24",
+          "providerMD5": "4a72fb3667fd3686ca4014f6676f59c4",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_diff_1k.jpg"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "painted_wooden_chair_02",
+      "category": "models",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/painted_wooden_chair_02",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "painted_wooden_chair_02_1k.gltf",
+          "bytes": 2972,
+          "sha256": "e69f4558d236e0fcc9d31a85ab75117e75d224d21e04836aa438821ccf1fd2c1",
+          "providerMD5": "dde7a74f645ed9d71dbdee8d75984da9",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_chair_02/painted_wooden_chair_02_1k.gltf"
+        },
+        {
+          "path": "textures/painted_wooden_chair_02_nor_gl_1k.jpg",
+          "bytes": 973745,
+          "sha256": "2c2c2f92e4aebadf06c7c675a3c903c1a647dde6f875ac55aa4945d47e053d9a",
+          "providerMD5": "0e5264fe0c722d667222fca3c5f54fb9",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_02/painted_wooden_chair_02_nor_gl_1k.jpg"
+        },
+        {
+          "path": "textures/painted_wooden_chair_02_diff_1k.jpg",
+          "bytes": 662120,
+          "sha256": "bc944fc83f440198658199080d761b19c3e2f42daa793062aa283563683a732b",
+          "providerMD5": "79fd20a344e8f5ddfa9142e9dfb0fd8a",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_02/painted_wooden_chair_02_diff_1k.jpg"
+        },
+        {
+          "path": "textures/painted_wooden_chair_02_arm_1k.jpg",
+          "bytes": 718531,
+          "sha256": "7b0b2254ab2ea3dae685207b8b591bbb10cca47d0157ce8e515f03ff61ccb5d9",
+          "providerMD5": "f3f2482f1674556ba1541cc478d5d30b",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_02/painted_wooden_chair_02_arm_1k.jpg"
+        },
+        {
+          "path": "painted_wooden_chair_02.bin",
+          "bytes": 39028,
+          "sha256": "6125c4ac10e1b53803bf468eb21769fd43a3669564bfc8885a9346c8302e121f",
+          "providerMD5": "4902f84dc60b9515a0cfde6a0b860a0e",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_chair_02/painted_wooden_chair_02.bin"
+        }
+      ],
+      "status": "downloaded"
+    }
+  ]
+}
