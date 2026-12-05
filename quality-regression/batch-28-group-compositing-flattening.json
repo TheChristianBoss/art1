@@ -1,0 +1,5652 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results.",
+  "interpretation": {
+    "isolated-group": "Normal source-over, isolated group composed against transparent before group opacity is applied once and group is composited over backdrop.",
+    "nested-group": "Inner group contains top only; outer group contains bottom then inner group. Opacity applied once per isolated group.",
+    "merge-flatten": "Normal source-over only, bottom-to-top order, fixed working space, no quantization; adjacent upper-layer merge must preserve flattened output.",
+    "transparent-resample": "Linear interpolation of premultiplied RGBA followed by unpremultiplication; fully transparent hidden RGB must not bleed. Canonical zero RGB when alpha is zero."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "isolated-group": 60,
+    "nested-group": 48,
+    "merge-flatten": 48,
+    "transparent-resample": 28
+  },
+  "cases": [
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-0-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-0-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-0-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-0-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-0.5-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-0.5-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0,
+        0.7777777777777778,
+        0.2222222222222222,
+        0.5625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-0.5-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0,
+        0.6,
+        0.4,
+        0.625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-0.5-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.75
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-1-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-1-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0,
+        0.6,
+        0.4,
+        0.625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-1-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.75
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0-1-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-0-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-0-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0.11764705882352941,
+        0.8823529411764706,
+        0,
+        0.53125
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-0-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0.2222222222222222,
+        0.7777777777777778,
+        0,
+        0.5625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-0-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0.4,
+        0.6,
+        0,
+        0.625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-0.5-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-0.5-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0.05405405405405406,
+        0.7297297297297297,
+        0.21621621621621623,
+        0.578125
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-0.5-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0.09523809523809523,
+        0.5238095238095238,
+        0.38095238095238093,
+        0.65625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-0.5-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0.15384615384615385,
+        0.23076923076923078,
+        0.6153846153846154,
+        0.8125
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-1-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-1-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0,
+        0.6,
+        0.4,
+        0.625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-1-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.75
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.25-1-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-0-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-0-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0.2222222222222222,
+        0.7777777777777778,
+        0,
+        0.5625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-0-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0.4,
+        0.6,
+        0,
+        0.625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-0-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0.6666666666666666,
+        0.3333333333333333,
+        0,
+        0.75
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-0.5-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-0.5-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0.10526315789473684,
+        0.6842105263157895,
+        0.21052631578947367,
+        0.59375
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-0.5-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0.18181818181818182,
+        0.45454545454545453,
+        0.36363636363636365,
+        0.6875
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-0.5-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0.2857142857142857,
+        0.14285714285714285,
+        0.5714285714285714,
+        0.875
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-1-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-1-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0,
+        0.6,
+        0.4,
+        0.625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-1-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.75
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.5-1-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-0-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-0-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0.3157894736842105,
+        0.6842105263157895,
+        0,
+        0.59375
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-0-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0.5454545454545454,
+        0.45454545454545453,
+        0,
+        0.6875
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-0-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0.8571428571428571,
+        0.14285714285714285,
+        0,
+        0.875
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-0.5-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-0.5-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0.15384615384615385,
+        0.6410256410256411,
+        0.20512820512820512,
+        0.609375
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-0.5-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0.2608695652173913,
+        0.391304347826087,
+        0.34782608695652173,
+        0.71875
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-0.5-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0.4,
+        0.06666666666666667,
+        0.5333333333333333,
+        0.9375
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-1-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-1-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0,
+        0.6,
+        0.4,
+        0.625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-1-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.75
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-0.75-1-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.75
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-0-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-0-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0.4,
+        0.6,
+        0,
+        0.625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-0-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0.6666666666666666,
+        0.3333333333333333,
+        0,
+        0.75
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-0-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-0.5-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-0.5-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0.2,
+        0.6,
+        0.2,
+        0.625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-0.5-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.75
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-0.5-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0.5,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-1-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-1-0.25",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.25
+      },
+      "expected": [
+        0,
+        0.6,
+        0.4,
+        0.625
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-1-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 0.5
+      },
+      "expected": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.75
+      ]
+    },
+    {
+      "category": "isolated-group",
+      "id": "isolated-group-1-1-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        "groupOpacity": 1
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-0-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-0-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-0-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-0.25-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0.125,
+        0.875,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-0.25-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0.125,
+        0.875,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-0.25-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0.125,
+        0.875,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-0.5-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0.25,
+        0.75,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-0.5-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0.25,
+        0.75,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-0.5-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0.25,
+        0.75,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-1-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0.5,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-1-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0.5,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0-1-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0.5,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-0-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-0-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-0-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-0.25-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0.125,
+        0.875,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-0.25-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0.109375,
+        0.859375,
+        0.03125,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-0.25-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0.09375,
+        0.84375,
+        0.0625,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-0.5-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0.25,
+        0.75,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-0.5-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0.21875,
+        0.71875,
+        0.0625,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-0.5-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0.1875,
+        0.6875,
+        0.125,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-1-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0.5,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-1-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0.4375,
+        0.4375,
+        0.125,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.25-1-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.25,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0.375,
+        0.375,
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-0-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-0-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-0-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-0.25-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0.125,
+        0.875,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-0.25-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0.09375,
+        0.84375,
+        0.0625,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-0.25-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0.0625,
+        0.8125,
+        0.125,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-0.5-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0.25,
+        0.75,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-0.5-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0.1875,
+        0.6875,
+        0.125,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-0.5-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0.125,
+        0.625,
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-1-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0.5,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-1-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0.375,
+        0.375,
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-0.5-1-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 0.5,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0.25,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-0-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-0-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-0-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 0
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-0.25-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0.125,
+        0.875,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-0.25-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0.0625,
+        0.8125,
+        0.125,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-0.25-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 0.25
+      },
+      "expected": [
+        0,
+        0.75,
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-0.5-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0.25,
+        0.75,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-0.5-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0.125,
+        0.625,
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-0.5-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 0.5
+      },
+      "expected": [
+        0,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-1-0",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0.5,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-1-0.5",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0.25,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "nested-group",
+      "id": "nested-group-1-1-1",
+      "input": {
+        "bottom": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "top": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "backdrop": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "innerOpacity": 1,
+        "outerOpacity": 1
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-0-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-0-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-0-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-0.25-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.25
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-0.25-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0.2,
+        0.8,
+        0.625
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-0.25-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-0.5-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-0.5-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.75
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-0.5-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-1-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-1-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0-1-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-0-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.25
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-0-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0.2,
+        0,
+        0.8,
+        0.625
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-0-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-0.25-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0.42857142857142855,
+        0.5714285714285714,
+        0,
+        0.4375
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-0.25-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0.13043478260869565,
+        0.17391304347826086,
+        0.6956521739130435,
+        0.71875
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-0.25-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-0.5-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0.2,
+        0.8,
+        0,
+        0.625
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-0.5-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0.07692307692307693,
+        0.3076923076923077,
+        0.6153846153846154,
+        0.8125
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-0.5-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-1-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-1-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.25-1-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-0-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-0-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0.3333333333333333,
+        0,
+        0.6666666666666666,
+        0.75
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-0-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-0.25-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0.6,
+        0.4,
+        0,
+        0.625
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-0.25-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0.23076923076923078,
+        0.15384615384615385,
+        0.6153846153846154,
+        0.8125
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-0.25-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-0.5-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0.3333333333333333,
+        0.6666666666666666,
+        0,
+        0.75
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-0.5-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0.14285714285714285,
+        0.2857142857142857,
+        0.5714285714285714,
+        0.875
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-0.5-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-1-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-1-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-0.5-1-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-0-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-0-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0.5,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-0-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-0.25-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0.75,
+        0.25,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-0.25-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0.375,
+        0.125,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-0.25-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-0.5-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0.5,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-0.5-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0.25,
+        0.25,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-0.5-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-1-0",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-1-0.5",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "merge-flatten",
+      "id": "merge-flatten-1-1-1",
+      "input": {
+        "layers": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0-0",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0-0.125",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0-0.25",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0-0.5",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0-0.75",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0-0.875",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.875
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0-1",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 1
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.25-0",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.25
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.25-0.125",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.21875
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.25-0.25",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.1875
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.25-0.5",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.125
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.25-0.75",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.0625
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.25-0.875",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.875
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.03125
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.25-1",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.25
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 1
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.5-0",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.5-0.125",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.4375
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.5-0.25",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.375
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.5-0.5",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.25
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.5-0.75",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.125
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.5-0.875",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.875
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.0625
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-0.5-1",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          0.5
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 1
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-1-0",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-1-0.125",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.875
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-1-0.25",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.75
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-1-0.5",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-1-0.75",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.25
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-1-0.875",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 0.875
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.125
+      ]
+    },
+    {
+      "category": "transparent-resample",
+      "id": "transparent-resample-1-1",
+      "input": {
+        "left": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "weight": 1
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
