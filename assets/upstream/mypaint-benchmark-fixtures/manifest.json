@@ -1,0 +1,50 @@
+{
+  "source": "https://github.com/mypaint/libmypaint",
+  "commit": "d5a88fbe6649d5ec776bc42ec8c1f4bb29d7fd7f",
+  "license": "ISC-style upstream COPYING",
+  "note": "Original benchmark input and valid brush presets only, under repository terms; no program code. Four motion columns: time (seconds), x, y, pressure. Use recorded timestamps, not a fixed sampling interval. Tilt and rotation are not present.",
+  "files": [
+    {
+      "path": "COPYING",
+      "bytes": 792,
+      "sha256": "1246cef097bd4b57ad0fb1127cf131af7aeb06e0c00a6aff5dd5b7603303b149",
+      "gitBlobSha": "542c9a6209f1719f011051f5d85c06379ad08faa"
+    },
+    {
+      "path": "tests/brushes/bulk.myb",
+      "bytes": 5097,
+      "sha256": "5c839a1c96a54eb975619945a615db7b478bb47cfa1a10457db0090c036d2fd8",
+      "gitBlobSha": "7db1a633e40ca81cc459b202ae313ded10437849"
+    },
+    {
+      "path": "tests/brushes/charcoal.myb",
+      "bytes": 5163,
+      "sha256": "c166706ab5eee26370ccbd547793ed696ebceaa988375037fdf2bf738dc059bc",
+      "gitBlobSha": "f4d9df8683e45a9e1d476b842f8537f6b1816083"
+    },
+    {
+      "path": "tests/brushes/coarse_bulk_2.myb",
+      "bytes": 4888,
+      "sha256": "0f0dcb8de1a222f1afb9f2f6828e5a779121776cae68a5ad44b2fa9df0fcfd7f",
+      "gitBlobSha": "d90aa1ca6c851548338863b70f4ec93bd719a314"
+    },
+    {
+      "path": "tests/brushes/impressionism.myb",
+      "bytes": 9411,
+      "sha256": "1582bf2ff6f02f48cfbe2df3ca845d6bf231120895dad930794991334a1a37ed",
+      "gitBlobSha": "68f16e3b2436bdc578d92953de22978c6fabaa69"
+    },
+    {
+      "path": "tests/brushes/modelling.myb",
+      "bytes": 6391,
+      "sha256": "a069e488021f22494d930ec302f756f21f0c0ab2eaa23c96d637d6a2ccad28ae",
+      "gitBlobSha": "348f93e7ba82ff0283e6b0c51bfdb1fe8687cf00"
+    },
+    {
+      "path": "tests/events/painting30sec.dat",
+      "bytes": 293700,
+      "sha256": "bb76370f5320b2766a51c53e05e30dc093da29cdbff607b3c922b4e3c017c280",
+      "gitBlobSha": "fbc7d9df5b441e26b74a9df1beb5b325055ebbb6"
+    }
+  ]
+}

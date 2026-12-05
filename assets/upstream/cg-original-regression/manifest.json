@@ -1,0 +1,22 @@
+{
+  "origin": "Original generated regression data",
+  "compositingCases": 3072,
+  "strokeCases": 12,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 275,
+      "sha256": "d3d96dad026cf68f4369ba6b3dabc17339264ca687dbc663fbf79800031c336a"
+    },
+    {
+      "path": "compositing-cases.json",
+      "bytes": 1328234,
+      "sha256": "6c18d00f893da9e715d96e84f65475851e0c76465e24713ad086daef9306e41c"
+    },
+    {
+      "path": "stroke-input-cases.json",
+      "bytes": 206056,
+      "sha256": "560c77a1f33036261899ba6540cf1a542c6100481cd029be2ce25c1f17a1242c"
+    }
+  ]
+}

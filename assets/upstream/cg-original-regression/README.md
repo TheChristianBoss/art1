@@ -1,0 +1,1 @@
+Original CG Art Studio regression fixtures. Not third-party assets. Reference arithmetic must be tested against the intended color-space and alpha representation. Synthetic paths support sampling-rate invariance checks but are not golden images. No executable code included.
