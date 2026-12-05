@@ -1,0 +1,146 @@
+{
+  "source": "https://github.com/linebender/resvg-test-suite",
+  "commit": "d8e064337faf01bc5a9579187a56dbdbe3eacc72",
+  "license": "SIL OFL 1.1 or Apache-2.0 per accompanying font license; repository documentation MIT",
+  "note": "Exact upstream font versions for deterministic typography regression tests. Noto color and monochrome emoji excluded until individual license provenance is confirmed. Do not replace production font versions with these fixtures.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1082,
+      "sha256": "0b5f24524360e15bcf9fb79bca875f5aa62f01f94f2988e23238c7ec0e6e8784",
+      "gitBlobSha": "715586c333dd7a5b133772b4470fb7fc47b7faa9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 453,
+      "sha256": "4c27f803dd2b1076e414803c4cb07a259c7be2f5687d941bec21ff4e83152628",
+      "gitBlobSha": "34532f2bd1b51daa4aeec001114fe7fd3dd2bd93"
+    },
+    {
+      "path": "fonts/Amiri-LICENSE-OFL.txt",
+      "bytes": 4460,
+      "sha256": "1f91c5ef4a18a747526f9c527d8e39337d31d3f37a8472c89fbdfe874c2d0d69",
+      "gitBlobSha": "0a42847839ac644561c057ab63a52910a7744595"
+    },
+    {
+      "path": "fonts/Amiri-Regular.ttf",
+      "bytes": 536984,
+      "sha256": "f3615b08cc3d78409474c28ed7c9e0fb5cc42435e12080a385e1a4163ab46708",
+      "gitBlobSha": "439a3b998c73008fbccdc64049d338401a6b1174"
+    },
+    {
+      "path": "fonts/MPLUS1p-LICENSE-OFL.txt",
+      "bytes": 4393,
+      "sha256": "7f18ec1ebb6b50e3ed0f74b2c61f25b8d7cd69e43f4de66e991bcfd3c419a8bb",
+      "gitBlobSha": "075d1aefb5f2be373474f9686026ba855c19a9a4"
+    },
+    {
+      "path": "fonts/MPLUS1p-Regular.ttf",
+      "bytes": 1754732,
+      "sha256": "c6a5f15dcbce870497c580de7fa578a75eb8846d2b5603a65eb8fb69ab949892",
+      "gitBlobSha": "635438647a6daf095d5a71f26a6e27f5e341e6fc"
+    },
+    {
+      "path": "fonts/Noto-LICENSE-OFL.txt",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "gitBlobSha": "d952d62c065f3f35fb83a173496e90b21525aef3"
+    },
+    {
+      "path": "fonts/NotoMono-Regular.ttf",
+      "bytes": 107848,
+      "sha256": "41fd7ccc82375e2a1e47f0cc2c941c14d7c99ba2f57cf69c9f738d07fb257686",
+      "gitBlobSha": "3560a3a0c87b328a63c3c5dcd2020f3fc32dbbe9"
+    },
+    {
+      "path": "fonts/NotoSans-Black.ttf",
+      "bytes": 469760,
+      "sha256": "d82477c7cf4f3de0b9b946639ccf5695b8f150b5ed4c5f0f14301738f7eefff0",
+      "gitBlobSha": "2806e6de4e8cc0a0308c646473700e33306ae400"
+    },
+    {
+      "path": "fonts/NotoSans-Bold.ttf",
+      "bytes": 455164,
+      "sha256": "7c15ac396d2ce6bc33a3b4efacdbd322c9e46376599a725c6f790d8036052cab",
+      "gitBlobSha": "ab11d316397b9652ce96c2675f3b7a46cf6de13e"
+    },
+    {
+      "path": "fonts/NotoSans-ExtraCondensed.ttf",
+      "bytes": 307508,
+      "sha256": "9202021ad9e40edb215f91e2c3cf7c7f2fb80b141698222f6955b66d73d6ac11",
+      "gitBlobSha": "e426ec939d34f9a14636a015c3d095db3c8d4a24"
+    },
+    {
+      "path": "fonts/NotoSans-Italic.ttf",
+      "bytes": 470472,
+      "sha256": "35600501daadd3e9030ee6ed8098fd3c7f31bfd898ca58da8edf793a3231c48b",
+      "gitBlobSha": "1639ad7d402a6df3c944da1688392c0d28f0f1e9"
+    },
+    {
+      "path": "fonts/NotoSans-Light.ttf",
+      "bytes": 443040,
+      "sha256": "539961bfcb5dd4257bfd62edfd754e5a9b303f6c535984c63d1d15e39e8f57a5",
+      "gitBlobSha": "d80909ffa81dc374004200be358c768b5b421dbc"
+    },
+    {
+      "path": "fonts/NotoSans-Regular.ttf",
+      "bytes": 455188,
+      "sha256": "6b04c8dd65af6b73eb4279472ed1580b29102d6496a377340e80a40cdb3b22c9",
+      "gitBlobSha": "a1b8994edeacd70067de843a4691b15a0ce5921b"
+    },
+    {
+      "path": "fonts/NotoSans-Thin.ttf",
+      "bytes": 435740,
+      "sha256": "7aa7005d6d306c572da543a1eb99e13b209ff9ac0989d6e952df2fcb3b1f5077",
+      "gitBlobSha": "f14dd6ab733449f586f6c68d1ca51c519c605dde"
+    },
+    {
+      "path": "fonts/NotoSansDevanagari-Regular.ttf",
+      "bytes": 190960,
+      "sha256": "84cda635b5395e22f428c5802b6c36eaeec66750c8b387279424a48545ac1d74",
+      "gitBlobSha": "f67735650fcf577225c74c54e694398718f79bcc"
+    },
+    {
+      "path": "fonts/NotoSerif-Regular.ttf",
+      "bytes": 552144,
+      "sha256": "0fa6d56e4d826f72c1bc6c287b43fa1ae85b4369339f989cfa5bdf1595f22673",
+      "gitBlobSha": "d91ff3a37077c49d1e94adfe6fc2e8c145159090"
+    },
+    {
+      "path": "fonts/SedgwickAveDisplay-LICENSE-OFL.txt",
+      "bytes": 4489,
+      "sha256": "7727a792e40376a1a6ef139e2b94a8199692de5a2ea48a3d72e7161bf672753d",
+      "gitBlobSha": "623b0d8ba13f4ab8df7d3246a698cffdba809862"
+    },
+    {
+      "path": "fonts/SedgwickAveDisplay-Regular.ttf",
+      "bytes": 135996,
+      "sha256": "3938a6df923b0a560b385014903f8ed64317bd456dc0cc8af287216f08b59696",
+      "gitBlobSha": "846fdf8514a9cad9588d56a37d7bb0e7b66c2dec"
+    },
+    {
+      "path": "fonts/SourceSansPro-LICENSE-OFL.md",
+      "bytes": 4579,
+      "sha256": "e1d1fdcefb57985226c06fa9500d29caacfa2b1f8b8c74db911f13c6cad186a1",
+      "gitBlobSha": "9eeeb0d2e145b408fbaa19ffd8affceca428e36d"
+    },
+    {
+      "path": "fonts/SourceSansPro-Regular.ttf",
+      "bytes": 290156,
+      "sha256": "30e35dda7a179dadec11c58e89835b5006ee69d3bd43b55a91dd52f1f02a8cac",
+      "gitBlobSha": "d9344ce81becb4e9cd9b2778a051ce7c54fa7328"
+    },
+    {
+      "path": "fonts/Yellowtail-LICENSE-Apache2.txt",
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+      "gitBlobSha": "75b52484ea471f882c29e02693b4f02dba175b5e"
+    },
+    {
+      "path": "fonts/Yellowtail-Regular.ttf",
+      "bytes": 60864,
+      "sha256": "ae76ccb0d3371de6bcf794a63dd5806e75e9f418aa23d8543d118577988e0703",
+      "gitBlobSha": "6dc4f90267870c915c5c8f4d7b34a45f25a688fc"
+    }
+  ]
+}
