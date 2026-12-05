@@ -1,0 +1,141 @@
+name: Collect art assets batch 19
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/collect-art-assets-19.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collect-licensed-assets
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate original animation and lossless raster fixtures
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib,struct,zlib,json,hashlib
+          from fractions import Fraction
+          root=pathlib.Path('assets/upstream/cg-animation-export-regression')
+          root.mkdir(parents=True,exist_ok=True)
+          sig=b'\x89PNG\r\n\x1a\n'
+          def chunk(t,d):
+              return struct.pack('>I',len(d))+t+d+struct.pack('>I',zlib.crc32(t+d)&0xffffffff)
+          def header(w,h,depth=8):
+              return sig+chunk(b'IHDR',struct.pack('>IIBBBBB',w,h,depth,6,0,0,0))
+          def rows(w,h,pixels,depth=8):
+              stride=w*4*(depth//8)
+              assert len(pixels)==stride*h
+              return zlib.compress(b''.join(b'\0'+pixels[y*stride:(y+1)*stride] for y in range(h)),9)
+          def png(w,h,pixels,depth=8):
+              return header(w,h,depth)+chunk(b'IDAT',rows(w,h,pixels,depth))+chunk(b'IEND',b'')
+          def write(name,data):
+              p=root/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(data)
+              return hashlib.sha256(data).hexdigest()
+          def rgba(color,w,h):return bytes(color)*(w*h)
+          W=16;H=12
+          red=(255,0,0,255);blue=(0,0,255,255);green=(0,255,0,255);clear=(0,0,0,0)
+          def frame(w,h,x,y,delay,dispose,blend,pix):
+              return dict(w=w,h=h,x=x,y=y,delay=delay,dispose=dispose,blend=blend,pix=pix)
+          def solid(w,h,x,y,delay,dispose,blend,color):
+              return frame(w,h,x,y,delay,dispose,blend,rgba(color,w,h))
+          def anim(name,frames,plays):
+              data=header(W,H)+chunk(b'acTL',struct.pack('>II',len(frames),plays))
+              canvas=bytearray(W*H*4);seq=0;records=[];elapsed=Fraction(0)
+              for i,f in enumerate(frames):
+                  w,h,x,y=f['w'],f['h'],f['x'],f['y']
+                  num,den=f['delay'];dis,bl=f['dispose'],f['blend']
+                  assert w+x<=W and h+y<=H
+                  if not i:assert (w,h,x,y)==(W,H,0,0)
+                  before=canvas[:]
+                  data+=chunk(b'fcTL',struct.pack('>IIIIIHHBB',seq,w,h,x,y,num,den,dis,bl));seq+=1
+                  packed=rows(w,h,f['pix'])
+                  if i==0:data+=chunk(b'IDAT',packed)
+                  else:data+=chunk(b'fdAT',struct.pack('>I',seq)+packed);seq+=1
+                  for py in range(h):
+                      for px in range(w):
+                          s=(py*w+px)*4;d=((y+py)*W+x+px)*4
+                          p=f['pix'][s:s+4]
+                          if bl==0 or p[3]==255:canvas[d:d+4]=p
+                          elif p[3]==0:pass
+                          else:
+                              # Only exact integer source-over cases are used.
+                              assert canvas[d+3]==255
+                              values=[(p[c]*p[3]+canvas[d+c]*(255-p[3])) for c in range(3)]
+                              assert all(v%255==0 for v in values)
+                              canvas[d:d+4]=bytes([v//255 for v in values]+[255])
+                  expected=f'expected/{name}/{i:03}.png'
+                  write(expected,png(W,H,bytes(canvas)))
+                  duration=Fraction(num,den or 100)
+                  records.append(dict(index=i,rect=[x,y,w,h],delayNumerator=num,delayDenominator=den,startSeconds=[elapsed.numerator,elapsed.denominator],durationSeconds=[duration.numerator,duration.denominator],dispose=dis,blend=bl,expectedPNG=expected,expectedRGBA_SHA256=hashlib.sha256(canvas).hexdigest()))
+                  elapsed+=duration
+                  if dis==1:
+                      for py in range(y,y+h):
+                          d=(py*W+x)*4;canvas[d:d+w*4]=bytes(w*4)
+                  elif dis==2:canvas=before
+              data+=chunk(b'IEND',b'')
+              file=f'animations/{name}.png';write(file,data)
+              return dict(id=name,file=file,loopCount=plays,width=W,height=H,totalDurationSeconds=[elapsed.numerator,elapsed.denominator],frames=records)
+          cases=[]
+          for hz in (12,24,30,60):
+              fs=[solid(W,H,0,0,(1,hz),0,0,[red,green,blue,clear][i%4]) for i in range(hz)]
+              cases.append(anim('one-second-'+str(hz)+'fps',fs,0))
+          cases.append(anim('background-disposal',[solid(W,H,0,0,(1,10),0,0,red),solid(5,4,3,2,(1,10),1,0,blue),solid(3,3,0,0,(1,10),0,1,green)],2))
+          cases.append(anim('previous-disposal',[solid(W,H,0,0,(1,10),0,0,red),solid(5,4,3,2,(1,10),2,0,blue),solid(3,3,0,0,(1,10),0,1,green)],1))
+          cases.append(anim('transparent-source',[solid(W,H,0,0,(1,10),0,0,red),solid(5,4,3,2,(1,10),0,0,clear),solid(3,3,0,0,(1,10),0,1,green)],0))
+          cases.append(anim('transparent-over',[solid(W,H,0,0,(1,10),0,0,red),solid(5,4,3,2,(1,10),0,1,clear),solid(3,3,0,0,(1,10),0,1,green)],0))
+          cases.append(anim('partial-alpha-over',[solid(W,H,0,0,(1,10),0,0,red),solid(5,4,3,2,(1,10),0,1,(0,0,255,128))],0))
+          cases.append(anim('variable-delays',[solid(W,H,0,0,(3,100),0,0,red),solid(W,H,0,0,(7,0),0,0,green),solid(W,H,0,0,(1,24),0,0,blue)],3))
+          static=[]
+          for depth in (8,16):
+              maxv=(1<<depth)-1
+              for w,h in [(1,1),(17,9),(63,31),(256,4)]:
+                  p=bytearray()
+                  for y in range(h):
+                      for x in range(w):
+                          channels=[x*maxv//max(1,w-1),y*maxv//max(1,h-1),((x*13+y*17)*257)%(maxv+1),(x+y)%4*maxv//3]
+                          p.extend(struct.pack('>4H',*channels) if depth==16 else bytes(channels))
+                  file=f'lossless/rgba{depth}-{w}x{h}.png';write(file,png(w,h,p,depth))
+                  static.append(dict(file=file,width=w,height=h,bitDepth=depth,expectedRawRGBA_SHA256=hashlib.sha256(p).hexdigest(),note='16-bit channels are big-endian; transparent RGB must be preserved only where raw straight-channel round trip is promised.'))
+          # Check every PNG chunk length and CRC and decompress each image stream.
+          for p in root.rglob('*.png'):
+              d=p.read_bytes();assert d.startswith(sig);pos=8;streams=[];stream=b'';seq=0;frame_count=0
+              while pos<len(d):
+                  n=struct.unpack('>I',d[pos:pos+4])[0];t=d[pos+4:pos+8];body=d[pos+8:pos+8+n]
+                  assert len(body)==n
+                  assert zlib.crc32(t+body)&0xffffffff==struct.unpack('>I',d[pos+8+n:pos+12+n])[0]
+                  if t==b'fcTL':
+                      if stream:streams.append(stream);stream=b''
+                      assert struct.unpack('>I',body[:4])[0]==seq;seq+=1;frame_count+=1
+                  if t==b'IDAT':stream+=body
+                  if t==b'fdAT':
+                      assert struct.unpack('>I',body[:4])[0]==seq;seq+=1;stream+=body[4:]
+                  if t==b'IEND':
+                      assert pos+12==len(d)
+                      if stream:streams.append(stream)
+                  pos+=12+n
+              assert streams
+              if frame_count:assert len(streams)==frame_count
+              for st in streams:assert zlib.decompress(st)
+          (root/'cases.json').write_text(json.dumps(dict(schema=1,standard='https://www.w3.org/TR/png/',animations=cases,losslessImages=static),indent=2)+'\n')
+          (root/'README.md').write_text('Original generated CG Art Studio test fixtures. APNG includes first image in animation. Expected composited frames use exact integer arithmetic. Animation durations are rational seconds; actual viewer scheduling may clamp short delays. CRC, sequence numbering and decompression validated by generator; no independent application decoder or exporter tested. Lossless PNG fixtures include 8-bit and 16-bit channels. No third-party media included.\n')
+          files=[dict(path=p.relative_to(root).as_posix(),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted(root.rglob('*')) if p.is_file()]
+          (root/'manifest.json').write_text(json.dumps(dict(origin='Original generated regression fixtures',animationCases=len(cases),expectedFrames=sum(len(c['frames']) for c in cases),losslessCases=len(static),files=files),indent=2)+'\n')
+          PY
+      - name: Commit generated fixtures
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/upstream/cg-animation-export-regression
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Generate animation timing and lossless PNG regression fixtures'
+          git pull --rebase origin main
+          git push origin HEAD:main
