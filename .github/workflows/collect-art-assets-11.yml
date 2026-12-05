@@ -1,0 +1,98 @@
+name: Collect art assets batch 11
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/collect-art-assets-11.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collect-licensed-assets
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect watercolor and professional painting presets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib,hashlib,json,subprocess,tempfile
+          root=pathlib.Path('assets/upstream')
+          def collect(repo,sha,name,selector,license,note):
+              with tempfile.TemporaryDirectory() as d:
+                  src=pathlib.Path(d)/'src'
+                  subprocess.run(['git','init','-q',str(src)],check=True)
+                  subprocess.run(['git','-C',str(src),'fetch','--depth=1','https://github.com/'+repo+'.git',sha],check=True)
+                  subprocess.run(['git','-C',str(src),'checkout','-q','--detach','FETCH_HEAD'],check=True)
+                  assert subprocess.check_output(['git','-C',str(src),'rev-parse','HEAD'],text=True).strip()==sha
+                  dest=root/name;dest.mkdir(parents=True,exist_ok=True)
+                  records=[]
+                  for f in sorted(src.rglob('*')):
+                      if not f.is_file():continue
+                      p=f.relative_to(src)
+                      if not selector(p):continue
+                      assert not f.is_symlink()
+                      data=f.read_bytes()
+                      g=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+                      assert g==subprocess.check_output(['git','-C',str(src),'rev-parse','HEAD:'+p.as_posix()],text=True).strip()
+                      out=dest/p;out.parent.mkdir(parents=True,exist_ok=True);out.write_bytes(data)
+                      records.append(dict(path=p.as_posix(),bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),gitBlobSha=g))
+                  assert records
+                  (dest/'manifest.json').write_text(json.dumps(dict(source='https://github.com/'+repo,commit=sha,license=license,note=note,files=records),indent=2)+'\n')
+                  print(name,len(records),'files')
+          collect('vascoalexander/krita-watercolor-set','ab899cd1f81f82d8e3039e75bf7c43e62b271669','vasco-watercolor',lambda p:p.as_posix() in {'README.md','license.txt','Installation.txt'} or (p.parts[0]=='Krita_2_8' and p.suffix.lower()=='.kpp') or (p.parts[0]=='brushes' and p.suffix.lower()=='.gbr'),'CC0-1.0','Vasco Basqué, original watercolor resources; original icons by David Revoy also CC0 per license. Excludes cover artwork and older 2.7 preset variants.')
+          collect('Deevad/deevad-krita-brushpresets','3bdb52a4f2c9ebbddc438820bc03057212a345e3','deevad-krita-v82',lambda p:p.as_posix()=='README.md' or (p.parts[0] in {'brushes','paintoppresets','patterns','palettes'} and p.suffix.lower() in {'.kpp','.gbr','.gih','.pat','.png','.gpl'}),'CC BY 4.0','David Revoy, www.davidrevoy.com, V8.2, March 8 2017. Attribution required on redistribution and modifications; original README contains license terms. Legacy presets for reference; possible overlap with later bundles.')
+          PY
+      - name: Collect creator-published CC0 pattern packs
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib, json, hashlib, urllib.request, urllib.parse, zipfile, io
+          from html.parser import HTMLParser
+          class Links(HTMLParser):
+              def __init__(self): super().__init__(); self.urls=[]
+              def handle_starttag(self,tag,attrs):
+                  if tag=='a':
+                      self.urls.extend(v for k,v in attrs if k=='href' and v)
+          def get(url,cap):
+              req=urllib.request.Request(url,headers={'User-Agent':'CGArtStudio-AssetCollector/1.0'})
+              with urllib.request.urlopen(req,timeout=45) as r:
+                  data=r.read(cap+1)
+                  assert len(data)<=cap
+                  return data
+          packs=[('Screaming Brain Studios','abstract-noise-pack','sbs_-_abstract_noise_pack_-_512x512.zip'),('Screaming Brain Studios','tiny-texture-pack','sbs_-_tiny_texture_pack_-_256x256.zip'),('OpenGameArt contributor','100-grunge-brushstrokes-and-splatters-set','grunge_brushes.zip')]
+          dst=pathlib.Path('assets/upstream/pattern-packs'); dst.mkdir(parents=True,exist_ok=True)
+          results=[]
+          for author,slug,name in packs:
+              page='https://opengameart.org/content/'+slug
+              try:
+                  parser=Links(); parser.feed(get(page,4000000).decode('utf-8','replace'))
+                  candidates=[urllib.parse.urljoin(page,u) for u in parser.urls if urllib.parse.unquote(urllib.parse.urlparse(u).path).split('/')[-1]==name]
+                  url=next(u for u in candidates if urllib.parse.urlparse(u).hostname=='opengameart.org' and u.startswith('https://'))
+                  data=get(url,80000000)
+                  with zipfile.ZipFile(io.BytesIO(data)) as z:
+                      assert z.testzip() is None
+                      assert not any(n.startswith('/') or '..' in pathlib.PurePosixPath(n).parts for n in z.namelist())
+                      counts={e:sum(n.lower().endswith(e) for n in z.namelist()) for e in ['.png','.svg','.jpg','.pat']}
+                      assert sum(counts.values())>0
+                  (dst/name).write_bytes(data)
+                  results.append(dict(author=author,source=page,download=url,file=name,license='CC0-1.0',sha256=hashlib.sha256(data).hexdigest(),bytes=len(data),counts=counts,status='downloaded'))
+              except Exception as e:
+                  print('::warning::'+slug+' '+str(e));results.append(dict(source=page,status='failed',error=str(e)))
+          (dst/'manifest-batch11.json').write_text(json.dumps(dict(note='Licenses from creator upload pages. Original archives with locally recorded checksums; image counts include variants and sheets. See source pages for creator attribution.',packs=results),indent=2)+'\n')
+          PY
+      - name: Commit verified assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/upstream
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Collect batch 11: watercolor, classic painting brushes and textures'
+          git push origin HEAD:main
