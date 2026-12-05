@@ -1,0 +1,123 @@
+name: Collect art assets batch 18
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/collect-art-assets-18.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collect-licensed-assets
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect MyPaint brush benchmark data
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib,hashlib,json,subprocess,tempfile
+          root=pathlib.Path('assets/upstream')
+          def collect(repo,sha,name,selector,license,note):
+              with tempfile.TemporaryDirectory() as d:
+                  src=pathlib.Path(d)/'src'
+                  subprocess.run(['git','init','-q',str(src)],check=True)
+                  subprocess.run(['git','-C',str(src),'fetch','--depth=1','https://github.com/'+repo+'.git',sha],check=True)
+                  subprocess.run(['git','-C',str(src),'checkout','-q','--detach','FETCH_HEAD'],check=True)
+                  assert subprocess.check_output(['git','-C',str(src),'rev-parse','HEAD'],text=True).strip()==sha
+                  dest=root/name;dest.mkdir(parents=True,exist_ok=True)
+                  records=[]
+                  for f in sorted(src.rglob('*')):
+                      if not f.is_file():continue
+                      p=f.relative_to(src)
+                      if not selector(p):continue
+                      assert not f.is_symlink()
+                      data=f.read_bytes()
+                      g=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+                      assert g==subprocess.check_output(['git','-C',str(src),'rev-parse','HEAD:'+p.as_posix()],text=True).strip()
+                      out=dest/p;out.parent.mkdir(parents=True,exist_ok=True);out.write_bytes(data)
+                      records.append(dict(path=p.as_posix(),bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),gitBlobSha=g))
+                  assert records
+                  (dest/'manifest.json').write_text(json.dumps(dict(source='https://github.com/'+repo,commit=sha,license=license,note=note,files=records),indent=2)+'\n')
+                  print(name,len(records),'files')
+          keep={'COPYING','tests/events/painting30sec.dat','tests/brushes/bulk.myb','tests/brushes/charcoal.myb','tests/brushes/coarse_bulk_2.myb','tests/brushes/impressionism.myb','tests/brushes/modelling.myb'}
+          collect('mypaint/libmypaint','d5a88fbe6649d5ec776bc42ec8c1f4bb29d7fd7f','mypaint-benchmark-fixtures',lambda p:p.as_posix() in keep,'ISC-style upstream COPYING','Original benchmark input and valid brush presets only, under repository terms; no program code. Four motion columns: time (seconds), x, y, pressure. Use recorded timestamps, not a fixed sampling interval. Tilt and rotation are not present.')
+          PY
+      - name: Generate deterministic compositing and stroke fixtures
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib,json,hashlib,math
+          from fractions import Fraction as F
+          root=pathlib.Path('assets/upstream/cg-original-regression')
+          root.mkdir(parents=True,exist_ok=True)
+          def write(name,obj):
+              (root/name).write_text(json.dumps(obj,indent=2,allow_nan=False)+'\n')
+          # Source-over reference for straight RGBA, normalized channel arithmetic.
+          # No color transfer conversion: this is explicitly a linear-channel fixture.
+          def blend(mode,b,s):
+              if mode=='normal': return s
+              if mode=='multiply': return b*s
+              if mode=='screen': return b+s-b*s
+              if mode=='darken': return min(b,s)
+              if mode=='lighten': return max(b,s)
+              if mode=='difference': return abs(b-s)
+              if mode=='exclusion': return b+s-2*b*s
+              if mode=='overlay': return 2*b*s if b<=F(1,2) else 1-2*(1-b)*(1-s)
+              raise ValueError(mode)
+          colors=[(0,0,0),(255,255,255),(255,0,0),(0,255,0),(0,0,255),(64,128,192),(192,64,128),(127,127,127)]
+          modes=['normal','multiply','screen','darken','lighten','difference','exclusion','overlay']
+          cases=[]
+          def q(v):return [v.numerator,v.denominator]
+          for mode in modes:
+              for i,cb in enumerate(colors):
+                  for j,cs in enumerate(colors):
+                      for ab8,as8 in [(255,255),(255,128),(128,128),(0,128),(128,0),(0,0)]:
+                          ab,ass=F(ab8,255),F(as8,255)
+                          ao=ass+ab*(1-ass)
+                          rgb=[]
+                          for b,s in zip(cb,cs):
+                              b,s=F(b,255),F(s,255)
+                              co=ass*(1-ab)*s+ass*ab*blend(mode,b,s)+(1-ass)*ab*b
+                              rgb.append(q(co/ao if ao else F(0)))
+                          cases.append(dict(mode=mode,backdropRGBA8=[*cb,ab8],sourceRGBA8=[*cs,as8],expectedStraightRGBA=[*rgb,q(ao)]))
+          assert len(cases)==3072
+          assert all(0<=F(*c)<=1 for case in cases for c in case['expectedStraightRGBA'])
+          write('compositing-cases.json',dict(schema=1,description='Original source-over arithmetic reference cases. Expected channels are exact normalized rational pairs [numerator,denominator]. Inputs represent linear channel values, not encoded sRGB. Transparent output uses canonical zero RGB.',cases=cases))
+          paths=[]
+          for hz in (60,120,240):
+              for shape in ('line','circle','corner','pressure-ramp'):
+                  points=[]
+                  for i in range(hz+1):
+                      t=i/hz
+                      if shape=='circle':x,y=128+60*math.cos(t*2*math.pi),128+60*math.sin(t*2*math.pi)
+                      elif shape=='corner':x,y=(32+192*t,32) if t<=.5 else (128,32+192*(t-.5))
+                      else:x,y=32+192*t,128
+                      pressure=t if shape=='pressure-ramp' else .65
+                      points.append(dict(t_ms=round(t*1000,6),x=round(x,6),y=round(y,6),pressure=round(pressure,6)))
+                  paths.append(dict(id=shape+'-'+str(hz)+'hz',sampleRateHz=hz,points=points))
+          assert len(paths)==12
+          write('stroke-input-cases.json',dict(schema=1,description='Original synthetic one-second paths at three sampling rates. Coordinate and pressure inputs only; no claimed expected raster output.',cases=paths))
+          (root/'README.md').write_text('Original CG Art Studio regression fixtures. Not third-party assets. Reference arithmetic must be tested against the intended color-space and alpha representation. Synthetic paths support sampling-rate invariance checks but are not golden images. No executable code included.\n')
+          files=[]
+          for p in sorted(root.iterdir()):
+              if p.name=='manifest.json':continue
+              files.append(dict(path=p.name,bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
+          write('manifest.json',dict(origin='Original generated regression data',compositingCases=len(cases),strokeCases=len(paths),files=files))
+          PY
+      - name: Commit verified assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/upstream/mypaint-benchmark-fixtures assets/upstream/cg-original-regression
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Collect batch 18: watercolor, classic painting brushes and textures'
+          git pull --rebase origin main
+          git push origin HEAD:main
