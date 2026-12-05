@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/altercation/solarized",
+  "commit": "62f656a02f93c5190a8753159e34b385588d5ff3",
+  "license": "MIT",
+  "note": "Original ASE and GPL swatches by Ethan Schoonover with license.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1061,
+      "sha256": "494aefdabf86acce06bd63001ad8aedad4ee38da23509d3f917d95aa3368b9a6",
+      "gitBlobSha": "ee08d7e44f15108ef5359550399dad55955b56ca"
+    },
+    {
+      "path": "adobe-swatches-solarized/solarized.ase",
+      "bytes": 950,
+      "sha256": "62f1dabbcd7d36fc6c024d24f528644c13afbfc3ee4712e11a3a63d3df53d419",
+      "gitBlobSha": "c903433b82b3bc7873cf438f1333e656dbf7d59e"
+    },
+    {
+      "path": "gimp-palette-solarized/solarized.gpl",
+      "bytes": 496,
+      "sha256": "8911c4134912d50fd390980e5e501795c246678dd70478de0a9ed6497dac5ada",
+      "gitBlobSha": "40b86e5a8919b524cffd7ce02f1c6023a91ab67e"
+    }
+  ]
+}

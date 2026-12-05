@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/nordtheme/nord",
+  "commit": "1cef71605416a222e57225b544540ce0fcec18d4",
+  "license": "MIT",
+  "note": "Original ASE and GPL swatches, with license. GPL here denotes GIMP palette file format, not software license.",
+  "files": [
+    {
+      "path": "license",
+      "bytes": 1132,
+      "sha256": "25ac8188d670bd2ad2ce2f4f55ab88573010ee9f7a4502543cb1eea1e2274f8a",
+      "gitBlobSha": "996f8fb61226844c6bbd2167a8b1a118be10609f"
+    },
+    {
+      "path": "src/swatches/nord.ase",
+      "bytes": 656,
+      "sha256": "bcb634f493c61e5bc609a2066a2c006a810e532fbb86c68b915da41e5d356676",
+      "gitBlobSha": "4efa27728e888aa74678f05086a95368e4211ec6"
+    },
+    {
+      "path": "src/swatches/nord.gpl",
+      "bytes": 318,
+      "sha256": "03977779e33941b408867b7e680481e70a6371177b027c891933230121d59594",
+      "gitBlobSha": "addfe14ddacd40856a928dae083f01bf4b3c38cc"
+    }
+  ]
+}

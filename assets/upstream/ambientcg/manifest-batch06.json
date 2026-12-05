@@ -1,0 +1,59 @@
+{
+  "provider": "ambientCG",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://docs.ambientcg.com/license/",
+  "assets": [
+    {
+      "id": "Paper007",
+      "status": "failed",
+      "error": "Command '['curl', '--fail', '--location', '--retry', '1', '--max-time', '75', '--max-filesize', '30000000', '--user-agent', 'CGArtStudio-AssetCollector/1.0', '--output', '/tmp/tmpd6vq1van/Paper007_1K-JPG.zip', 'https://ambientcg.com/get?file=Paper007_1K-JPG.zip']' returned non-zero exit status 22."
+    },
+    {
+      "id": "Paper008",
+      "status": "failed",
+      "error": "Command '['curl', '--fail', '--location', '--retry', '1', '--max-time', '75', '--max-filesize', '30000000', '--user-agent', 'CGArtStudio-AssetCollector/1.0', '--output', '/tmp/tmpe_ri7_uo/Paper008_1K-JPG.zip', 'https://ambientcg.com/get?file=Paper008_1K-JPG.zip']' returned non-zero exit status 22."
+    },
+    {
+      "id": "Paper009",
+      "status": "failed",
+      "error": "Command '['curl', '--fail', '--location', '--retry', '1', '--max-time', '75', '--max-filesize', '30000000', '--user-agent', 'CGArtStudio-AssetCollector/1.0', '--output', '/tmp/tmp59aj9kpf/Paper009_1K-JPG.zip', 'https://ambientcg.com/get?file=Paper009_1K-JPG.zip']' returned non-zero exit status 22."
+    },
+    {
+      "id": "Paper010",
+      "status": "failed",
+      "error": "Command '['curl', '--fail', '--location', '--retry', '1', '--max-time', '75', '--max-filesize', '30000000', '--user-agent', 'CGArtStudio-AssetCollector/1.0', '--output', '/tmp/tmpzj_o104c/Paper010_1K-JPG.zip', 'https://ambientcg.com/get?file=Paper010_1K-JPG.zip']' returned non-zero exit status 22."
+    },
+    {
+      "id": "Paper011",
+      "status": "failed",
+      "error": "Command '['curl', '--fail', '--location', '--retry', '1', '--max-time', '75', '--max-filesize', '30000000', '--user-agent', 'CGArtStudio-AssetCollector/1.0', '--output', '/tmp/tmpr0e_88qq/Paper011_1K-JPG.zip', 'https://ambientcg.com/get?file=Paper011_1K-JPG.zip']' returned non-zero exit status 22."
+    },
+    {
+      "id": "Paper012",
+      "status": "failed",
+      "error": "Command '['curl', '--fail', '--location', '--retry', '1', '--max-time', '75', '--max-filesize', '30000000', '--user-agent', 'CGArtStudio-AssetCollector/1.0', '--output', '/tmp/tmpmd9pb0ry/Paper012_1K-JPG.zip', 'https://ambientcg.com/get?file=Paper012_1K-JPG.zip']' returned non-zero exit status 22."
+    },
+    {
+      "id": "Paint001",
+      "file": "Paint001_1K-JPG.zip",
+      "bytes": 6224272,
+      "sha256": "f0d63dea4b9ceb21ab6defe391c04cbab175ff37e5194c6466ebbd6515df6a94",
+      "archiveMembers": 11,
+      "source": "https://ambientcg.com/view?id=Paint001",
+      "download": "https://ambientcg.com/get?file=Paint001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Paint002",
+      "file": "Paint002_1K-JPG.zip",
+      "bytes": 6994593,
+      "sha256": "348a03f9bde39116e954721fa873e3fc535656c137728b53b939a975b867f7c7",
+      "archiveMembers": 11,
+      "source": "https://ambientcg.com/view?id=Paint002",
+      "download": "https://ambientcg.com/get?file=Paint002_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    }
+  ]
+}
