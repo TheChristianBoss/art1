@@ -1,0 +1,5956 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results.",
+  "interpretation": {
+    "export-timestamp": "Integer microsecond timestamps from absolute rational frame index, floor rounding; duration is next timestamp minus current, avoiding accumulation of per-frame rounding error. Not a codec timebase requirement.",
+    "audio-boundary": "Nearest sample boundary for absolute rational frame start, ties rounded upward. No audio device latency or resampling simulation.",
+    "sprite-sheet": "Fixed cell dimensions, row-major placement, requested column count retained even if final row partially empty; no margins or padding. Only geometry, no rendered image.",
+    "transparent-export": "Expected decoded straight RGBA8 equality for a lossless export policy that preserves hidden RGB; not a claim that GIF, video codecs, or all PNG implementations preserve hidden RGB."
+  },
+  "counts": {
+    "export-timestamp": 72,
+    "audio-boundary": 75,
+    "sprite-sheet": 48,
+    "transparent-export": 24
+  },
+  "cases": [
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-12-1-0",
+      "input": {
+        "fpsNumerator": 12,
+        "fpsDenominator": 1,
+        "frame": 0,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 0,
+        "duration": 83333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-12-1-1",
+      "input": {
+        "fpsNumerator": 12,
+        "fpsDenominator": 1,
+        "frame": 1,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 83333,
+        "duration": 83333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-12-1-2",
+      "input": {
+        "fpsNumerator": 12,
+        "fpsDenominator": 1,
+        "frame": 2,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 166666,
+        "duration": 83334
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-12-1-29",
+      "input": {
+        "fpsNumerator": 12,
+        "fpsDenominator": 1,
+        "frame": 29,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 2416666,
+        "duration": 83334
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-12-1-59",
+      "input": {
+        "fpsNumerator": 12,
+        "fpsDenominator": 1,
+        "frame": 59,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 4916666,
+        "duration": 83334
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-12-1-1000",
+      "input": {
+        "fpsNumerator": 12,
+        "fpsDenominator": 1,
+        "frame": 1000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 83333333,
+        "duration": 83333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-12-1-10000",
+      "input": {
+        "fpsNumerator": 12,
+        "fpsDenominator": 1,
+        "frame": 10000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 833333333,
+        "duration": 83333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-12-1-100000",
+      "input": {
+        "fpsNumerator": 12,
+        "fpsDenominator": 1,
+        "frame": 100000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 8333333333,
+        "duration": 83333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24-1-0",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "frame": 0,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 0,
+        "duration": 41666
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24-1-1",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "frame": 1,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 41666,
+        "duration": 41667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24-1-2",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "frame": 2,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 83333,
+        "duration": 41667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24-1-29",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "frame": 29,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 1208333,
+        "duration": 41667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24-1-59",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "frame": 59,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 2458333,
+        "duration": 41667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24-1-1000",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "frame": 1000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 41666666,
+        "duration": 41667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24-1-10000",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "frame": 10000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 416666666,
+        "duration": 41667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24-1-100000",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "frame": 100000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 4166666666,
+        "duration": 41667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-25-1-0",
+      "input": {
+        "fpsNumerator": 25,
+        "fpsDenominator": 1,
+        "frame": 0,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 0,
+        "duration": 40000
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-25-1-1",
+      "input": {
+        "fpsNumerator": 25,
+        "fpsDenominator": 1,
+        "frame": 1,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 40000,
+        "duration": 40000
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-25-1-2",
+      "input": {
+        "fpsNumerator": 25,
+        "fpsDenominator": 1,
+        "frame": 2,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 80000,
+        "duration": 40000
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-25-1-29",
+      "input": {
+        "fpsNumerator": 25,
+        "fpsDenominator": 1,
+        "frame": 29,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 1160000,
+        "duration": 40000
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-25-1-59",
+      "input": {
+        "fpsNumerator": 25,
+        "fpsDenominator": 1,
+        "frame": 59,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 2360000,
+        "duration": 40000
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-25-1-1000",
+      "input": {
+        "fpsNumerator": 25,
+        "fpsDenominator": 1,
+        "frame": 1000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 40000000,
+        "duration": 40000
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-25-1-10000",
+      "input": {
+        "fpsNumerator": 25,
+        "fpsDenominator": 1,
+        "frame": 10000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 400000000,
+        "duration": 40000
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-25-1-100000",
+      "input": {
+        "fpsNumerator": 25,
+        "fpsDenominator": 1,
+        "frame": 100000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 4000000000,
+        "duration": 40000
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30-1-0",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "frame": 0,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 0,
+        "duration": 33333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30-1-1",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "frame": 1,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 33333,
+        "duration": 33333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30-1-2",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "frame": 2,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 66666,
+        "duration": 33334
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30-1-29",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "frame": 29,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 966666,
+        "duration": 33334
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30-1-59",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "frame": 59,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 1966666,
+        "duration": 33334
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30-1-1000",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "frame": 1000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 33333333,
+        "duration": 33333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30-1-10000",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "frame": 10000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 333333333,
+        "duration": 33333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30-1-100000",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "frame": 100000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 3333333333,
+        "duration": 33333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60-1-0",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "frame": 0,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 0,
+        "duration": 16666
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60-1-1",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "frame": 1,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 16666,
+        "duration": 16667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60-1-2",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "frame": 2,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 33333,
+        "duration": 16667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60-1-29",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "frame": 29,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 483333,
+        "duration": 16667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60-1-59",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "frame": 59,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 983333,
+        "duration": 16667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60-1-1000",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "frame": 1000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 16666666,
+        "duration": 16667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60-1-10000",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "frame": 10000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 166666666,
+        "duration": 16667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60-1-100000",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "frame": 100000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 1666666666,
+        "duration": 16667
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-120-1-0",
+      "input": {
+        "fpsNumerator": 120,
+        "fpsDenominator": 1,
+        "frame": 0,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 0,
+        "duration": 8333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-120-1-1",
+      "input": {
+        "fpsNumerator": 120,
+        "fpsDenominator": 1,
+        "frame": 1,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 8333,
+        "duration": 8333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-120-1-2",
+      "input": {
+        "fpsNumerator": 120,
+        "fpsDenominator": 1,
+        "frame": 2,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 16666,
+        "duration": 8334
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-120-1-29",
+      "input": {
+        "fpsNumerator": 120,
+        "fpsDenominator": 1,
+        "frame": 29,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 241666,
+        "duration": 8334
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-120-1-59",
+      "input": {
+        "fpsNumerator": 120,
+        "fpsDenominator": 1,
+        "frame": 59,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 491666,
+        "duration": 8334
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-120-1-1000",
+      "input": {
+        "fpsNumerator": 120,
+        "fpsDenominator": 1,
+        "frame": 1000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 8333333,
+        "duration": 8333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-120-1-10000",
+      "input": {
+        "fpsNumerator": 120,
+        "fpsDenominator": 1,
+        "frame": 10000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 83333333,
+        "duration": 8333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-120-1-100000",
+      "input": {
+        "fpsNumerator": 120,
+        "fpsDenominator": 1,
+        "frame": 100000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 833333333,
+        "duration": 8333
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24000-1001-0",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "frame": 0,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 0,
+        "duration": 41708
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24000-1001-1",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "frame": 1,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 41708,
+        "duration": 41708
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24000-1001-2",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "frame": 2,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 83416,
+        "duration": 41709
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24000-1001-29",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "frame": 29,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 1209541,
+        "duration": 41709
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24000-1001-59",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "frame": 59,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 2460791,
+        "duration": 41709
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24000-1001-1000",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "frame": 1000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 41708333,
+        "duration": 41708
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24000-1001-10000",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "frame": 10000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 417083333,
+        "duration": 41708
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-24000-1001-100000",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "frame": 100000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 4170833333,
+        "duration": 41708
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30000-1001-0",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "frame": 0,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 0,
+        "duration": 33366
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30000-1001-1",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "frame": 1,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 33366,
+        "duration": 33367
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30000-1001-2",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "frame": 2,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 66733,
+        "duration": 33367
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30000-1001-29",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "frame": 29,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 967633,
+        "duration": 33367
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30000-1001-59",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "frame": 59,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 1968633,
+        "duration": 33367
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30000-1001-1000",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "frame": 1000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 33366666,
+        "duration": 33367
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30000-1001-10000",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "frame": 10000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 333666666,
+        "duration": 33367
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-30000-1001-100000",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "frame": 100000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 3336666666,
+        "duration": 33367
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60000-1001-0",
+      "input": {
+        "fpsNumerator": 60000,
+        "fpsDenominator": 1001,
+        "frame": 0,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 0,
+        "duration": 16683
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60000-1001-1",
+      "input": {
+        "fpsNumerator": 60000,
+        "fpsDenominator": 1001,
+        "frame": 1,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 16683,
+        "duration": 16683
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60000-1001-2",
+      "input": {
+        "fpsNumerator": 60000,
+        "fpsDenominator": 1001,
+        "frame": 2,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 33366,
+        "duration": 16684
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60000-1001-29",
+      "input": {
+        "fpsNumerator": 60000,
+        "fpsDenominator": 1001,
+        "frame": 29,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 483816,
+        "duration": 16684
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60000-1001-59",
+      "input": {
+        "fpsNumerator": 60000,
+        "fpsDenominator": 1001,
+        "frame": 59,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 984316,
+        "duration": 16684
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60000-1001-1000",
+      "input": {
+        "fpsNumerator": 60000,
+        "fpsDenominator": 1001,
+        "frame": 1000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 16683333,
+        "duration": 16683
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60000-1001-10000",
+      "input": {
+        "fpsNumerator": 60000,
+        "fpsDenominator": 1001,
+        "frame": 10000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 166833333,
+        "duration": 16683
+      }
+    },
+    {
+      "category": "export-timestamp",
+      "id": "export-timestamp-60000-1001-100000",
+      "input": {
+        "fpsNumerator": 60000,
+        "fpsDenominator": 1001,
+        "frame": 100000,
+        "timebase": 1000000
+      },
+      "expected": {
+        "pts": 1668333333,
+        "duration": 16683
+      }
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-44100-0",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-44100-1",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 1
+      },
+      "expected": 1838
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-44100-24",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 24
+      },
+      "expected": 44100
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-44100-1000",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 1000
+      },
+      "expected": 1837500
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-44100-100000",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 100000
+      },
+      "expected": 183750000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-48000-0",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-48000-1",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 1
+      },
+      "expected": 2000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-48000-24",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 24
+      },
+      "expected": 48000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-48000-1000",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 1000
+      },
+      "expected": 2000000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-48000-100000",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 100000
+      },
+      "expected": 200000000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-96000-0",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-96000-1",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 1
+      },
+      "expected": 4000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-96000-24",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 24
+      },
+      "expected": 96000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-96000-1000",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 1000
+      },
+      "expected": 4000000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24-1-96000-100000",
+      "input": {
+        "fpsNumerator": 24,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 100000
+      },
+      "expected": 400000000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-44100-0",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-44100-1",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 1
+      },
+      "expected": 1470
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-44100-24",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 24
+      },
+      "expected": 35280
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-44100-1000",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 1000
+      },
+      "expected": 1470000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-44100-100000",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 100000
+      },
+      "expected": 147000000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-48000-0",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-48000-1",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 1
+      },
+      "expected": 1600
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-48000-24",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 24
+      },
+      "expected": 38400
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-48000-1000",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 1000
+      },
+      "expected": 1600000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-48000-100000",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 100000
+      },
+      "expected": 160000000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-96000-0",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-96000-1",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 1
+      },
+      "expected": 3200
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-96000-24",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 24
+      },
+      "expected": 76800
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-96000-1000",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 1000
+      },
+      "expected": 3200000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30-1-96000-100000",
+      "input": {
+        "fpsNumerator": 30,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 100000
+      },
+      "expected": 320000000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-44100-0",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-44100-1",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 1
+      },
+      "expected": 735
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-44100-24",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 24
+      },
+      "expected": 17640
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-44100-1000",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 1000
+      },
+      "expected": 735000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-44100-100000",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 44100,
+        "frame": 100000
+      },
+      "expected": 73500000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-48000-0",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-48000-1",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 1
+      },
+      "expected": 800
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-48000-24",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 24
+      },
+      "expected": 19200
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-48000-1000",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 1000
+      },
+      "expected": 800000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-48000-100000",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 48000,
+        "frame": 100000
+      },
+      "expected": 80000000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-96000-0",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-96000-1",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 1
+      },
+      "expected": 1600
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-96000-24",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 24
+      },
+      "expected": 38400
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-96000-1000",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 1000
+      },
+      "expected": 1600000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-60-1-96000-100000",
+      "input": {
+        "fpsNumerator": 60,
+        "fpsDenominator": 1,
+        "sampleRate": 96000,
+        "frame": 100000
+      },
+      "expected": 160000000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-44100-0",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 44100,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-44100-1",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 44100,
+        "frame": 1
+      },
+      "expected": 1839
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-44100-24",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 44100,
+        "frame": 24
+      },
+      "expected": 44144
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-44100-1000",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 44100,
+        "frame": 1000
+      },
+      "expected": 1839338
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-44100-100000",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 44100,
+        "frame": 100000
+      },
+      "expected": 183933750
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-48000-0",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 48000,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-48000-1",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 48000,
+        "frame": 1
+      },
+      "expected": 2002
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-48000-24",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 48000,
+        "frame": 24
+      },
+      "expected": 48048
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-48000-1000",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 48000,
+        "frame": 1000
+      },
+      "expected": 2002000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-48000-100000",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 48000,
+        "frame": 100000
+      },
+      "expected": 200200000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-96000-0",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 96000,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-96000-1",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 96000,
+        "frame": 1
+      },
+      "expected": 4004
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-96000-24",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 96000,
+        "frame": 24
+      },
+      "expected": 96096
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-96000-1000",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 96000,
+        "frame": 1000
+      },
+      "expected": 4004000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-24000-1001-96000-100000",
+      "input": {
+        "fpsNumerator": 24000,
+        "fpsDenominator": 1001,
+        "sampleRate": 96000,
+        "frame": 100000
+      },
+      "expected": 400400000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-44100-0",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 44100,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-44100-1",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 44100,
+        "frame": 1
+      },
+      "expected": 1471
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-44100-24",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 44100,
+        "frame": 24
+      },
+      "expected": 35315
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-44100-1000",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 44100,
+        "frame": 1000
+      },
+      "expected": 1471470
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-44100-100000",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 44100,
+        "frame": 100000
+      },
+      "expected": 147147000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-48000-0",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 48000,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-48000-1",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 48000,
+        "frame": 1
+      },
+      "expected": 1602
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-48000-24",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 48000,
+        "frame": 24
+      },
+      "expected": 38438
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-48000-1000",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 48000,
+        "frame": 1000
+      },
+      "expected": 1601600
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-48000-100000",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 48000,
+        "frame": 100000
+      },
+      "expected": 160160000
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-96000-0",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 96000,
+        "frame": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-96000-1",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 96000,
+        "frame": 1
+      },
+      "expected": 3203
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-96000-24",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 96000,
+        "frame": 24
+      },
+      "expected": 76877
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-96000-1000",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 96000,
+        "frame": 1000
+      },
+      "expected": 3203200
+    },
+    {
+      "category": "audio-boundary",
+      "id": "audio-boundary-30000-1001-96000-100000",
+      "input": {
+        "fpsNumerator": 30000,
+        "fpsDenominator": 1001,
+        "sampleRate": 96000,
+        "frame": 100000
+      },
+      "expected": 320320000
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-1-1-16-16",
+      "input": {
+        "count": 1,
+        "columns": 1,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 16,
+        "height": 16,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-1-1-32-48",
+      "input": {
+        "count": 1,
+        "columns": 1,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 32,
+        "height": 48,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-1-2-16-16",
+      "input": {
+        "count": 1,
+        "columns": 2,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 32,
+        "height": 16,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-1-2-32-48",
+      "input": {
+        "count": 1,
+        "columns": 2,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 64,
+        "height": 48,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-1-4-16-16",
+      "input": {
+        "count": 1,
+        "columns": 4,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 64,
+        "height": 16,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-1-4-32-48",
+      "input": {
+        "count": 1,
+        "columns": 4,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 128,
+        "height": 48,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-1-8-16-16",
+      "input": {
+        "count": 1,
+        "columns": 8,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 128,
+        "height": 16,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-1-8-32-48",
+      "input": {
+        "count": 1,
+        "columns": 8,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 256,
+        "height": 48,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-2-1-16-16",
+      "input": {
+        "count": 2,
+        "columns": 1,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 16,
+        "height": 32,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 0,
+            "y": 16
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-2-1-32-48",
+      "input": {
+        "count": 2,
+        "columns": 1,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 32,
+        "height": 96,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 0,
+            "y": 48
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-2-2-16-16",
+      "input": {
+        "count": 2,
+        "columns": 2,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 32,
+        "height": 16,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-2-2-32-48",
+      "input": {
+        "count": 2,
+        "columns": 2,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 64,
+        "height": 48,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-2-4-16-16",
+      "input": {
+        "count": 2,
+        "columns": 4,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 64,
+        "height": 16,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-2-4-32-48",
+      "input": {
+        "count": 2,
+        "columns": 4,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 128,
+        "height": 48,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-2-8-16-16",
+      "input": {
+        "count": 2,
+        "columns": 8,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 128,
+        "height": 16,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-2-8-32-48",
+      "input": {
+        "count": 2,
+        "columns": 8,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 256,
+        "height": 48,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-5-1-16-16",
+      "input": {
+        "count": 5,
+        "columns": 1,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 16,
+        "height": 80,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 32
+          },
+          {
+            "frame": 3,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 64
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-5-1-32-48",
+      "input": {
+        "count": 5,
+        "columns": 1,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 32,
+        "height": 240,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 3,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 192
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-5-2-16-16",
+      "input": {
+        "count": 5,
+        "columns": 2,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 32,
+        "height": 48,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 3,
+            "x": 16,
+            "y": 16
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 32
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-5-2-32-48",
+      "input": {
+        "count": 5,
+        "columns": 2,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 64,
+        "height": 144,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 3,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 96
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-5-4-16-16",
+      "input": {
+        "count": 5,
+        "columns": 4,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 64,
+        "height": 32,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 48,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 16
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-5-4-32-48",
+      "input": {
+        "count": 5,
+        "columns": 4,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 128,
+        "height": 96,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 64,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 96,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 48
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-5-8-16-16",
+      "input": {
+        "count": 5,
+        "columns": 8,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 128,
+        "height": 16,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 48,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 64,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-5-8-32-48",
+      "input": {
+        "count": 5,
+        "columns": 8,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 256,
+        "height": 48,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 64,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 96,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 128,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-16-1-16-16",
+      "input": {
+        "count": 16,
+        "columns": 1,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 16,
+        "height": 256,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 32
+          },
+          {
+            "frame": 3,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 64
+          },
+          {
+            "frame": 5,
+            "x": 0,
+            "y": 80
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 7,
+            "x": 0,
+            "y": 112
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 128
+          },
+          {
+            "frame": 9,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 160
+          },
+          {
+            "frame": 11,
+            "x": 0,
+            "y": 176
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 192
+          },
+          {
+            "frame": 13,
+            "x": 0,
+            "y": 208
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 224
+          },
+          {
+            "frame": 15,
+            "x": 0,
+            "y": 240
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-16-1-32-48",
+      "input": {
+        "count": 16,
+        "columns": 1,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 32,
+        "height": 768,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 3,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 192
+          },
+          {
+            "frame": 5,
+            "x": 0,
+            "y": 240
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 288
+          },
+          {
+            "frame": 7,
+            "x": 0,
+            "y": 336
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 384
+          },
+          {
+            "frame": 9,
+            "x": 0,
+            "y": 432
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 480
+          },
+          {
+            "frame": 11,
+            "x": 0,
+            "y": 528
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 576
+          },
+          {
+            "frame": 13,
+            "x": 0,
+            "y": 624
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 672
+          },
+          {
+            "frame": 15,
+            "x": 0,
+            "y": 720
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-16-2-16-16",
+      "input": {
+        "count": 16,
+        "columns": 2,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 32,
+        "height": 128,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 3,
+            "x": 16,
+            "y": 16
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 32
+          },
+          {
+            "frame": 5,
+            "x": 16,
+            "y": 32
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 7,
+            "x": 16,
+            "y": 48
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 64
+          },
+          {
+            "frame": 9,
+            "x": 16,
+            "y": 64
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 80
+          },
+          {
+            "frame": 11,
+            "x": 16,
+            "y": 80
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 13,
+            "x": 16,
+            "y": 96
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 112
+          },
+          {
+            "frame": 15,
+            "x": 16,
+            "y": 112
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-16-2-32-48",
+      "input": {
+        "count": 16,
+        "columns": 2,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 64,
+        "height": 384,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 3,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 5,
+            "x": 32,
+            "y": 96
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 7,
+            "x": 32,
+            "y": 144
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 192
+          },
+          {
+            "frame": 9,
+            "x": 32,
+            "y": 192
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 240
+          },
+          {
+            "frame": 11,
+            "x": 32,
+            "y": 240
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 288
+          },
+          {
+            "frame": 13,
+            "x": 32,
+            "y": 288
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 336
+          },
+          {
+            "frame": 15,
+            "x": 32,
+            "y": 336
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-16-4-16-16",
+      "input": {
+        "count": 16,
+        "columns": 4,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 64,
+        "height": 64,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 48,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 5,
+            "x": 16,
+            "y": 16
+          },
+          {
+            "frame": 6,
+            "x": 32,
+            "y": 16
+          },
+          {
+            "frame": 7,
+            "x": 48,
+            "y": 16
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 32
+          },
+          {
+            "frame": 9,
+            "x": 16,
+            "y": 32
+          },
+          {
+            "frame": 10,
+            "x": 32,
+            "y": 32
+          },
+          {
+            "frame": 11,
+            "x": 48,
+            "y": 32
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 13,
+            "x": 16,
+            "y": 48
+          },
+          {
+            "frame": 14,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 15,
+            "x": 48,
+            "y": 48
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-16-4-32-48",
+      "input": {
+        "count": 16,
+        "columns": 4,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 128,
+        "height": 192,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 64,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 96,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 5,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 6,
+            "x": 64,
+            "y": 48
+          },
+          {
+            "frame": 7,
+            "x": 96,
+            "y": 48
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 9,
+            "x": 32,
+            "y": 96
+          },
+          {
+            "frame": 10,
+            "x": 64,
+            "y": 96
+          },
+          {
+            "frame": 11,
+            "x": 96,
+            "y": 96
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 13,
+            "x": 32,
+            "y": 144
+          },
+          {
+            "frame": 14,
+            "x": 64,
+            "y": 144
+          },
+          {
+            "frame": 15,
+            "x": 96,
+            "y": 144
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-16-8-16-16",
+      "input": {
+        "count": 16,
+        "columns": 8,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 128,
+        "height": 32,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 48,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 64,
+            "y": 0
+          },
+          {
+            "frame": 5,
+            "x": 80,
+            "y": 0
+          },
+          {
+            "frame": 6,
+            "x": 96,
+            "y": 0
+          },
+          {
+            "frame": 7,
+            "x": 112,
+            "y": 0
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 9,
+            "x": 16,
+            "y": 16
+          },
+          {
+            "frame": 10,
+            "x": 32,
+            "y": 16
+          },
+          {
+            "frame": 11,
+            "x": 48,
+            "y": 16
+          },
+          {
+            "frame": 12,
+            "x": 64,
+            "y": 16
+          },
+          {
+            "frame": 13,
+            "x": 80,
+            "y": 16
+          },
+          {
+            "frame": 14,
+            "x": 96,
+            "y": 16
+          },
+          {
+            "frame": 15,
+            "x": 112,
+            "y": 16
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-16-8-32-48",
+      "input": {
+        "count": 16,
+        "columns": 8,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 256,
+        "height": 96,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 64,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 96,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 128,
+            "y": 0
+          },
+          {
+            "frame": 5,
+            "x": 160,
+            "y": 0
+          },
+          {
+            "frame": 6,
+            "x": 192,
+            "y": 0
+          },
+          {
+            "frame": 7,
+            "x": 224,
+            "y": 0
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 9,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 10,
+            "x": 64,
+            "y": 48
+          },
+          {
+            "frame": 11,
+            "x": 96,
+            "y": 48
+          },
+          {
+            "frame": 12,
+            "x": 128,
+            "y": 48
+          },
+          {
+            "frame": 13,
+            "x": 160,
+            "y": 48
+          },
+          {
+            "frame": 14,
+            "x": 192,
+            "y": 48
+          },
+          {
+            "frame": 15,
+            "x": 224,
+            "y": 48
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-17-1-16-16",
+      "input": {
+        "count": 17,
+        "columns": 1,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 16,
+        "height": 272,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 32
+          },
+          {
+            "frame": 3,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 64
+          },
+          {
+            "frame": 5,
+            "x": 0,
+            "y": 80
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 7,
+            "x": 0,
+            "y": 112
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 128
+          },
+          {
+            "frame": 9,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 160
+          },
+          {
+            "frame": 11,
+            "x": 0,
+            "y": 176
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 192
+          },
+          {
+            "frame": 13,
+            "x": 0,
+            "y": 208
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 224
+          },
+          {
+            "frame": 15,
+            "x": 0,
+            "y": 240
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 256
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-17-1-32-48",
+      "input": {
+        "count": 17,
+        "columns": 1,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 32,
+        "height": 816,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 3,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 192
+          },
+          {
+            "frame": 5,
+            "x": 0,
+            "y": 240
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 288
+          },
+          {
+            "frame": 7,
+            "x": 0,
+            "y": 336
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 384
+          },
+          {
+            "frame": 9,
+            "x": 0,
+            "y": 432
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 480
+          },
+          {
+            "frame": 11,
+            "x": 0,
+            "y": 528
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 576
+          },
+          {
+            "frame": 13,
+            "x": 0,
+            "y": 624
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 672
+          },
+          {
+            "frame": 15,
+            "x": 0,
+            "y": 720
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 768
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-17-2-16-16",
+      "input": {
+        "count": 17,
+        "columns": 2,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 32,
+        "height": 144,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 3,
+            "x": 16,
+            "y": 16
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 32
+          },
+          {
+            "frame": 5,
+            "x": 16,
+            "y": 32
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 7,
+            "x": 16,
+            "y": 48
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 64
+          },
+          {
+            "frame": 9,
+            "x": 16,
+            "y": 64
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 80
+          },
+          {
+            "frame": 11,
+            "x": 16,
+            "y": 80
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 13,
+            "x": 16,
+            "y": 96
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 112
+          },
+          {
+            "frame": 15,
+            "x": 16,
+            "y": 112
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 128
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-17-2-32-48",
+      "input": {
+        "count": 17,
+        "columns": 2,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 64,
+        "height": 432,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 3,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 5,
+            "x": 32,
+            "y": 96
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 7,
+            "x": 32,
+            "y": 144
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 192
+          },
+          {
+            "frame": 9,
+            "x": 32,
+            "y": 192
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 240
+          },
+          {
+            "frame": 11,
+            "x": 32,
+            "y": 240
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 288
+          },
+          {
+            "frame": 13,
+            "x": 32,
+            "y": 288
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 336
+          },
+          {
+            "frame": 15,
+            "x": 32,
+            "y": 336
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 384
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-17-4-16-16",
+      "input": {
+        "count": 17,
+        "columns": 4,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 64,
+        "height": 80,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 48,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 5,
+            "x": 16,
+            "y": 16
+          },
+          {
+            "frame": 6,
+            "x": 32,
+            "y": 16
+          },
+          {
+            "frame": 7,
+            "x": 48,
+            "y": 16
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 32
+          },
+          {
+            "frame": 9,
+            "x": 16,
+            "y": 32
+          },
+          {
+            "frame": 10,
+            "x": 32,
+            "y": 32
+          },
+          {
+            "frame": 11,
+            "x": 48,
+            "y": 32
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 13,
+            "x": 16,
+            "y": 48
+          },
+          {
+            "frame": 14,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 15,
+            "x": 48,
+            "y": 48
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 64
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-17-4-32-48",
+      "input": {
+        "count": 17,
+        "columns": 4,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 128,
+        "height": 240,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 64,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 96,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 5,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 6,
+            "x": 64,
+            "y": 48
+          },
+          {
+            "frame": 7,
+            "x": 96,
+            "y": 48
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 9,
+            "x": 32,
+            "y": 96
+          },
+          {
+            "frame": 10,
+            "x": 64,
+            "y": 96
+          },
+          {
+            "frame": 11,
+            "x": 96,
+            "y": 96
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 13,
+            "x": 32,
+            "y": 144
+          },
+          {
+            "frame": 14,
+            "x": 64,
+            "y": 144
+          },
+          {
+            "frame": 15,
+            "x": 96,
+            "y": 144
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 192
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-17-8-16-16",
+      "input": {
+        "count": 17,
+        "columns": 8,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 128,
+        "height": 48,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 48,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 64,
+            "y": 0
+          },
+          {
+            "frame": 5,
+            "x": 80,
+            "y": 0
+          },
+          {
+            "frame": 6,
+            "x": 96,
+            "y": 0
+          },
+          {
+            "frame": 7,
+            "x": 112,
+            "y": 0
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 9,
+            "x": 16,
+            "y": 16
+          },
+          {
+            "frame": 10,
+            "x": 32,
+            "y": 16
+          },
+          {
+            "frame": 11,
+            "x": 48,
+            "y": 16
+          },
+          {
+            "frame": 12,
+            "x": 64,
+            "y": 16
+          },
+          {
+            "frame": 13,
+            "x": 80,
+            "y": 16
+          },
+          {
+            "frame": 14,
+            "x": 96,
+            "y": 16
+          },
+          {
+            "frame": 15,
+            "x": 112,
+            "y": 16
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 32
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-17-8-32-48",
+      "input": {
+        "count": 17,
+        "columns": 8,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 256,
+        "height": 144,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 64,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 96,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 128,
+            "y": 0
+          },
+          {
+            "frame": 5,
+            "x": 160,
+            "y": 0
+          },
+          {
+            "frame": 6,
+            "x": 192,
+            "y": 0
+          },
+          {
+            "frame": 7,
+            "x": 224,
+            "y": 0
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 9,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 10,
+            "x": 64,
+            "y": 48
+          },
+          {
+            "frame": 11,
+            "x": 96,
+            "y": 48
+          },
+          {
+            "frame": 12,
+            "x": 128,
+            "y": 48
+          },
+          {
+            "frame": 13,
+            "x": 160,
+            "y": 48
+          },
+          {
+            "frame": 14,
+            "x": 192,
+            "y": 48
+          },
+          {
+            "frame": 15,
+            "x": 224,
+            "y": 48
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 96
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-31-1-16-16",
+      "input": {
+        "count": 31,
+        "columns": 1,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 16,
+        "height": 496,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 32
+          },
+          {
+            "frame": 3,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 64
+          },
+          {
+            "frame": 5,
+            "x": 0,
+            "y": 80
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 7,
+            "x": 0,
+            "y": 112
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 128
+          },
+          {
+            "frame": 9,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 160
+          },
+          {
+            "frame": 11,
+            "x": 0,
+            "y": 176
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 192
+          },
+          {
+            "frame": 13,
+            "x": 0,
+            "y": 208
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 224
+          },
+          {
+            "frame": 15,
+            "x": 0,
+            "y": 240
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 256
+          },
+          {
+            "frame": 17,
+            "x": 0,
+            "y": 272
+          },
+          {
+            "frame": 18,
+            "x": 0,
+            "y": 288
+          },
+          {
+            "frame": 19,
+            "x": 0,
+            "y": 304
+          },
+          {
+            "frame": 20,
+            "x": 0,
+            "y": 320
+          },
+          {
+            "frame": 21,
+            "x": 0,
+            "y": 336
+          },
+          {
+            "frame": 22,
+            "x": 0,
+            "y": 352
+          },
+          {
+            "frame": 23,
+            "x": 0,
+            "y": 368
+          },
+          {
+            "frame": 24,
+            "x": 0,
+            "y": 384
+          },
+          {
+            "frame": 25,
+            "x": 0,
+            "y": 400
+          },
+          {
+            "frame": 26,
+            "x": 0,
+            "y": 416
+          },
+          {
+            "frame": 27,
+            "x": 0,
+            "y": 432
+          },
+          {
+            "frame": 28,
+            "x": 0,
+            "y": 448
+          },
+          {
+            "frame": 29,
+            "x": 0,
+            "y": 464
+          },
+          {
+            "frame": 30,
+            "x": 0,
+            "y": 480
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-31-1-32-48",
+      "input": {
+        "count": 31,
+        "columns": 1,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 32,
+        "height": 1488,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 3,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 192
+          },
+          {
+            "frame": 5,
+            "x": 0,
+            "y": 240
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 288
+          },
+          {
+            "frame": 7,
+            "x": 0,
+            "y": 336
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 384
+          },
+          {
+            "frame": 9,
+            "x": 0,
+            "y": 432
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 480
+          },
+          {
+            "frame": 11,
+            "x": 0,
+            "y": 528
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 576
+          },
+          {
+            "frame": 13,
+            "x": 0,
+            "y": 624
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 672
+          },
+          {
+            "frame": 15,
+            "x": 0,
+            "y": 720
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 768
+          },
+          {
+            "frame": 17,
+            "x": 0,
+            "y": 816
+          },
+          {
+            "frame": 18,
+            "x": 0,
+            "y": 864
+          },
+          {
+            "frame": 19,
+            "x": 0,
+            "y": 912
+          },
+          {
+            "frame": 20,
+            "x": 0,
+            "y": 960
+          },
+          {
+            "frame": 21,
+            "x": 0,
+            "y": 1008
+          },
+          {
+            "frame": 22,
+            "x": 0,
+            "y": 1056
+          },
+          {
+            "frame": 23,
+            "x": 0,
+            "y": 1104
+          },
+          {
+            "frame": 24,
+            "x": 0,
+            "y": 1152
+          },
+          {
+            "frame": 25,
+            "x": 0,
+            "y": 1200
+          },
+          {
+            "frame": 26,
+            "x": 0,
+            "y": 1248
+          },
+          {
+            "frame": 27,
+            "x": 0,
+            "y": 1296
+          },
+          {
+            "frame": 28,
+            "x": 0,
+            "y": 1344
+          },
+          {
+            "frame": 29,
+            "x": 0,
+            "y": 1392
+          },
+          {
+            "frame": 30,
+            "x": 0,
+            "y": 1440
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-31-2-16-16",
+      "input": {
+        "count": 31,
+        "columns": 2,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 32,
+        "height": 256,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 3,
+            "x": 16,
+            "y": 16
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 32
+          },
+          {
+            "frame": 5,
+            "x": 16,
+            "y": 32
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 7,
+            "x": 16,
+            "y": 48
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 64
+          },
+          {
+            "frame": 9,
+            "x": 16,
+            "y": 64
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 80
+          },
+          {
+            "frame": 11,
+            "x": 16,
+            "y": 80
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 13,
+            "x": 16,
+            "y": 96
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 112
+          },
+          {
+            "frame": 15,
+            "x": 16,
+            "y": 112
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 128
+          },
+          {
+            "frame": 17,
+            "x": 16,
+            "y": 128
+          },
+          {
+            "frame": 18,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 19,
+            "x": 16,
+            "y": 144
+          },
+          {
+            "frame": 20,
+            "x": 0,
+            "y": 160
+          },
+          {
+            "frame": 21,
+            "x": 16,
+            "y": 160
+          },
+          {
+            "frame": 22,
+            "x": 0,
+            "y": 176
+          },
+          {
+            "frame": 23,
+            "x": 16,
+            "y": 176
+          },
+          {
+            "frame": 24,
+            "x": 0,
+            "y": 192
+          },
+          {
+            "frame": 25,
+            "x": 16,
+            "y": 192
+          },
+          {
+            "frame": 26,
+            "x": 0,
+            "y": 208
+          },
+          {
+            "frame": 27,
+            "x": 16,
+            "y": 208
+          },
+          {
+            "frame": 28,
+            "x": 0,
+            "y": 224
+          },
+          {
+            "frame": 29,
+            "x": 16,
+            "y": 224
+          },
+          {
+            "frame": 30,
+            "x": 0,
+            "y": 240
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-31-2-32-48",
+      "input": {
+        "count": 31,
+        "columns": 2,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 64,
+        "height": 768,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 3,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 5,
+            "x": 32,
+            "y": 96
+          },
+          {
+            "frame": 6,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 7,
+            "x": 32,
+            "y": 144
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 192
+          },
+          {
+            "frame": 9,
+            "x": 32,
+            "y": 192
+          },
+          {
+            "frame": 10,
+            "x": 0,
+            "y": 240
+          },
+          {
+            "frame": 11,
+            "x": 32,
+            "y": 240
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 288
+          },
+          {
+            "frame": 13,
+            "x": 32,
+            "y": 288
+          },
+          {
+            "frame": 14,
+            "x": 0,
+            "y": 336
+          },
+          {
+            "frame": 15,
+            "x": 32,
+            "y": 336
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 384
+          },
+          {
+            "frame": 17,
+            "x": 32,
+            "y": 384
+          },
+          {
+            "frame": 18,
+            "x": 0,
+            "y": 432
+          },
+          {
+            "frame": 19,
+            "x": 32,
+            "y": 432
+          },
+          {
+            "frame": 20,
+            "x": 0,
+            "y": 480
+          },
+          {
+            "frame": 21,
+            "x": 32,
+            "y": 480
+          },
+          {
+            "frame": 22,
+            "x": 0,
+            "y": 528
+          },
+          {
+            "frame": 23,
+            "x": 32,
+            "y": 528
+          },
+          {
+            "frame": 24,
+            "x": 0,
+            "y": 576
+          },
+          {
+            "frame": 25,
+            "x": 32,
+            "y": 576
+          },
+          {
+            "frame": 26,
+            "x": 0,
+            "y": 624
+          },
+          {
+            "frame": 27,
+            "x": 32,
+            "y": 624
+          },
+          {
+            "frame": 28,
+            "x": 0,
+            "y": 672
+          },
+          {
+            "frame": 29,
+            "x": 32,
+            "y": 672
+          },
+          {
+            "frame": 30,
+            "x": 0,
+            "y": 720
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-31-4-16-16",
+      "input": {
+        "count": 31,
+        "columns": 4,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 64,
+        "height": 128,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 48,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 5,
+            "x": 16,
+            "y": 16
+          },
+          {
+            "frame": 6,
+            "x": 32,
+            "y": 16
+          },
+          {
+            "frame": 7,
+            "x": 48,
+            "y": 16
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 32
+          },
+          {
+            "frame": 9,
+            "x": 16,
+            "y": 32
+          },
+          {
+            "frame": 10,
+            "x": 32,
+            "y": 32
+          },
+          {
+            "frame": 11,
+            "x": 48,
+            "y": 32
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 13,
+            "x": 16,
+            "y": 48
+          },
+          {
+            "frame": 14,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 15,
+            "x": 48,
+            "y": 48
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 64
+          },
+          {
+            "frame": 17,
+            "x": 16,
+            "y": 64
+          },
+          {
+            "frame": 18,
+            "x": 32,
+            "y": 64
+          },
+          {
+            "frame": 19,
+            "x": 48,
+            "y": 64
+          },
+          {
+            "frame": 20,
+            "x": 0,
+            "y": 80
+          },
+          {
+            "frame": 21,
+            "x": 16,
+            "y": 80
+          },
+          {
+            "frame": 22,
+            "x": 32,
+            "y": 80
+          },
+          {
+            "frame": 23,
+            "x": 48,
+            "y": 80
+          },
+          {
+            "frame": 24,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 25,
+            "x": 16,
+            "y": 96
+          },
+          {
+            "frame": 26,
+            "x": 32,
+            "y": 96
+          },
+          {
+            "frame": 27,
+            "x": 48,
+            "y": 96
+          },
+          {
+            "frame": 28,
+            "x": 0,
+            "y": 112
+          },
+          {
+            "frame": 29,
+            "x": 16,
+            "y": 112
+          },
+          {
+            "frame": 30,
+            "x": 32,
+            "y": 112
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-31-4-32-48",
+      "input": {
+        "count": 31,
+        "columns": 4,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 128,
+        "height": 384,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 64,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 96,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 5,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 6,
+            "x": 64,
+            "y": 48
+          },
+          {
+            "frame": 7,
+            "x": 96,
+            "y": 48
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 9,
+            "x": 32,
+            "y": 96
+          },
+          {
+            "frame": 10,
+            "x": 64,
+            "y": 96
+          },
+          {
+            "frame": 11,
+            "x": 96,
+            "y": 96
+          },
+          {
+            "frame": 12,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 13,
+            "x": 32,
+            "y": 144
+          },
+          {
+            "frame": 14,
+            "x": 64,
+            "y": 144
+          },
+          {
+            "frame": 15,
+            "x": 96,
+            "y": 144
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 192
+          },
+          {
+            "frame": 17,
+            "x": 32,
+            "y": 192
+          },
+          {
+            "frame": 18,
+            "x": 64,
+            "y": 192
+          },
+          {
+            "frame": 19,
+            "x": 96,
+            "y": 192
+          },
+          {
+            "frame": 20,
+            "x": 0,
+            "y": 240
+          },
+          {
+            "frame": 21,
+            "x": 32,
+            "y": 240
+          },
+          {
+            "frame": 22,
+            "x": 64,
+            "y": 240
+          },
+          {
+            "frame": 23,
+            "x": 96,
+            "y": 240
+          },
+          {
+            "frame": 24,
+            "x": 0,
+            "y": 288
+          },
+          {
+            "frame": 25,
+            "x": 32,
+            "y": 288
+          },
+          {
+            "frame": 26,
+            "x": 64,
+            "y": 288
+          },
+          {
+            "frame": 27,
+            "x": 96,
+            "y": 288
+          },
+          {
+            "frame": 28,
+            "x": 0,
+            "y": 336
+          },
+          {
+            "frame": 29,
+            "x": 32,
+            "y": 336
+          },
+          {
+            "frame": 30,
+            "x": 64,
+            "y": 336
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-31-8-16-16",
+      "input": {
+        "count": 31,
+        "columns": 8,
+        "frameWidth": 16,
+        "frameHeight": 16
+      },
+      "expected": {
+        "width": 128,
+        "height": 64,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 16,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 48,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 64,
+            "y": 0
+          },
+          {
+            "frame": 5,
+            "x": 80,
+            "y": 0
+          },
+          {
+            "frame": 6,
+            "x": 96,
+            "y": 0
+          },
+          {
+            "frame": 7,
+            "x": 112,
+            "y": 0
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 16
+          },
+          {
+            "frame": 9,
+            "x": 16,
+            "y": 16
+          },
+          {
+            "frame": 10,
+            "x": 32,
+            "y": 16
+          },
+          {
+            "frame": 11,
+            "x": 48,
+            "y": 16
+          },
+          {
+            "frame": 12,
+            "x": 64,
+            "y": 16
+          },
+          {
+            "frame": 13,
+            "x": 80,
+            "y": 16
+          },
+          {
+            "frame": 14,
+            "x": 96,
+            "y": 16
+          },
+          {
+            "frame": 15,
+            "x": 112,
+            "y": 16
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 32
+          },
+          {
+            "frame": 17,
+            "x": 16,
+            "y": 32
+          },
+          {
+            "frame": 18,
+            "x": 32,
+            "y": 32
+          },
+          {
+            "frame": 19,
+            "x": 48,
+            "y": 32
+          },
+          {
+            "frame": 20,
+            "x": 64,
+            "y": 32
+          },
+          {
+            "frame": 21,
+            "x": 80,
+            "y": 32
+          },
+          {
+            "frame": 22,
+            "x": 96,
+            "y": 32
+          },
+          {
+            "frame": 23,
+            "x": 112,
+            "y": 32
+          },
+          {
+            "frame": 24,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 25,
+            "x": 16,
+            "y": 48
+          },
+          {
+            "frame": 26,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 27,
+            "x": 48,
+            "y": 48
+          },
+          {
+            "frame": 28,
+            "x": 64,
+            "y": 48
+          },
+          {
+            "frame": 29,
+            "x": 80,
+            "y": 48
+          },
+          {
+            "frame": 30,
+            "x": 96,
+            "y": 48
+          }
+        ]
+      }
+    },
+    {
+      "category": "sprite-sheet",
+      "id": "sprite-sheet-31-8-32-48",
+      "input": {
+        "count": 31,
+        "columns": 8,
+        "frameWidth": 32,
+        "frameHeight": 48
+      },
+      "expected": {
+        "width": 256,
+        "height": 192,
+        "cells": [
+          {
+            "frame": 0,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "frame": 1,
+            "x": 32,
+            "y": 0
+          },
+          {
+            "frame": 2,
+            "x": 64,
+            "y": 0
+          },
+          {
+            "frame": 3,
+            "x": 96,
+            "y": 0
+          },
+          {
+            "frame": 4,
+            "x": 128,
+            "y": 0
+          },
+          {
+            "frame": 5,
+            "x": 160,
+            "y": 0
+          },
+          {
+            "frame": 6,
+            "x": 192,
+            "y": 0
+          },
+          {
+            "frame": 7,
+            "x": 224,
+            "y": 0
+          },
+          {
+            "frame": 8,
+            "x": 0,
+            "y": 48
+          },
+          {
+            "frame": 9,
+            "x": 32,
+            "y": 48
+          },
+          {
+            "frame": 10,
+            "x": 64,
+            "y": 48
+          },
+          {
+            "frame": 11,
+            "x": 96,
+            "y": 48
+          },
+          {
+            "frame": 12,
+            "x": 128,
+            "y": 48
+          },
+          {
+            "frame": 13,
+            "x": 160,
+            "y": 48
+          },
+          {
+            "frame": 14,
+            "x": 192,
+            "y": 48
+          },
+          {
+            "frame": 15,
+            "x": 224,
+            "y": 48
+          },
+          {
+            "frame": 16,
+            "x": 0,
+            "y": 96
+          },
+          {
+            "frame": 17,
+            "x": 32,
+            "y": 96
+          },
+          {
+            "frame": 18,
+            "x": 64,
+            "y": 96
+          },
+          {
+            "frame": 19,
+            "x": 96,
+            "y": 96
+          },
+          {
+            "frame": 20,
+            "x": 128,
+            "y": 96
+          },
+          {
+            "frame": 21,
+            "x": 160,
+            "y": 96
+          },
+          {
+            "frame": 22,
+            "x": 192,
+            "y": 96
+          },
+          {
+            "frame": 23,
+            "x": 224,
+            "y": 96
+          },
+          {
+            "frame": 24,
+            "x": 0,
+            "y": 144
+          },
+          {
+            "frame": 25,
+            "x": 32,
+            "y": 144
+          },
+          {
+            "frame": 26,
+            "x": 64,
+            "y": 144
+          },
+          {
+            "frame": 27,
+            "x": 96,
+            "y": 144
+          },
+          {
+            "frame": 28,
+            "x": 128,
+            "y": 144
+          },
+          {
+            "frame": 29,
+            "x": 160,
+            "y": 144
+          },
+          {
+            "frame": 30,
+            "x": 192,
+            "y": 144
+          }
+        ]
+      }
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-0-0-0-0",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-0-255-0-0",
+      "input": {
+        "rgba": [
+          255,
+          0,
+          0,
+          0
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-0-0-128-255",
+      "input": {
+        "rgba": [
+          0,
+          128,
+          255,
+          0
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        128,
+        255,
+        0
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-0-255-255-255",
+      "input": {
+        "rgba": [
+          255,
+          255,
+          255,
+          0
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-1-0-0-0",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-1-255-0-0",
+      "input": {
+        "rgba": [
+          255,
+          0,
+          0,
+          1
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-1-0-128-255",
+      "input": {
+        "rgba": [
+          0,
+          128,
+          255,
+          1
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        128,
+        255,
+        1
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-1-255-255-255",
+      "input": {
+        "rgba": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        255,
+        255,
+        1
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-64-0-0-0",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          0,
+          64
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        64
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-64-255-0-0",
+      "input": {
+        "rgba": [
+          255,
+          0,
+          0,
+          64
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        0,
+        0,
+        64
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-64-0-128-255",
+      "input": {
+        "rgba": [
+          0,
+          128,
+          255,
+          64
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        128,
+        255,
+        64
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-64-255-255-255",
+      "input": {
+        "rgba": [
+          255,
+          255,
+          255,
+          64
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        255,
+        255,
+        64
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-128-0-0-0",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          0,
+          128
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        128
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-128-255-0-0",
+      "input": {
+        "rgba": [
+          255,
+          0,
+          0,
+          128
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        0,
+        0,
+        128
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-128-0-128-255",
+      "input": {
+        "rgba": [
+          0,
+          128,
+          255,
+          128
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        128,
+        255,
+        128
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-128-255-255-255",
+      "input": {
+        "rgba": [
+          255,
+          255,
+          255,
+          128
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        255,
+        255,
+        128
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-254-0-0-0",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          0,
+          254
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        254
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-254-255-0-0",
+      "input": {
+        "rgba": [
+          255,
+          0,
+          0,
+          254
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        0,
+        0,
+        254
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-254-0-128-255",
+      "input": {
+        "rgba": [
+          0,
+          128,
+          255,
+          254
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        128,
+        255,
+        254
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-254-255-255-255",
+      "input": {
+        "rgba": [
+          255,
+          255,
+          255,
+          254
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        255,
+        255,
+        254
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-255-0-0-0",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-255-255-0-0",
+      "input": {
+        "rgba": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-255-0-128-255",
+      "input": {
+        "rgba": [
+          0,
+          128,
+          255,
+          255
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        0,
+        128,
+        255,
+        255
+      ]
+    },
+    {
+      "category": "transparent-export",
+      "id": "transparent-export-255-255-255-255",
+      "input": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "policy": "straight RGBA8 lossless"
+      },
+      "expected": [
+        255,
+        255,
+        255,
+        255
+      ]
+    }
+  ]
+}
