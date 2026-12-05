@@ -1,0 +1,73 @@
+name: Collect art assets batch 09
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/collect-art-assets-09.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collect-licensed-assets
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect CC0 character materials and facial reference shapes
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib,hashlib,json,subprocess,tempfile,zipfile,stat,shutil
+          from concurrent.futures import ThreadPoolExecutor
+          root=pathlib.Path('assets/upstream/makehuman-character-packs-batch09')
+          root.mkdir(parents=True,exist_ok=True)
+          items=[('visemes01','functional/visemes01.zip'),('visemes02','functional/visemes02.zip'),('faceunits01','functional/faceunits01.zip'),('skins01','asset_packs/skins01/skins01_cc0.zip'),('skins02','asset_packs/skins02/skins02_cc0.zip'),('shirts01','asset_packs/shirts01/shirts01_cc0.zip'),('pants01','asset_packs/pants01/pants01_cc0.zip')]
+          def fetch(item):
+              name,rel=item
+              page='https://static.makehumancommunity.org/assets/assetpacks/'+name+'.html'
+              url='https://files.makehumancommunity.org/'+rel
+              try:
+                  with tempfile.TemporaryDirectory() as d:
+                      p=pathlib.Path(d)/'original.zip'
+                      subprocess.run(['curl','--fail','--location','--retry','1','--max-time','120','--max-filesize','150000000','--output',str(p),url],check=True,capture_output=True)
+                      data=p.read_bytes(); digest=hashlib.sha256(data).hexdigest()
+                      stage=pathlib.Path(d)/'assets';stage.mkdir()
+                      records=[];skipped=[]
+                      allow={'.target','.obj','.mhclo','.mhmat','.mhm','.mhw','.json','.png','.jpg','.jpeg','.bmp','.tga','.thumb','.txt','.md','.license','.npz','.bvh','.meta','.mhuv','.mtl'}
+                      with zipfile.ZipFile(p) as z:
+                          assert sum(i.file_size for i in z.infolist())<800000000
+                          assert z.testzip() is None
+                          for i in z.infolist():
+                              path=pathlib.PurePosixPath(i.filename)
+                              assert not path.is_absolute() and '..' not in path.parts and '\\' not in i.filename
+                              assert not stat.S_ISLNK(i.external_attr>>16)
+                              if i.is_dir():continue
+                              if path.suffix.lower() not in allow or i.file_size>95000000:
+                                  skipped.append(i.filename);continue
+                              file=z.read(i);out=stage/path;out.parent.mkdir(parents=True,exist_ok=True)
+                              assert not out.exists()
+                              out.write_bytes(file)
+                              records.append(dict(path=path.as_posix(),bytes=len(file),sha256=hashlib.sha256(file).hexdigest()))
+                      assert records
+                      shutil.copytree(stage,root/name,dirs_exist_ok=True)
+                      return dict(id=name,source=page,download=url,license='CC0-1.0',archiveBytes=len(data),archiveSha256=digest,files=records,skipped=skipped,status='downloaded')
+              except Exception as e:
+                  print('::warning::'+name+' '+repr(e))
+                  return dict(id=name,source=page,status='failed',error=repr(e))
+          with ThreadPoolExecutor(max_workers=2) as pool: results=list(pool.map(fetch,items))
+          (root/'manifest.json').write_text(json.dumps(dict(provider='MakeHuman Community',license='CC0-1.0',licenseSource='https://static.makehumancommunity.org/assets/assetpacks.html',note='Only asset data and license/metadata documents extracted; archives CRC checked and file hashes recorded. Not yet converted or tested. Original archives not committed to avoid GitHub file limits.',packs=results),indent=2)+'\n')
+          assert any(r['status']=='downloaded' for r in results)
+          PY
+      - name: Commit verified assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/upstream/makehuman-character-packs-batch09
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Collect CC0 character skins, clothes and facial shape references'
+          git push origin HEAD:main
