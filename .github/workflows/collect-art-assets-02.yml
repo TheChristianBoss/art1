@@ -1,0 +1,93 @@
+name: Collect art assets batch 02
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/collect-art-assets-02.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collect-licensed-assets
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect official MyPaint raw presets
+        shell: bash
+        run: |
+          set -euo pipefail
+          src="$RUNNER_TEMP/mypaint"
+          git init -q "$src"
+          git -C "$src" fetch --depth=1 https://github.com/mypaint/mypaint-brushes.git 08da4a48a4b63f2e0f3303942d7c21da8479ea9f
+          git -C "$src" checkout -q --detach FETCH_HEAD
+          python3 - "$src" <<'PY'
+          import sys,pathlib,hashlib,shutil,json,subprocess
+          src=pathlib.Path(sys.argv[1]); dst=pathlib.Path('assets/upstream/mypaint-brushes')
+          dst.mkdir(parents=True,exist_ok=True)
+          files=[]
+          for f in sorted((src/'brushes').rglob('*.myb')):
+              assert not f.is_symlink()
+              p=f.relative_to(src); data=f.read_bytes()
+              sha=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              assert sha==subprocess.check_output(['git','-C',str(src),'rev-parse','HEAD:'+p.as_posix()],text=True).strip()
+              target=dst/p; target.parent.mkdir(parents=True,exist_ok=True); target.write_bytes(data)
+              files.append(dict(path=p.as_posix(),bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),gitBlobSha=sha))
+          assert len(files)==196
+          shutil.copyfile(src/'Licenses.dep5',dst/'Licenses.dep5')
+          (dst/'manifest.json').write_text(json.dumps(dict(source='https://github.com/mypaint/mypaint-brushes',commit='08da4a48a4b63f2e0f3303942d7c21da8479ea9f',license='CC0-1.0 for raw presets',note='Only .myb settings; no preview images or code. These 196 presets may already be present in the CG application and are not counted as new unique brushes.',files=files),indent=2)+'\n')
+          PY
+      - name: Collect updated Krita 2025 brush archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/upstream/david-revoy
+          mkdir -p "$dest"
+          file="$RUNNER_TEMP/revoy2025.zip"
+          if curl --fail --location --retry 1 --max-time 90 --output "$file" 'https://www.peppercarrot.com/extras/resources/deevad-bundle_25.01.zip' && echo "4c628a9418fcde63abacafdcb143881f2cbbf907275cb4f72335545841cf8173  $file" | sha256sum -c && unzip -tq "$file"; then
+            cp "$file" "$dest/deevad-bundle_25-01.zip"
+            printf '%s\n' 'David Revoy, Krita brushes 2025-01 bundle, 2025-01-11. CC0-1.0 for brushes per explicit License section; article artwork is CC BY and is excluded. Eight brushes added relative to prior bundle per changelog; versions may overlap.' 'https://www.davidrevoy.com/article1060/krita-brushes-2025-01-bundle' 'SHA256: 4c628a9418fcde63abacafdcb143881f2cbbf907275cb4f72335545841cf8173 (creator published)' > "$dest/2025-LICENSE.txt"
+          else
+            echo "::warning::Krita 2025 download or checksum failed"
+          fi
+      - name: Collect CC0 paper fabric and surface material archives
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib, json, zipfile, hashlib, subprocess, tempfile
+          from concurrent.futures import ThreadPoolExecutor
+          ids=['Paper001','Paper002','Paper003','Paper004','Paper005','Paper006','Fabric001','Fabric002','Fabric003','Leather002','Wood002','Cardboard002']
+          dst=pathlib.Path('assets/upstream/ambientcg'); dst.mkdir(parents=True,exist_ok=True)
+          def fetch(asset):
+              name=asset+'_1K-JPG.zip'; url='https://ambientcg.com/get?file='+name
+              try:
+                  with tempfile.TemporaryDirectory() as d:
+                      p=pathlib.Path(d)/name
+                      subprocess.run(['curl','--fail','--location','--retry','1','--max-time','90','--max-filesize','30000000','--user-agent','CGArtStudio-AssetCollector/1.0','--output',str(p),url],check=True,capture_output=True)
+                      with zipfile.ZipFile(p) as z:
+                          assert z.testzip() is None
+                          assert any(n.lower().endswith(('.jpg','.jpeg','.png')) for n in z.namelist())
+                          assert not any(n.startswith('/') or '..' in pathlib.PurePosixPath(n).parts for n in z.namelist())
+                          members=len(z.namelist())
+                      data=p.read_bytes(); (dst/name).write_bytes(data)
+                      return dict(id=asset,file=name,bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),archiveMembers=members,source='https://ambientcg.com/view?id='+asset,download=url,license='CC0-1.0',status='downloaded')
+              except Exception as e:
+                  print('::warning::'+asset+' failed: '+str(e))
+                  return dict(id=asset,source='https://ambientcg.com/view?id='+asset,status='failed')
+          with ThreadPoolExecutor(max_workers=3) as pool:
+              results=list(pool.map(fetch,ids))
+          (dst/'manifest.json').write_text(json.dumps(dict(provider='ambientCG',license='CC0-1.0',licenseUrl='https://docs.ambientcg.com/license/',verification='ZIP CRC and SHA256 recorded; no provider checksum claimed.',assets=results),indent=2)+'\n')
+          PY
+      - name: Commit verified asset batch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/upstream
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Collect pinned MyPaint presets and licensed surface resources'
+          git push origin HEAD:main
