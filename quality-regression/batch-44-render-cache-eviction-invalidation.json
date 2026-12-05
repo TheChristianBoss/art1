@@ -1,0 +1,3940 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results or measured performance.",
+  "interpretation": {
+    "lru": "Entry-count bounded LRU cache; capacity zero disables storage. Oldest to newest order, hits update recency.",
+    "byte-budget": "Byte-weighted LRU with fixed per-key size; oversize entries bypass cache without evicting residents. No allocation overhead or concurrency.",
+    "dirty-union": "Conservative axis-aligned bounding rectangle of nonempty dirty rectangles, not minimum-area union or canvas clipping.",
+    "composite-invalidation": "Hypothetical bottom-to-top prefix composite cache; render-affecting changes invalidate prefixes containing changed layer, name changes do not. Not a dependency graph for groups or effects.",
+    "preview-invalidation": "Hypothetical frame preview cache with independent frame pixel buffers and globally shared layer opacity; layer names are nonvisual. No onion skin dependency or linked exposure behavior."
+  },
+  "counts": {
+    "lru": 25,
+    "byte-budget": 32,
+    "dirty-union": 36,
+    "composite-invalidation": 60,
+    "preview-invalidation": 27
+  },
+  "cases": [
+    {
+      "category": "lru",
+      "id": "lru-0-0",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "a",
+          "c",
+          "b"
+        ],
+        "capacity": 0
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 5,
+        "evicted": [],
+        "oldestFirst": []
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-0-1",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "a",
+          "c",
+          "b"
+        ],
+        "capacity": 1
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 5,
+        "evicted": [
+          "a",
+          "b",
+          "a",
+          "c"
+        ],
+        "oldestFirst": [
+          "b"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-0-2",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "a",
+          "c",
+          "b"
+        ],
+        "capacity": 2
+      },
+      "expected": {
+        "hits": 1,
+        "misses": 4,
+        "evicted": [
+          "b",
+          "a"
+        ],
+        "oldestFirst": [
+          "c",
+          "b"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-0-3",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "a",
+          "c",
+          "b"
+        ],
+        "capacity": 3
+      },
+      "expected": {
+        "hits": 2,
+        "misses": 3,
+        "evicted": [],
+        "oldestFirst": [
+          "a",
+          "c",
+          "b"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-0-4",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "a",
+          "c",
+          "b"
+        ],
+        "capacity": 4
+      },
+      "expected": {
+        "hits": 2,
+        "misses": 3,
+        "evicted": [],
+        "oldestFirst": [
+          "a",
+          "c",
+          "b"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-1-0",
+      "input": {
+        "requests": [
+          "a",
+          "a",
+          "a"
+        ],
+        "capacity": 0
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 3,
+        "evicted": [],
+        "oldestFirst": []
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-1-1",
+      "input": {
+        "requests": [
+          "a",
+          "a",
+          "a"
+        ],
+        "capacity": 1
+      },
+      "expected": {
+        "hits": 2,
+        "misses": 1,
+        "evicted": [],
+        "oldestFirst": [
+          "a"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-1-2",
+      "input": {
+        "requests": [
+          "a",
+          "a",
+          "a"
+        ],
+        "capacity": 2
+      },
+      "expected": {
+        "hits": 2,
+        "misses": 1,
+        "evicted": [],
+        "oldestFirst": [
+          "a"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-1-3",
+      "input": {
+        "requests": [
+          "a",
+          "a",
+          "a"
+        ],
+        "capacity": 3
+      },
+      "expected": {
+        "hits": 2,
+        "misses": 1,
+        "evicted": [],
+        "oldestFirst": [
+          "a"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-1-4",
+      "input": {
+        "requests": [
+          "a",
+          "a",
+          "a"
+        ],
+        "capacity": 4
+      },
+      "expected": {
+        "hits": 2,
+        "misses": 1,
+        "evicted": [],
+        "oldestFirst": [
+          "a"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-2-0",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "a"
+        ],
+        "capacity": 0
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 5,
+        "evicted": [],
+        "oldestFirst": []
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-2-1",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "a"
+        ],
+        "capacity": 1
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 5,
+        "evicted": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "oldestFirst": [
+          "a"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-2-2",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "a"
+        ],
+        "capacity": 2
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 5,
+        "evicted": [
+          "a",
+          "b",
+          "c"
+        ],
+        "oldestFirst": [
+          "d",
+          "a"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-2-3",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "a"
+        ],
+        "capacity": 3
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 5,
+        "evicted": [
+          "a",
+          "b"
+        ],
+        "oldestFirst": [
+          "c",
+          "d",
+          "a"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-2-4",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "a"
+        ],
+        "capacity": 4
+      },
+      "expected": {
+        "hits": 1,
+        "misses": 4,
+        "evicted": [],
+        "oldestFirst": [
+          "b",
+          "c",
+          "d",
+          "a"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-3-0",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "a",
+          "d",
+          "b"
+        ],
+        "capacity": 0
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 6,
+        "evicted": [],
+        "oldestFirst": []
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-3-1",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "a",
+          "d",
+          "b"
+        ],
+        "capacity": 1
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 6,
+        "evicted": [
+          "a",
+          "b",
+          "c",
+          "a",
+          "d"
+        ],
+        "oldestFirst": [
+          "b"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-3-2",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "a",
+          "d",
+          "b"
+        ],
+        "capacity": 2
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 6,
+        "evicted": [
+          "a",
+          "b",
+          "c",
+          "a"
+        ],
+        "oldestFirst": [
+          "d",
+          "b"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-3-3",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "a",
+          "d",
+          "b"
+        ],
+        "capacity": 3
+      },
+      "expected": {
+        "hits": 1,
+        "misses": 5,
+        "evicted": [
+          "b",
+          "c"
+        ],
+        "oldestFirst": [
+          "a",
+          "d",
+          "b"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-3-4",
+      "input": {
+        "requests": [
+          "a",
+          "b",
+          "c",
+          "a",
+          "d",
+          "b"
+        ],
+        "capacity": 4
+      },
+      "expected": {
+        "hits": 2,
+        "misses": 4,
+        "evicted": [],
+        "oldestFirst": [
+          "c",
+          "a",
+          "d",
+          "b"
+        ]
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-4-0",
+      "input": {
+        "requests": [],
+        "capacity": 0
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 0,
+        "evicted": [],
+        "oldestFirst": []
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-4-1",
+      "input": {
+        "requests": [],
+        "capacity": 1
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 0,
+        "evicted": [],
+        "oldestFirst": []
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-4-2",
+      "input": {
+        "requests": [],
+        "capacity": 2
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 0,
+        "evicted": [],
+        "oldestFirst": []
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-4-3",
+      "input": {
+        "requests": [],
+        "capacity": 3
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 0,
+        "evicted": [],
+        "oldestFirst": []
+      }
+    },
+    {
+      "category": "lru",
+      "id": "lru-4-4",
+      "input": {
+        "requests": [],
+        "capacity": 4
+      },
+      "expected": {
+        "hits": 0,
+        "misses": 0,
+        "evicted": [],
+        "oldestFirst": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-0-1",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "budget": 0
+      },
+      "expected": {
+        "used": 0,
+        "oldestFirst": [],
+        "evicted": [],
+        "bypassed": [
+          "a"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-0-3",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "budget": 0
+      },
+      "expected": {
+        "used": 0,
+        "oldestFirst": [],
+        "evicted": [],
+        "bypassed": [
+          "a",
+          "b",
+          "c"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-0-5",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ]
+        ],
+        "budget": 0
+      },
+      "expected": {
+        "used": 0,
+        "oldestFirst": [],
+        "evicted": [],
+        "bypassed": [
+          "a",
+          "b",
+          "c",
+          "a",
+          "d"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-0-6",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "budget": 0
+      },
+      "expected": {
+        "used": 0,
+        "oldestFirst": [],
+        "evicted": [],
+        "bypassed": [
+          "a",
+          "b",
+          "c",
+          "a",
+          "d",
+          "e"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-1-1",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "budget": 1
+      },
+      "expected": {
+        "used": 0,
+        "oldestFirst": [],
+        "evicted": [],
+        "bypassed": [
+          "a"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-1-3",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "budget": 1
+      },
+      "expected": {
+        "used": 0,
+        "oldestFirst": [],
+        "evicted": [],
+        "bypassed": [
+          "a",
+          "b",
+          "c"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-1-5",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ]
+        ],
+        "budget": 1
+      },
+      "expected": {
+        "used": 0,
+        "oldestFirst": [],
+        "evicted": [],
+        "bypassed": [
+          "a",
+          "b",
+          "c",
+          "a",
+          "d"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-1-6",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "budget": 1
+      },
+      "expected": {
+        "used": 1,
+        "oldestFirst": [
+          [
+            "e",
+            1
+          ]
+        ],
+        "evicted": [],
+        "bypassed": [
+          "a",
+          "b",
+          "c",
+          "a",
+          "d"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-4-1",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "budget": 4
+      },
+      "expected": {
+        "used": 4,
+        "oldestFirst": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "evicted": [],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-4-3",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "budget": 4
+      },
+      "expected": {
+        "used": 2,
+        "oldestFirst": [
+          [
+            "c",
+            2
+          ]
+        ],
+        "evicted": [
+          "a"
+        ],
+        "bypassed": [
+          "b"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-4-5",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ]
+        ],
+        "budget": 4
+      },
+      "expected": {
+        "used": 4,
+        "oldestFirst": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "evicted": [
+          "a",
+          "c"
+        ],
+        "bypassed": [
+          "b",
+          "d"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-4-6",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "budget": 4
+      },
+      "expected": {
+        "used": 1,
+        "oldestFirst": [
+          [
+            "e",
+            1
+          ]
+        ],
+        "evicted": [
+          "a",
+          "c",
+          "a"
+        ],
+        "bypassed": [
+          "b",
+          "d"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-6-1",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "budget": 6
+      },
+      "expected": {
+        "used": 4,
+        "oldestFirst": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "evicted": [],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-6-3",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "budget": 6
+      },
+      "expected": {
+        "used": 2,
+        "oldestFirst": [
+          [
+            "c",
+            2
+          ]
+        ],
+        "evicted": [
+          "a",
+          "b"
+        ],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-6-5",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ]
+        ],
+        "budget": 6
+      },
+      "expected": {
+        "used": 6,
+        "oldestFirst": [
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ]
+        ],
+        "evicted": [
+          "a",
+          "b"
+        ],
+        "bypassed": [
+          "d"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-6-6",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "budget": 6
+      },
+      "expected": {
+        "used": 5,
+        "oldestFirst": [
+          [
+            "a",
+            4
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "evicted": [
+          "a",
+          "b",
+          "c"
+        ],
+        "bypassed": [
+          "d"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-8-1",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "budget": 8
+      },
+      "expected": {
+        "used": 4,
+        "oldestFirst": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "evicted": [],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-8-3",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "budget": 8
+      },
+      "expected": {
+        "used": 8,
+        "oldestFirst": [
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "evicted": [
+          "a"
+        ],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-8-5",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ]
+        ],
+        "budget": 8
+      },
+      "expected": {
+        "used": 6,
+        "oldestFirst": [
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ]
+        ],
+        "evicted": [
+          "a",
+          "b"
+        ],
+        "bypassed": [
+          "d"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-8-6",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "budget": 8
+      },
+      "expected": {
+        "used": 7,
+        "oldestFirst": [
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "evicted": [
+          "a",
+          "b"
+        ],
+        "bypassed": [
+          "d"
+        ]
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-10-1",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "budget": 10
+      },
+      "expected": {
+        "used": 4,
+        "oldestFirst": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "evicted": [],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-10-3",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "budget": 10
+      },
+      "expected": {
+        "used": 8,
+        "oldestFirst": [
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "evicted": [
+          "a"
+        ],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-10-5",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ]
+        ],
+        "budget": 10
+      },
+      "expected": {
+        "used": 10,
+        "oldestFirst": [
+          [
+            "d",
+            10
+          ]
+        ],
+        "evicted": [
+          "a",
+          "b",
+          "c",
+          "a"
+        ],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-10-6",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "budget": 10
+      },
+      "expected": {
+        "used": 1,
+        "oldestFirst": [
+          [
+            "e",
+            1
+          ]
+        ],
+        "evicted": [
+          "a",
+          "b",
+          "c",
+          "a",
+          "d"
+        ],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-12-1",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "budget": 12
+      },
+      "expected": {
+        "used": 4,
+        "oldestFirst": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "evicted": [],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-12-3",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "budget": 12
+      },
+      "expected": {
+        "used": 12,
+        "oldestFirst": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "evicted": [],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-12-5",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ]
+        ],
+        "budget": 12
+      },
+      "expected": {
+        "used": 10,
+        "oldestFirst": [
+          [
+            "d",
+            10
+          ]
+        ],
+        "evicted": [
+          "b",
+          "c",
+          "a"
+        ],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-12-6",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "budget": 12
+      },
+      "expected": {
+        "used": 11,
+        "oldestFirst": [
+          [
+            "d",
+            10
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "evicted": [
+          "b",
+          "c",
+          "a"
+        ],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-20-1",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "budget": 20
+      },
+      "expected": {
+        "used": 4,
+        "oldestFirst": [
+          [
+            "a",
+            4
+          ]
+        ],
+        "evicted": [],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-20-3",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "budget": 20
+      },
+      "expected": {
+        "used": 12,
+        "oldestFirst": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ]
+        ],
+        "evicted": [],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-20-5",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ]
+        ],
+        "budget": 20
+      },
+      "expected": {
+        "used": 16,
+        "oldestFirst": [
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ]
+        ],
+        "evicted": [
+          "b"
+        ],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "byte-budget",
+      "id": "byte-budget-20-6",
+      "input": {
+        "requests": [
+          [
+            "a",
+            4
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "budget": 20
+      },
+      "expected": {
+        "used": 17,
+        "oldestFirst": [
+          [
+            "c",
+            2
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            10
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "evicted": [
+          "b"
+        ],
+        "bypassed": []
+      }
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-0-0",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            10,
+            10
+          ],
+          [
+            0,
+            0,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        10,
+        10
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-0-1",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            10,
+            10
+          ],
+          [
+            5,
+            5,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        15,
+        15
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-0-2",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            10,
+            10
+          ],
+          [
+            10,
+            0,
+            5,
+            5
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        15,
+        10
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-0-3",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            10,
+            10
+          ],
+          [
+            -5,
+            -5,
+            8,
+            8
+          ]
+        ]
+      },
+      "expected": [
+        -5,
+        -5,
+        15,
+        15
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-0-4",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            10,
+            10
+          ],
+          [
+            20,
+            20,
+            4,
+            4
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-0-5",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            10,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            5
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        10,
+        10
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-1-0",
+      "input": {
+        "rectangles": [
+          [
+            5,
+            5,
+            10,
+            10
+          ],
+          [
+            0,
+            0,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        15,
+        15
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-1-1",
+      "input": {
+        "rectangles": [
+          [
+            5,
+            5,
+            10,
+            10
+          ],
+          [
+            5,
+            5,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        5,
+        5,
+        10,
+        10
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-1-2",
+      "input": {
+        "rectangles": [
+          [
+            5,
+            5,
+            10,
+            10
+          ],
+          [
+            10,
+            0,
+            5,
+            5
+          ]
+        ]
+      },
+      "expected": [
+        5,
+        0,
+        10,
+        15
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-1-3",
+      "input": {
+        "rectangles": [
+          [
+            5,
+            5,
+            10,
+            10
+          ],
+          [
+            -5,
+            -5,
+            8,
+            8
+          ]
+        ]
+      },
+      "expected": [
+        -5,
+        -5,
+        20,
+        20
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-1-4",
+      "input": {
+        "rectangles": [
+          [
+            5,
+            5,
+            10,
+            10
+          ],
+          [
+            20,
+            20,
+            4,
+            4
+          ]
+        ]
+      },
+      "expected": [
+        5,
+        5,
+        19,
+        19
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-1-5",
+      "input": {
+        "rectangles": [
+          [
+            5,
+            5,
+            10,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            5
+          ]
+        ]
+      },
+      "expected": [
+        5,
+        5,
+        10,
+        10
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-2-0",
+      "input": {
+        "rectangles": [
+          [
+            10,
+            0,
+            5,
+            5
+          ],
+          [
+            0,
+            0,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        15,
+        10
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-2-1",
+      "input": {
+        "rectangles": [
+          [
+            10,
+            0,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        5,
+        0,
+        10,
+        15
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-2-2",
+      "input": {
+        "rectangles": [
+          [
+            10,
+            0,
+            5,
+            5
+          ],
+          [
+            10,
+            0,
+            5,
+            5
+          ]
+        ]
+      },
+      "expected": [
+        10,
+        0,
+        5,
+        5
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-2-3",
+      "input": {
+        "rectangles": [
+          [
+            10,
+            0,
+            5,
+            5
+          ],
+          [
+            -5,
+            -5,
+            8,
+            8
+          ]
+        ]
+      },
+      "expected": [
+        -5,
+        -5,
+        20,
+        10
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-2-4",
+      "input": {
+        "rectangles": [
+          [
+            10,
+            0,
+            5,
+            5
+          ],
+          [
+            20,
+            20,
+            4,
+            4
+          ]
+        ]
+      },
+      "expected": [
+        10,
+        0,
+        14,
+        24
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-2-5",
+      "input": {
+        "rectangles": [
+          [
+            10,
+            0,
+            5,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            5
+          ]
+        ]
+      },
+      "expected": [
+        10,
+        0,
+        5,
+        5
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-3-0",
+      "input": {
+        "rectangles": [
+          [
+            -5,
+            -5,
+            8,
+            8
+          ],
+          [
+            0,
+            0,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        -5,
+        -5,
+        15,
+        15
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-3-1",
+      "input": {
+        "rectangles": [
+          [
+            -5,
+            -5,
+            8,
+            8
+          ],
+          [
+            5,
+            5,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        -5,
+        -5,
+        20,
+        20
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-3-2",
+      "input": {
+        "rectangles": [
+          [
+            -5,
+            -5,
+            8,
+            8
+          ],
+          [
+            10,
+            0,
+            5,
+            5
+          ]
+        ]
+      },
+      "expected": [
+        -5,
+        -5,
+        20,
+        10
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-3-3",
+      "input": {
+        "rectangles": [
+          [
+            -5,
+            -5,
+            8,
+            8
+          ],
+          [
+            -5,
+            -5,
+            8,
+            8
+          ]
+        ]
+      },
+      "expected": [
+        -5,
+        -5,
+        8,
+        8
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-3-4",
+      "input": {
+        "rectangles": [
+          [
+            -5,
+            -5,
+            8,
+            8
+          ],
+          [
+            20,
+            20,
+            4,
+            4
+          ]
+        ]
+      },
+      "expected": [
+        -5,
+        -5,
+        29,
+        29
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-3-5",
+      "input": {
+        "rectangles": [
+          [
+            -5,
+            -5,
+            8,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            5
+          ]
+        ]
+      },
+      "expected": [
+        -5,
+        -5,
+        8,
+        8
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-4-0",
+      "input": {
+        "rectangles": [
+          [
+            20,
+            20,
+            4,
+            4
+          ],
+          [
+            0,
+            0,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        24,
+        24
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-4-1",
+      "input": {
+        "rectangles": [
+          [
+            20,
+            20,
+            4,
+            4
+          ],
+          [
+            5,
+            5,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        5,
+        5,
+        19,
+        19
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-4-2",
+      "input": {
+        "rectangles": [
+          [
+            20,
+            20,
+            4,
+            4
+          ],
+          [
+            10,
+            0,
+            5,
+            5
+          ]
+        ]
+      },
+      "expected": [
+        10,
+        0,
+        14,
+        24
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-4-3",
+      "input": {
+        "rectangles": [
+          [
+            20,
+            20,
+            4,
+            4
+          ],
+          [
+            -5,
+            -5,
+            8,
+            8
+          ]
+        ]
+      },
+      "expected": [
+        -5,
+        -5,
+        29,
+        29
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-4-4",
+      "input": {
+        "rectangles": [
+          [
+            20,
+            20,
+            4,
+            4
+          ],
+          [
+            20,
+            20,
+            4,
+            4
+          ]
+        ]
+      },
+      "expected": [
+        20,
+        20,
+        4,
+        4
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-4-5",
+      "input": {
+        "rectangles": [
+          [
+            20,
+            20,
+            4,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            5
+          ]
+        ]
+      },
+      "expected": [
+        20,
+        20,
+        4,
+        4
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-5-0",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        10,
+        10
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-5-1",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            5,
+            5,
+            10,
+            10
+          ]
+        ]
+      },
+      "expected": [
+        5,
+        5,
+        10,
+        10
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-5-2",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            10,
+            0,
+            5,
+            5
+          ]
+        ]
+      },
+      "expected": [
+        10,
+        0,
+        5,
+        5
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-5-3",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            -5,
+            -5,
+            8,
+            8
+          ]
+        ]
+      },
+      "expected": [
+        -5,
+        -5,
+        8,
+        8
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-5-4",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            20,
+            20,
+            4,
+            4
+          ]
+        ]
+      },
+      "expected": [
+        20,
+        20,
+        4,
+        4
+      ]
+    },
+    {
+      "category": "dirty-union",
+      "id": "dirty-union-5-5",
+      "input": {
+        "rectangles": [
+          [
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            5
+          ]
+        ]
+      },
+      "expected": null
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-1-0-pixels",
+      "input": {
+        "layers": 1,
+        "changed": 0,
+        "kind": "pixels"
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-1-0-opacity",
+      "input": {
+        "layers": 1,
+        "changed": 0,
+        "kind": "opacity"
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-1-0-visibility",
+      "input": {
+        "layers": 1,
+        "changed": 0,
+        "kind": "visibility"
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-1-0-name",
+      "input": {
+        "layers": 1,
+        "changed": 0,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-2-0-pixels",
+      "input": {
+        "layers": 2,
+        "changed": 0,
+        "kind": "pixels"
+      },
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-2-0-opacity",
+      "input": {
+        "layers": 2,
+        "changed": 0,
+        "kind": "opacity"
+      },
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-2-0-visibility",
+      "input": {
+        "layers": 2,
+        "changed": 0,
+        "kind": "visibility"
+      },
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-2-0-name",
+      "input": {
+        "layers": 2,
+        "changed": 0,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-2-1-pixels",
+      "input": {
+        "layers": 2,
+        "changed": 1,
+        "kind": "pixels"
+      },
+      "expected": [
+        1
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-2-1-opacity",
+      "input": {
+        "layers": 2,
+        "changed": 1,
+        "kind": "opacity"
+      },
+      "expected": [
+        1
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-2-1-visibility",
+      "input": {
+        "layers": 2,
+        "changed": 1,
+        "kind": "visibility"
+      },
+      "expected": [
+        1
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-2-1-name",
+      "input": {
+        "layers": 2,
+        "changed": 1,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-0-pixels",
+      "input": {
+        "layers": 4,
+        "changed": 0,
+        "kind": "pixels"
+      },
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-0-opacity",
+      "input": {
+        "layers": 4,
+        "changed": 0,
+        "kind": "opacity"
+      },
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-0-visibility",
+      "input": {
+        "layers": 4,
+        "changed": 0,
+        "kind": "visibility"
+      },
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-0-name",
+      "input": {
+        "layers": 4,
+        "changed": 0,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-1-pixels",
+      "input": {
+        "layers": 4,
+        "changed": 1,
+        "kind": "pixels"
+      },
+      "expected": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-1-opacity",
+      "input": {
+        "layers": 4,
+        "changed": 1,
+        "kind": "opacity"
+      },
+      "expected": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-1-visibility",
+      "input": {
+        "layers": 4,
+        "changed": 1,
+        "kind": "visibility"
+      },
+      "expected": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-1-name",
+      "input": {
+        "layers": 4,
+        "changed": 1,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-2-pixels",
+      "input": {
+        "layers": 4,
+        "changed": 2,
+        "kind": "pixels"
+      },
+      "expected": [
+        2,
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-2-opacity",
+      "input": {
+        "layers": 4,
+        "changed": 2,
+        "kind": "opacity"
+      },
+      "expected": [
+        2,
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-2-visibility",
+      "input": {
+        "layers": 4,
+        "changed": 2,
+        "kind": "visibility"
+      },
+      "expected": [
+        2,
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-2-name",
+      "input": {
+        "layers": 4,
+        "changed": 2,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-3-pixels",
+      "input": {
+        "layers": 4,
+        "changed": 3,
+        "kind": "pixels"
+      },
+      "expected": [
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-3-opacity",
+      "input": {
+        "layers": 4,
+        "changed": 3,
+        "kind": "opacity"
+      },
+      "expected": [
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-3-visibility",
+      "input": {
+        "layers": 4,
+        "changed": 3,
+        "kind": "visibility"
+      },
+      "expected": [
+        3
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-4-3-name",
+      "input": {
+        "layers": 4,
+        "changed": 3,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-0-pixels",
+      "input": {
+        "layers": 8,
+        "changed": 0,
+        "kind": "pixels"
+      },
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-0-opacity",
+      "input": {
+        "layers": 8,
+        "changed": 0,
+        "kind": "opacity"
+      },
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-0-visibility",
+      "input": {
+        "layers": 8,
+        "changed": 0,
+        "kind": "visibility"
+      },
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-0-name",
+      "input": {
+        "layers": 8,
+        "changed": 0,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-1-pixels",
+      "input": {
+        "layers": 8,
+        "changed": 1,
+        "kind": "pixels"
+      },
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-1-opacity",
+      "input": {
+        "layers": 8,
+        "changed": 1,
+        "kind": "opacity"
+      },
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-1-visibility",
+      "input": {
+        "layers": 8,
+        "changed": 1,
+        "kind": "visibility"
+      },
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-1-name",
+      "input": {
+        "layers": 8,
+        "changed": 1,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-2-pixels",
+      "input": {
+        "layers": 8,
+        "changed": 2,
+        "kind": "pixels"
+      },
+      "expected": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-2-opacity",
+      "input": {
+        "layers": 8,
+        "changed": 2,
+        "kind": "opacity"
+      },
+      "expected": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-2-visibility",
+      "input": {
+        "layers": 8,
+        "changed": 2,
+        "kind": "visibility"
+      },
+      "expected": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-2-name",
+      "input": {
+        "layers": 8,
+        "changed": 2,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-3-pixels",
+      "input": {
+        "layers": 8,
+        "changed": 3,
+        "kind": "pixels"
+      },
+      "expected": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-3-opacity",
+      "input": {
+        "layers": 8,
+        "changed": 3,
+        "kind": "opacity"
+      },
+      "expected": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-3-visibility",
+      "input": {
+        "layers": 8,
+        "changed": 3,
+        "kind": "visibility"
+      },
+      "expected": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-3-name",
+      "input": {
+        "layers": 8,
+        "changed": 3,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-4-pixels",
+      "input": {
+        "layers": 8,
+        "changed": 4,
+        "kind": "pixels"
+      },
+      "expected": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-4-opacity",
+      "input": {
+        "layers": 8,
+        "changed": 4,
+        "kind": "opacity"
+      },
+      "expected": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-4-visibility",
+      "input": {
+        "layers": 8,
+        "changed": 4,
+        "kind": "visibility"
+      },
+      "expected": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-4-name",
+      "input": {
+        "layers": 8,
+        "changed": 4,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-5-pixels",
+      "input": {
+        "layers": 8,
+        "changed": 5,
+        "kind": "pixels"
+      },
+      "expected": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-5-opacity",
+      "input": {
+        "layers": 8,
+        "changed": 5,
+        "kind": "opacity"
+      },
+      "expected": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-5-visibility",
+      "input": {
+        "layers": 8,
+        "changed": 5,
+        "kind": "visibility"
+      },
+      "expected": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-5-name",
+      "input": {
+        "layers": 8,
+        "changed": 5,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-6-pixels",
+      "input": {
+        "layers": 8,
+        "changed": 6,
+        "kind": "pixels"
+      },
+      "expected": [
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-6-opacity",
+      "input": {
+        "layers": 8,
+        "changed": 6,
+        "kind": "opacity"
+      },
+      "expected": [
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-6-visibility",
+      "input": {
+        "layers": 8,
+        "changed": 6,
+        "kind": "visibility"
+      },
+      "expected": [
+        6,
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-6-name",
+      "input": {
+        "layers": 8,
+        "changed": 6,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-7-pixels",
+      "input": {
+        "layers": 8,
+        "changed": 7,
+        "kind": "pixels"
+      },
+      "expected": [
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-7-opacity",
+      "input": {
+        "layers": 8,
+        "changed": 7,
+        "kind": "opacity"
+      },
+      "expected": [
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-7-visibility",
+      "input": {
+        "layers": 8,
+        "changed": 7,
+        "kind": "visibility"
+      },
+      "expected": [
+        7
+      ]
+    },
+    {
+      "category": "composite-invalidation",
+      "id": "composite-invalidation-8-7-name",
+      "input": {
+        "layers": 8,
+        "changed": 7,
+        "kind": "name"
+      },
+      "expected": []
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-1-1-frame-pixels",
+      "input": {
+        "frames": 1,
+        "layers": 1,
+        "changedFrame": 0,
+        "changedLayer": 0,
+        "kind": "frame-pixels"
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-1-1-layer-opacity",
+      "input": {
+        "frames": 1,
+        "layers": 1,
+        "changedFrame": 0,
+        "changedLayer": 0,
+        "kind": "layer-opacity"
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-1-1-layer-name",
+      "input": {
+        "frames": 1,
+        "layers": 1,
+        "changedFrame": 0,
+        "changedLayer": 0,
+        "kind": "layer-name"
+      },
+      "expected": []
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-1-2-frame-pixels",
+      "input": {
+        "frames": 1,
+        "layers": 2,
+        "changedFrame": 0,
+        "changedLayer": 1,
+        "kind": "frame-pixels"
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-1-2-layer-opacity",
+      "input": {
+        "frames": 1,
+        "layers": 2,
+        "changedFrame": 0,
+        "changedLayer": 1,
+        "kind": "layer-opacity"
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-1-2-layer-name",
+      "input": {
+        "frames": 1,
+        "layers": 2,
+        "changedFrame": 0,
+        "changedLayer": 1,
+        "kind": "layer-name"
+      },
+      "expected": []
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-1-4-frame-pixels",
+      "input": {
+        "frames": 1,
+        "layers": 4,
+        "changedFrame": 0,
+        "changedLayer": 2,
+        "kind": "frame-pixels"
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-1-4-layer-opacity",
+      "input": {
+        "frames": 1,
+        "layers": 4,
+        "changedFrame": 0,
+        "changedLayer": 2,
+        "kind": "layer-opacity"
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-1-4-layer-name",
+      "input": {
+        "frames": 1,
+        "layers": 4,
+        "changedFrame": 0,
+        "changedLayer": 2,
+        "kind": "layer-name"
+      },
+      "expected": []
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-3-1-frame-pixels",
+      "input": {
+        "frames": 3,
+        "layers": 1,
+        "changedFrame": 1,
+        "changedLayer": 0,
+        "kind": "frame-pixels"
+      },
+      "expected": [
+        1
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-3-1-layer-opacity",
+      "input": {
+        "frames": 3,
+        "layers": 1,
+        "changedFrame": 1,
+        "changedLayer": 0,
+        "kind": "layer-opacity"
+      },
+      "expected": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-3-1-layer-name",
+      "input": {
+        "frames": 3,
+        "layers": 1,
+        "changedFrame": 1,
+        "changedLayer": 0,
+        "kind": "layer-name"
+      },
+      "expected": []
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-3-2-frame-pixels",
+      "input": {
+        "frames": 3,
+        "layers": 2,
+        "changedFrame": 1,
+        "changedLayer": 1,
+        "kind": "frame-pixels"
+      },
+      "expected": [
+        1
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-3-2-layer-opacity",
+      "input": {
+        "frames": 3,
+        "layers": 2,
+        "changedFrame": 1,
+        "changedLayer": 1,
+        "kind": "layer-opacity"
+      },
+      "expected": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-3-2-layer-name",
+      "input": {
+        "frames": 3,
+        "layers": 2,
+        "changedFrame": 1,
+        "changedLayer": 1,
+        "kind": "layer-name"
+      },
+      "expected": []
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-3-4-frame-pixels",
+      "input": {
+        "frames": 3,
+        "layers": 4,
+        "changedFrame": 1,
+        "changedLayer": 2,
+        "kind": "frame-pixels"
+      },
+      "expected": [
+        1
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-3-4-layer-opacity",
+      "input": {
+        "frames": 3,
+        "layers": 4,
+        "changedFrame": 1,
+        "changedLayer": 2,
+        "kind": "layer-opacity"
+      },
+      "expected": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-3-4-layer-name",
+      "input": {
+        "frames": 3,
+        "layers": 4,
+        "changedFrame": 1,
+        "changedLayer": 2,
+        "kind": "layer-name"
+      },
+      "expected": []
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-8-1-frame-pixels",
+      "input": {
+        "frames": 8,
+        "layers": 1,
+        "changedFrame": 4,
+        "changedLayer": 0,
+        "kind": "frame-pixels"
+      },
+      "expected": [
+        4
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-8-1-layer-opacity",
+      "input": {
+        "frames": 8,
+        "layers": 1,
+        "changedFrame": 4,
+        "changedLayer": 0,
+        "kind": "layer-opacity"
+      },
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-8-1-layer-name",
+      "input": {
+        "frames": 8,
+        "layers": 1,
+        "changedFrame": 4,
+        "changedLayer": 0,
+        "kind": "layer-name"
+      },
+      "expected": []
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-8-2-frame-pixels",
+      "input": {
+        "frames": 8,
+        "layers": 2,
+        "changedFrame": 4,
+        "changedLayer": 1,
+        "kind": "frame-pixels"
+      },
+      "expected": [
+        4
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-8-2-layer-opacity",
+      "input": {
+        "frames": 8,
+        "layers": 2,
+        "changedFrame": 4,
+        "changedLayer": 1,
+        "kind": "layer-opacity"
+      },
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-8-2-layer-name",
+      "input": {
+        "frames": 8,
+        "layers": 2,
+        "changedFrame": 4,
+        "changedLayer": 1,
+        "kind": "layer-name"
+      },
+      "expected": []
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-8-4-frame-pixels",
+      "input": {
+        "frames": 8,
+        "layers": 4,
+        "changedFrame": 4,
+        "changedLayer": 2,
+        "kind": "frame-pixels"
+      },
+      "expected": [
+        4
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-8-4-layer-opacity",
+      "input": {
+        "frames": 8,
+        "layers": 4,
+        "changedFrame": 4,
+        "changedLayer": 2,
+        "kind": "layer-opacity"
+      },
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "preview-invalidation",
+      "id": "preview-invalidation-8-4-layer-name",
+      "input": {
+        "frames": 8,
+        "layers": 4,
+        "changedFrame": 4,
+        "changedLayer": 2,
+        "kind": "layer-name"
+      },
+      "expected": []
+    }
+  ]
+}
