@@ -1,0 +1,69 @@
+{
+  "note": "Licenses from creator upload pages. Original archives with locally recorded checksums; image counts include variants and sheets.",
+  "packs": [
+    {
+      "author": "Kenney",
+      "source": "https://opengameart.org/content/pattern-pack",
+      "download": "https://opengameart.org/sites/default/files/kenney_patternpack.zip",
+      "file": "kenney_patternpack.zip",
+      "license": "CC0-1.0",
+      "sha256": "5e935538c22ea47a2e74954a30cb824ee869366bc1b28a14bfc53bd3f56bcdac",
+      "bytes": 1243629,
+      "counts": {
+        ".png": 171,
+        ".svg": 1,
+        ".jpg": 0,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "Kenney",
+      "source": "https://opengameart.org/content/pattern-pack-2",
+      "download": "https://opengameart.org/sites/default/files/kenney_patternpack2.zip",
+      "file": "kenney_patternpack2.zip",
+      "license": "CC0-1.0",
+      "sha256": "2e02ffdb51cff6190b7ef56efcbb24d5d7c3db61a2ea299c30f810366081d7f8",
+      "bytes": 774267,
+      "counts": {
+        ".png": 125,
+        ".svg": 60,
+        ".jpg": 0,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "Kenney",
+      "source": "https://opengameart.org/content/pattern-pixel-pack",
+      "download": "https://opengameart.org/sites/default/files/kenney_pattern-pack-pixel.zip",
+      "file": "kenney_pattern-pack-pixel.zip",
+      "license": "CC0-1.0",
+      "sha256": "73fb47d01bc6db1f94ddddb6528f2f8b5bd8780a5b572e8bafe8e8ce8400b96f",
+      "bytes": 58769,
+      "counts": {
+        ".png": 133,
+        ".svg": 0,
+        ".jpg": 0,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "n4",
+      "source": "https://opengameart.org/content/seamless-pattern-pack",
+      "download": "https://opengameart.org/sites/default/files/seamless_pattern_pack.zip",
+      "file": "seamless_pattern_pack.zip",
+      "license": "CC0-1.0",
+      "sha256": "0100714b38dc62681d6bf8f40ad8f7b9c4863ac6559857f6517721ce1cee43e4",
+      "bytes": 33332777,
+      "counts": {
+        ".png": 432,
+        ".svg": 0,
+        ".jpg": 6,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    }
+  ]
+}

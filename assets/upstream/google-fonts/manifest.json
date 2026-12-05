@@ -1,0 +1,291 @@
+{
+  "commit": "4662aa00aa3cbe69de11428b65ead922c2ab9683",
+  "note": "Original unmodified fonts; each family retains its individual OFL. No previews or unrelated source code.",
+  "families": [
+    {
+      "family": "bangers",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/bangers",
+      "files": [
+        {
+          "path": "Bangers-Regular.ttf",
+          "bytes": 93148,
+          "sha256": "4160a7311de9342674cce9160cde9fcbb30f48190397d86ff1b70b455af65824",
+          "gitBlobSha": "9b0f8c1f1b45e7bb4971b7d6a8604f9aacacdd32"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4479,
+          "sha256": "630dd5a307c0657b094d324e069b390edf90182fe5003639e06c02a0e5769af7",
+          "gitBlobSha": "bf717d4be410cf7616b9bd345b40ab4817a26e6f"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "comicneue",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/comicneue",
+      "files": [
+        {
+          "path": "ComicNeue-Bold.ttf",
+          "bytes": 55716,
+          "sha256": "3e7e5fccfd7e0788f317b43312151c1bd5cf058c9697a8d83eac3939050bd61e",
+          "gitBlobSha": "378eb2004a5bdb5ff06e97fc709ec4f1fc205d80"
+        },
+        {
+          "path": "ComicNeue-BoldItalic.ttf",
+          "bytes": 55928,
+          "sha256": "5c312c2a2fa64eee82f3b87fcfab8f3b12a5e59b043124401d322eb323cfbf16",
+          "gitBlobSha": "8c437a3532cf2ddb9bb1148b624740040e0afb82"
+        },
+        {
+          "path": "ComicNeue-Italic.ttf",
+          "bytes": 54392,
+          "sha256": "e06bfd1552f5c9464c5665733ffd69239b0593885dbb9e059688a5900f78cf98",
+          "gitBlobSha": "72d9b0b829fc8ab058865463187a303ea723c4f8"
+        },
+        {
+          "path": "ComicNeue-Light.ttf",
+          "bytes": 55816,
+          "sha256": "efb91c06dccc264f07f800c0691d40c94e8cfce6183daade0709268bec178f76",
+          "gitBlobSha": "42448d3709fc5cb9380b4390195986a8647b6531"
+        },
+        {
+          "path": "ComicNeue-LightItalic.ttf",
+          "bytes": 54120,
+          "sha256": "a6d36baee09c7025916ddb517835458d15ef890291507197a54875ccc096b927",
+          "gitBlobSha": "a966eb75a5e8c87b5bc3120f3721f577ca2ce315"
+        },
+        {
+          "path": "ComicNeue-Regular.ttf",
+          "bytes": 57248,
+          "sha256": "a0ee5a37c8b27c4db0700137d928598b1e23b0089e1546a8961909176b779360",
+          "gitBlobSha": "88e9417f0e247c141adbcaa2464107d8d5b55aa1"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4390,
+          "sha256": "7c38a22e5878e60fe423360553e63dd7be23d29f1f60336034935dbfc96e8320",
+          "gitBlobSha": "1a1fefa43bba6bb1b5a2530d780b3fa0d122cb43"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "patrickhand",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/patrickhand",
+      "files": [
+        {
+          "path": "OFL.txt",
+          "bytes": 4376,
+          "sha256": "377f4f9c19e935228552478eb68cc2ed82910988a60ba60e2ac73b09f32d02d1",
+          "gitBlobSha": "4d5f9447f48357b6a4ac294604954b274059d119"
+        },
+        {
+          "path": "PatrickHand-Regular.ttf",
+          "bytes": 214772,
+          "sha256": "0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc",
+          "gitBlobSha": "fb45ccdbd344ab7f9f4ae98792521405e48cda3e"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "kalam",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/kalam",
+      "files": [
+        {
+          "path": "Kalam-Bold.ttf",
+          "bytes": 460896,
+          "sha256": "2f6576601db015d4f6c08678120277fc8510b98c06e932ce7a6a9cbff4cbdded",
+          "gitBlobSha": "321272d977887fefb4911789a2691d3131d1bcf0"
+        },
+        {
+          "path": "Kalam-Light.ttf",
+          "bytes": 437512,
+          "sha256": "2b8f2c0208d397a1823688783da3317d6af18ea007a9a1b56ddb17e27820507e",
+          "gitBlobSha": "cc5fd24ae151bda2cdb8b47477435e5b4a0762fd"
+        },
+        {
+          "path": "Kalam-Regular.ttf",
+          "bytes": 427360,
+          "sha256": "57cecb63d4608019371954274ae1d8c397764debd5b19d4a33c1efa4dc923c0b",
+          "gitBlobSha": "0c956a29348e69bff24a1ae8952fd0b42569311c"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4373,
+          "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f",
+          "gitBlobSha": "6dd809659a8ccace7ccee108d024d33cd4f936da"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "shantellsans",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/shantellsans",
+      "files": [
+        {
+          "path": "OFL.txt",
+          "bytes": 4397,
+          "sha256": "ebfce7d104d597c385b71e9fbf8f0e2034e73320f857086105dc265b82c05caa",
+          "gitBlobSha": "5a9d52518e5deb7df3a087470ab17e6d961d0c35"
+        },
+        {
+          "path": "ShantellSans-Italic[BNCE,INFM,SPAC,wght].ttf",
+          "bytes": 1532432,
+          "sha256": "269eb72414b3e7eb66fe5159ce507a61266485c41dbcbc1b44a25fadeb4a2c71",
+          "gitBlobSha": "e08031509607f9360e1bb5ba28b132a128ecda3f"
+        },
+        {
+          "path": "ShantellSans[BNCE,INFM,SPAC,wght].ttf",
+          "bytes": 1284736,
+          "sha256": "d98a7913853f78d71aa0b86daf66b5eddb5a3266c07bfd51ef70632b88c41084",
+          "gitBlobSha": "e40efb056c7f4ff149b5840277adeaaca5aeb8b9"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "caveat",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/caveat",
+      "files": [
+        {
+          "path": "Caveat[wght].ttf",
+          "bytes": 403648,
+          "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+          "gitBlobSha": "f84acf2ce2d1b3329b194749530dbaec047e6df6"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4385,
+          "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+          "gitBlobSha": "6e5220c9576d98dfc684e550ddf0d87f68b3edc5"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "permanentmarker",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "rampartone",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/rampartone",
+      "files": [
+        {
+          "path": "OFL.txt",
+          "bytes": 4484,
+          "sha256": "1286896706738557c1fb98f0f66006d4ca675e475d681ca85976fd0da9daa353",
+          "gitBlobSha": "36507a2b7b734202f07f9f380e574c781c68513a"
+        },
+        {
+          "path": "RampartOne-Regular.ttf",
+          "bytes": 3722352,
+          "sha256": "a4c60ee835175fa147eb483fac0dd8ff9007c37884ef77af86b0a868fa554d49",
+          "gitBlobSha": "10ec966a4e51f8d6cfe3f490ca1c13f03aa951c1"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "delagothicone",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/delagothicone",
+      "files": [
+        {
+          "path": "DelaGothicOne-Regular.ttf",
+          "bytes": 2508848,
+          "sha256": "4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2",
+          "gitBlobSha": "258f93526667223b6fd9476258d42ace60c7bfd6"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4392,
+          "sha256": "c0014792d4f4abc0508c295b277f2b17ae44465c8dc88d12af9cea48279b5fda",
+          "gitBlobSha": "87fae845f60599624117220cf9477a0eca0785c2"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "reggaeone",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/reggaeone",
+      "files": [
+        {
+          "path": "OFL.txt",
+          "bytes": 4483,
+          "sha256": "2756c3dcd85ad997b742330f91332fb478afad302708d4149f7bcd4600543ce2",
+          "gitBlobSha": "e0eee2be4b495dc76f687f68f2d530535d61ab52"
+        },
+        {
+          "path": "ReggaeOne-Regular.ttf",
+          "bytes": 2153256,
+          "sha256": "aebe62598732d76036f30ec11bb0ec5f68938e373a06d1b4ceb6b9cf1abf3db2",
+          "gitBlobSha": "f4f626ef844f87b114e452bbd20a8cbf18fc288d"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "notosans",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/notosans",
+      "files": [
+        {
+          "path": "NotoSans-Italic[wdth,wght].ttf",
+          "bytes": 2322640,
+          "sha256": "58e6e0ebd1931b29a365aa2d3e2ee9a9e831a3af7cf3ad1462d4e72154f0b291",
+          "gitBlobSha": "429692da4c3f2751f50bdfab7d0fdb3639717524"
+        },
+        {
+          "path": "NotoSans[wdth,wght].ttf",
+          "bytes": 2049096,
+          "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+          "gitBlobSha": "75575046c015ff623a848096a15779867ba71453"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4396,
+          "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+          "gitBlobSha": "6843f31878c9945e1e71e1baa275546b4eefead8"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "notoserif",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/notoserif",
+      "files": [
+        {
+          "path": "NotoSerif-Italic[wdth,wght].ttf",
+          "bytes": 2448496,
+          "sha256": "e87acbc6c0efd0d9a20d6a8cbbda2b266c14be3a3a6f5af8ec9d7b2460570ad1",
+          "gitBlobSha": "0e60f3e9248b524e6c9a28d38fbfc147463b1f5a"
+        },
+        {
+          "path": "NotoSerif[wdth,wght].ttf",
+          "bytes": 1887192,
+          "sha256": "4d8e6761424656867019081a1a01336f3cb086982682698714054fc33f782713",
+          "gitBlobSha": "7664d59c95d6c589f7b15017a218f7a42b93f86d"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4396,
+          "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+          "gitBlobSha": "6843f31878c9945e1e71e1baa275546b4eefead8"
+        }
+      ],
+      "status": "downloaded"
+    }
+  ]
+}

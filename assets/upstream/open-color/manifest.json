@@ -1,0 +1,19 @@
+{
+  "source": "https://github.com/yeun/open-color",
+  "commit": "3a716ee1f5ff5456db33cb8a6e964afdca1e7bc3",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "open-color.json",
+      "bytes": 2213,
+      "gitBlobSha": "874db02e79673aac7ba4314db7cb2730685be4fe",
+      "sha256": "fdf2f910ba6dc9c907a46274ea74668813e65d6a5707f03167368bd3a671eb98"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1064,
+      "gitBlobSha": "e098b0319ce4e5e52487b2fc2552ad7ea1c9792e",
+      "sha256": "62f1f7f590dd772b61fe8e07eff8c52de11d545f3ba079bc25b38a82a6ea4bae"
+    }
+  ]
+}

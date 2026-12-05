@@ -1,0 +1,243 @@
+{
+  "source": "https://github.com/vascoalexander/krita-modular-brushset",
+  "commit": "4c83242de7879d8b207e7c5874c20540cab97225",
+  "author": "Vasco Alexander Basqu\u00e9",
+  "license": "CC BY 3.0 (conservative application of collection license)",
+  "excluded": [
+    "Grunge012.gbr",
+    "Grunge024.gbr",
+    "Illustration_004.gbr",
+    "Illustration_005.gbr",
+    "Illustration_018.gbr",
+    "Illustration_026.gbr",
+    "Illustration_028.gbr",
+    "Illustration_029.gbr",
+    "LJF_Foliage_Branches_Brush_01.gih",
+    "LJF_Foliage_Brush_02.gih"
+  ],
+  "note": "Original raw tips only. Exclude all named third-party brushes and all patterns, previews and KPP presets. Not yet tested.",
+  "files": [
+    {
+      "path": "brushes/BASE/Brush 0579.gbr",
+      "bytes": 79237,
+      "gitBlobSha": "7c34d09e1e2e93feb95dfde96883451e7770a359",
+      "sha256": "40a17c6a494185656e96057737c0e6395e858498423fa9fd8df744e075df091e"
+    },
+    {
+      "path": "brushes/BASE/Brush212141.gbr",
+      "bytes": 361839,
+      "gitBlobSha": "19dec1ffd7ce66b9de12a865c88ab2c84c55adb1",
+      "sha256": "670beaf197d4de0e086073eb9a0aaca61377f3b15e1b986592c6b83016e4187c"
+    },
+    {
+      "path": "brushes/BASE/Brush255183.gbr",
+      "bytes": 436958,
+      "gitBlobSha": "40995b58eac542db667efa6dbe7ac5edab46a2ba",
+      "sha256": "5d9bc88af9cef2648e2308df993481b10176dc41ec82a634738aab2bc07fc757"
+    },
+    {
+      "path": "brushes/BASE/Brush73335.gbr",
+      "bytes": 145579,
+      "gitBlobSha": "78f7fb3bf01e55e64e455da06cc09b4ae23e73e4",
+      "sha256": "1d32848779ac43e67e194c40140bcd0df9ad705a75c9e5e668fa8bce6e9cee44"
+    },
+    {
+      "path": "brushes/BASE/Cloudy6.gih",
+      "bytes": 1000282,
+      "gitBlobSha": "fb9df92f502cc8a305dcf7b0b62e7329f7831c1d",
+      "sha256": "0a3f2315b1f2e7075f98db37302fefd7574779811272aca4520fb5b54f0b59ce"
+    },
+    {
+      "path": "brushes/BASE/CloudyBrush2.gbr",
+      "bytes": 150584,
+      "gitBlobSha": "45e5235217673d7c2ed4980b08e9d64f16136e56",
+      "sha256": "58bc12be34d7a27b40e1703dbdc47b97febb1ee7307b2de8dbd1c58d7f13df9b"
+    },
+    {
+      "path": "brushes/BASE/Cracks002.gbr",
+      "bytes": 262173,
+      "gitBlobSha": "09621b2dc7949d287b0577af744a73f9850cde98",
+      "sha256": "794fbf7a1814eb32dbe06207ac423680eb6eb1fa38096a6fa265882647c4cbf2"
+    },
+    {
+      "path": "brushes/BASE/Cracks004.gbr",
+      "bytes": 262173,
+      "gitBlobSha": "94fe730207d1a2468173b99886400659ca87a187",
+      "sha256": "5d9d5b4e62d732000c5b785ac82d1b8a1312bab808f86aefc79a0b9dc97dc19d"
+    },
+    {
+      "path": "brushes/BASE/Dots_041.gbr",
+      "bytes": 19685,
+      "gitBlobSha": "38b183c48481b83506a875f831cd738e7cbb000b",
+      "sha256": "0b49917281ee664582cada50e37f9fa8e59ed65e1e1e12b278db247cde58292a"
+    },
+    {
+      "path": "brushes/BASE/Folds024.gbr",
+      "bytes": 40840,
+      "gitBlobSha": "b65892e59a1c48848ee83e6481ee2ebf2ebf0200",
+      "sha256": "791a9544a655db418cb8b12c4433f647c97a27f229a3a353321a5ceb11c5f469"
+    },
+    {
+      "path": "brushes/BASE/Grass02Rand.gih",
+      "bytes": 824450,
+      "gitBlobSha": "dd2f98ff2c1ef061c40e935458cac0ce12d71bff",
+      "sha256": "221a7a0dbd3be6324682abd98f7662589a8de5ab363df79c7c649b60b9a189b8"
+    },
+    {
+      "path": "brushes/BASE/Hairy 35.gbr",
+      "bytes": 142915,
+      "gitBlobSha": "084af52371b317d3e81311c3ed35c5c83451c393",
+      "sha256": "f01485786cd7b32b5de3e636b38714d0fb6ca30de7f0c1e2902b0abd52ecae2c"
+    },
+    {
+      "path": "brushes/BASE/Illustration_043.gbr",
+      "bytes": 8093,
+      "gitBlobSha": "94f445d16c707af2475d687d223cfda2937d2bc0",
+      "sha256": "29e3c3521162e091db316c9a5a0dce525a4addabad12095d6dad2d71284ab191"
+    },
+    {
+      "path": "brushes/BASE/Rake134.gbr",
+      "bytes": 3364,
+      "gitBlobSha": "dcae6913d539a9a60ec425e340ea597d10dbcbea",
+      "sha256": "c5d2d4f56feab823aa5fba730f3b7dcdda41aeb56ba15c266d342dab9b574009"
+    },
+    {
+      "path": "brushes/BASE/Rake235.gbr",
+      "bytes": 10971,
+      "gitBlobSha": "517f94a110e2d271e769150b65a244cf3ccb698c",
+      "sha256": "1edee935874ca6f2866f08ebda785d8e81e992c9fbb2824f1b2e69ee80dec41b"
+    },
+    {
+      "path": "brushes/BASE/Rake841.gbr",
+      "bytes": 5016,
+      "gitBlobSha": "050a914c9517fccd9e086b630b5465cced55a83e",
+      "sha256": "95d2b2ccf11bf3e17b21695dc2549befcda7e0d5c95801c51f2b251914484588"
+    },
+    {
+      "path": "brushes/BASE/Shape014.gbr",
+      "bytes": 128388,
+      "gitBlobSha": "5548368b83c0cfdf7911e72ebb1fde5b4cc7b80b",
+      "sha256": "b03c3a57f5e91a76facc6f9be3308eab05d71ed1ea278280f683e5785667342c"
+    },
+    {
+      "path": "brushes/BASE/Shapes_014.gbr",
+      "bytes": 10933,
+      "gitBlobSha": "42ca7a3c007a665f442a27ac9ae40f65b9ac4cce",
+      "sha256": "79de871b495118ac99fad8fa18cbdfff2c70de7991b9d07059de3154752556ed"
+    },
+    {
+      "path": "brushes/BASE/Spiky_000.gbr",
+      "bytes": 88949,
+      "gitBlobSha": "83cc3cf88ae8ad22971de53460d90ad328614c7e",
+      "sha256": "a1a4f8ca0ee62c93d149a3ecdff92cb5c43c3892f6bc366451af7fb5b71ba27f"
+    },
+    {
+      "path": "brushes/BASE/Spiky_001.gbr",
+      "bytes": 997031,
+      "gitBlobSha": "f0ee437cfe07ca9a61a286942a6e15318eb7d1e3",
+      "sha256": "dccface8aee378364d76788c5d717cbfdb731012b6623d5273a82c2ec1132dd5"
+    },
+    {
+      "path": "brushes/BASE/Spiky_008.gbr",
+      "bytes": 17059,
+      "gitBlobSha": "db16e95e834f27e4569174737028537bb96a8047",
+      "sha256": "853d132ecb364d3457d9d2f51e14f211792d031d8a87f389098af36b8b3c4ede"
+    },
+    {
+      "path": "brushes/BASE/Spots034.gbr",
+      "bytes": 142914,
+      "gitBlobSha": "a97a90ae39f9e568f73b321617659b693df35fe9",
+      "sha256": "e2479c867ccbd8eb8312f2e4f365b0a3bab1f3870be8bf39276fcc6a595389b8"
+    },
+    {
+      "path": "brushes/BASE/Tex025.gbr",
+      "bytes": 12896,
+      "gitBlobSha": "e97f0e04090ed8dedf719b6f35dfb9c0f168c047",
+      "sha256": "a0e1ca03e82273d8d774527b9e4e3635dffaecfd5450d0c18cc0d7c1cf27a5f8"
+    },
+    {
+      "path": "brushes/BASE/Tex0817.gbr",
+      "bytes": 39631,
+      "gitBlobSha": "901614654994fa4e00a47d09e8c27cd891f28f0a",
+      "sha256": "be48854fb661e998394952743e99f12e494c79c2d7bd5500cf4d9fa89b5d12bf"
+    },
+    {
+      "path": "brushes/BASE/Tex3041.gbr",
+      "bytes": 89784,
+      "gitBlobSha": "9ad764eb25e31c68d72f57fff5b125e646f66a37",
+      "sha256": "38561a9fdeb0a0a8688f9ef9bb47fae4abe0fbc5caa11eec3cbbc7100e176120"
+    },
+    {
+      "path": "brushes/BASE/Tex4265.gbr",
+      "bytes": 15532,
+      "gitBlobSha": "ea0b9a221e523ebc298274c902df24a2999ac435",
+      "sha256": "772d1f23b0ddf8f867653d69833dc596bc7d645d28d5c1dcb52b10bd52d0b8f9"
+    },
+    {
+      "path": "brushes/BASE/mybrush3.gbr",
+      "bytes": 2536,
+      "gitBlobSha": "7657d12d2738aa2074382eac51148f4cbedc9c3e",
+      "sha256": "35bcf9bee916a160d39944a56c3cc8d5399e95bcc73cf40402e8ff1edfa8e4d2"
+    },
+    {
+      "path": "brushes/BASE/mybrush7.gbr",
+      "bytes": 804644,
+      "gitBlobSha": "143d1fe801e0bd54d8da6b04f1afd5020d4c7ee2",
+      "sha256": "bdc0c635aab51155f203e27407121339a6172124c14f745c8cae17eb73b5ff0d"
+    },
+    {
+      "path": "brushes/Watercolor/Aqua_016.gbr",
+      "bytes": 331047,
+      "gitBlobSha": "9c9aebe6214c075656853910e02d12126f2a99d4",
+      "sha256": "fb4c54099cda5ba1fd0164e0d85c6cdaf9a5e6defe27b9d9a946b7435e1e1e5f"
+    },
+    {
+      "path": "brushes/Watercolor/Aqua_026.gbr",
+      "bytes": 379934,
+      "gitBlobSha": "61bcee5329aacfde7af611bad60ec72df21d31d1",
+      "sha256": "efef5fb791777656139f04983baebfadc81428d979171c5027f159454db4beb1"
+    },
+    {
+      "path": "brushes/Watercolor/Aqua_046.gbr",
+      "bytes": 347553,
+      "gitBlobSha": "6eebe8f274f1ae9f1bc3196d31878bdcffb3676d",
+      "sha256": "36b276d40c19ae168964a689d9526462a2a5deff31afb7972311aa19a4b82275"
+    },
+    {
+      "path": "brushes/Watercolor/Aqua_053.gbr",
+      "bytes": 186509,
+      "gitBlobSha": "6c2db19d6cb0dcf0c69e89b42429109fd3a1f92d",
+      "sha256": "2c1e2e20da778ff8fb28cf96f3868a43a12fc9086e08186804ced9654f80ed88"
+    },
+    {
+      "path": "brushes/Watercolor/Aqua_066.gbr",
+      "bytes": 55889,
+      "gitBlobSha": "297e3c2220d0ac6a498c885b980807ac939c1327",
+      "sha256": "b2fb8150f8380bafd3f95db6a0ec02f0bee30668611eeb529afb2a443b301420"
+    },
+    {
+      "path": "brushes/Watercolor/Aqua_073.gbr",
+      "bytes": 73988,
+      "gitBlobSha": "658ebdc48ca9c3749c9906b61bcbcb0962f22e91",
+      "sha256": "77c8dafd23e9a5e2b6c1de0e0c2f5982d30c03dd7322b1011d015291f83fd567"
+    },
+    {
+      "path": "brushes/Watercolor/Aqua_081.gbr",
+      "bytes": 282153,
+      "gitBlobSha": "74f2ff9e7d0d8330e93f4e91415317a628e40e26",
+      "sha256": "cd306913fe4c048131649c6c76227f01e7673df9fc84d28855f5f79b183eede5"
+    },
+    {
+      "path": "brushes/Watercolor/Aqua_088.gbr",
+      "bytes": 422806,
+      "gitBlobSha": "af1b7a350ba8607110f839adadeb8af6c77cb97a",
+      "sha256": "c7d55f884170854381995f015e6c30b2595bab2f06412dbd734f73adeb456265"
+    },
+    {
+      "path": "brushes/Watercolor/Aqua_101.gbr",
+      "bytes": 96437,
+      "gitBlobSha": "e4c89a5d7f376b9d71af54dfed8b4e5654137f27",
+      "sha256": "4bffe1c2f69c58976f50b6f82ce7a718c7bcd8c5e4ce7c3462077ec80c5ea58f"
+    }
+  ]
+}
