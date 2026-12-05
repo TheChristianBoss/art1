@@ -1,0 +1,79 @@
+name: Collect licensed art assets
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/collect-art-assets.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collect-licensed-assets
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve pinned GIMP brush collection
+        shell: bash
+        run: |
+          set -euo pipefail
+          src="$RUNNER_TEMP/gimp-source"
+          git init -q "$src"
+          git -C "$src" fetch --depth=1 https://github.com/vascoalexander/gimp-brush-collection.git 16b789971c39f7dd0024256d78f085978c6b459b
+          git -C "$src" checkout -q --detach FETCH_HEAD
+          test "$(git -C "$src" rev-parse HEAD)" = 16b789971c39f7dd0024256d78f085978c6b459b
+          python3 - "$src" <<'PY'
+          import sys, pathlib, shutil, hashlib, json, subprocess
+          src=pathlib.Path(sys.argv[1])
+          dst=pathlib.Path('assets/upstream/gimp-brush-collection')
+          dst.mkdir(parents=True,exist_ok=True)
+          files=[]
+          for f in sorted(src.rglob('*.gbr')):
+              if not f.is_file() or f.is_symlink(): raise ValueError(f)
+              p=f.relative_to(src)
+              data=f.read_bytes()
+              gitsha=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              expected=subprocess.check_output(['git','-C',str(src),'rev-parse','HEAD:'+p.as_posix()],text=True).strip()
+              assert gitsha==expected
+              target=dst/p
+              target.parent.mkdir(parents=True,exist_ok=True)
+              if target.exists() and target.read_bytes()!=data: raise ValueError('Existing asset mismatch '+str(p))
+              target.write_bytes(data)
+              files.append(dict(path=p.as_posix(),bytes=len(data),gitBlobSha=gitsha,sha256=hashlib.sha256(data).hexdigest()))
+          assert len(files)==1022, len(files)
+          assert sum(f['bytes'] for f in files)==158424067
+          shutil.copyfile(src/'README.md',dst/'UPSTREAM-README.md')
+          (dst/'manifest.json').write_text(json.dumps(dict(source='https://github.com/vascoalexander/gimp-brush-collection',author='Vasco Alexander Basque',license='CC0-1.0',sourceCommit='16b789971c39f7dd0024256d78f085978c6b459b',upstreamCount=len(files),upstreamBytes=sum(f['bytes'] for f in files),stored=files,status='Original GIMP brush tips; not converted or tested in CG Art Studio.'),indent=2)+'\n')
+          print('Verified',len(files),'brush files')
+          PY
+      - name: Retrieve CC0 Krita 2023 bundle and CC BY 2019 pack
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest=assets/upstream/david-revoy
+          mkdir -p "$dest"
+          if curl --fail --location --retry 2 --max-time 120 --output "$RUNNER_TEMP/revoy2023.zip" 'https://www.peppercarrot.com/extras/resources/deevad-bundle_23-01.zip' && echo "93f50eaf1013e02c6cfac6b6913e4455ccc5fb18b2f757b76409fa6b634f046c  $RUNNER_TEMP/revoy2023.zip" | sha256sum --check && unzip -tq "$RUNNER_TEMP/revoy2023.zip"; then
+            cp "$RUNNER_TEMP/revoy2023.zip" "$dest/deevad-bundle_23-01.zip"
+            printf '%s\n' 'David Revoy, Krita brushes 2023-01 bundle, 2023-01-18, CC0-1.0 for the brushes. Article demo art is separately licensed and is not collected.' 'Source: https://www.davidrevoy.com/article953/krita-brushes-2023-01-bundle' 'SHA256 verified against creator-published checksum.' > "$dest/2023-LICENSE.txt"
+          else
+            echo "::warning::2023 Krita archive unavailable or checksum failed"
+          fi
+          if curl --fail --location --retry 2 --max-time 120 --output "$RUNNER_TEMP/revoy2019.zip" 'https://www.peppercarrot.com/extras/resources/2019-10-25_Krita_4_Extras.zip' && unzip -tq "$RUNNER_TEMP/revoy2019.zip"; then
+            cp "$RUNNER_TEMP/revoy2019.zip" "$dest/2019-10-25_Krita_4_Extras.zip"
+            printf '%s\n' 'Krita 4 Extras brush presets pack by David Revoy, www.davidrevoy.com, 2019-10-25, CC BY 4.0.' 'https://creativecommons.org/licenses/by/4.0/' 'Source: https://www.davidrevoy.com/article742/krita-4-extras-brush-presets-pack' 'Unmodified upstream archive; SHA256 recorded locally; no publisher checksum confirmed.' > "$dest/2019-LICENSE.txt"
+            (cd "$dest" && sha256sum 2019-10-25_Krita_4_Extras.zip > 2019-SHA256.txt)
+          else
+            echo "::warning::2019 Krita archive unavailable or invalid"
+          fi
+      - name: Commit verified assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/upstream
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Import licensed upstream brush collections with provenance'
+          git push origin HEAD:main
