@@ -1,0 +1,2328 @@
+{
+  "provider": "MakeHuman Community",
+  "license": "CC0-1.0",
+  "licenseSource": "https://static.makehumancommunity.org/assets/assetpacks.html",
+  "note": "Only asset data and license/metadata documents extracted; archives CRC checked and file hashes recorded. Not yet converted or tested. Original archives not committed to avoid GitHub file limits.",
+  "packs": [
+    {
+      "id": "hair01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/hair01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/hair01/hair01_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 227775853,
+      "archiveSha256": "49445d69848a313ec41a9970f6a0fe4bcf925c9f1c6ef40a76f119c2e07940c9",
+      "files": [
+        {
+          "path": "hair/sonntag78_blond_with_headband/blondwithheadband.obj",
+          "bytes": 91771,
+          "sha256": "0b337c3b5f848bcc57ebef465a294d5ee2e070b189f39aca2cc6c2fcd5cf74c9"
+        },
+        {
+          "path": "hair/sonntag78_blond_with_headband/blondwithheadband.mhmat",
+          "bytes": 683,
+          "sha256": "528f70a8ee4a0343d7a9d4d36f1754a02fecba96c9b49c1d43629380f624c73f"
+        },
+        {
+          "path": "hair/sonntag78_blond_with_headband/untitledv3.png",
+          "bytes": 19471815,
+          "sha256": "fa3da03a704c54ad0e73784f5d89ba5d6e46ed1889174b656fd1940c2bf06638"
+        },
+        {
+          "path": "hair/sonntag78_blond_with_headband/blondbump.png",
+          "bytes": 11429826,
+          "sha256": "fc0a0c7bc3573f6e0a0982df05d68b326bfebe6414c0b0a98457e06e613198f3"
+        },
+        {
+          "path": "hair/sonntag78_blond_with_headband/sonntag78_blond_with_headband.thumb",
+          "bytes": 70829,
+          "sha256": "ab8045b1b93e963de134a3cb061b9d4471598aec16fdce4411568db4d8cf92a5"
+        },
+        {
+          "path": "hair/sonntag78_blond_with_headband/sonntag78_blond_with_headband.mhclo",
+          "bytes": 86444,
+          "sha256": "203bd4c2fe926caa469a0a082dbbb6c1cf20e372bf7ced189a9f66439fd8965f"
+        },
+        {
+          "path": "hair/cortu_straight_bangs/cortu_straight_bangs.mhclo",
+          "bytes": 57446,
+          "sha256": "64ad5941c9380d507a6cd7c8c8f42a348f36f116b1fc5ccebd4f72e5e279ccda"
+        },
+        {
+          "path": "hair/cortu_straight_bangs/straight_bangs.obj",
+          "bytes": 53419,
+          "sha256": "947428e271fa06c74bf5cb635e7779a37ac7e38c00313235473429b34d744287"
+        },
+        {
+          "path": "hair/cortu_straight_bangs/straight_bangs_diff.png",
+          "bytes": 385861,
+          "sha256": "a191c260f7e659560c2b03de410c4df636688575e5944c4b4b8fc336f39e47f7"
+        },
+        {
+          "path": "hair/cortu_straight_bangs/straight_bangs_objnorm.png",
+          "bytes": 250651,
+          "sha256": "003cd46b9c890cd20c8964e031ca83c180d6a005736902a211c87d679dc651d7"
+        },
+        {
+          "path": "hair/cortu_straight_bangs/straight_bangs.mhmat",
+          "bytes": 866,
+          "sha256": "ba267539c63fd7410e9c76a189391bb077daac6d27afadc256071839aa68aeb4"
+        },
+        {
+          "path": "hair/cortu_straight_bangs/cortu_straight_bangs.thumb",
+          "bytes": 47499,
+          "sha256": "66bc068c71e0167c91da9280ff019fb9a5f1153693cc95c13e5ce07ac65485d6"
+        },
+        {
+          "path": "hair/faydaen_hair_1/faydaen_hair_1.mhclo",
+          "bytes": 33164,
+          "sha256": "4b0739ab8cd217d90a5f6ee45954e15198ef09623278b7651fc5ea55978a61c3"
+        },
+        {
+          "path": "hair/faydaen_hair_1/faydaen_hair_1.thumb",
+          "bytes": 76589,
+          "sha256": "9706249a1206b3cfdf2f1dbe4ae7358000765d4e0f3d4747c93adab1d28fca1a"
+        },
+        {
+          "path": "hair/faydaen_hair_1/hair1.obj",
+          "bytes": 47591,
+          "sha256": "4c04ebeb99a4414a7e25f6ef1342bab715094b7b691f6b4ddf369f7620ed25f1"
+        },
+        {
+          "path": "hair/faydaen_hair_1/hair.png",
+          "bytes": 529047,
+          "sha256": "fab3641439f0eb519a21ee012795be32c28211a92216ef4fac2d7ffa9ab53eea"
+        },
+        {
+          "path": "hair/faydaen_hair_1/hair1.mhmat",
+          "bytes": 407,
+          "sha256": "74eb3f60daeb66deb271a40e7d816f0dd0c0c6d3c59cc9f5a006880fb9c6681f"
+        },
+        {
+          "path": "hair/culturalibre_hair_05/culturalibre_hair_05.mhclo",
+          "bytes": 175979,
+          "sha256": "e3888a94ebb84bc37b73cefb3af7045bc674a8c3d92ff8e910e75c283a234078"
+        },
+        {
+          "path": "hair/culturalibre_hair_05/hair_05.png",
+          "bytes": 5754,
+          "sha256": "3e03935cd03bb8f34a72bf53810d9cdd74634c3a0e4d121f6866d118eda3ecfe"
+        },
+        {
+          "path": "hair/culturalibre_hair_05/culturalibre_hair_05.thumb",
+          "bytes": 44679,
+          "sha256": "b2f54d96b7203eb5137ca793ce57126c8a5167d88f543dfa39e0e129bd9de768"
+        },
+        {
+          "path": "hair/culturalibre_hair_05/hair_05.mhmat",
+          "bytes": 221,
+          "sha256": "bd786b142ba4e2eeab426f7ea12f61bd96f3c4a5b1d6012983373be72800159a"
+        },
+        {
+          "path": "hair/culturalibre_hair_05/hair_05.obj",
+          "bytes": 257893,
+          "sha256": "7f710a92a7c47a318bf83c66a381aecaccf7d992f77681fd4c287d0c3b209cf9"
+        },
+        {
+          "path": "hair/toigo_inverted_bob/BakedHairNORMAL.png",
+          "bytes": 10260549,
+          "sha256": "f0b761f31129ef5f808394a4f71b04e902fbd5eadfcad0f3ae0c8d89f87a73cb"
+        },
+        {
+          "path": "hair/toigo_inverted_bob/bob_inverted.mhmat",
+          "bytes": 566,
+          "sha256": "ad2abc59a0e16f2c2ac08b5210df83b6322f85a10183f95a7b68b96b53218033"
+        },
+        {
+          "path": "hair/toigo_inverted_bob/toigo_inverted_bob.mhclo",
+          "bytes": 102805,
+          "sha256": "af32890eb389dd536afcb8f6cd5cbf1f57fd42be6a7c1ab2bcb56e0b383473c5"
+        },
+        {
+          "path": "hair/toigo_inverted_bob/toigo_inverted_bob.thumb",
+          "bytes": 46634,
+          "sha256": "2ff925c23dca8ecd5f6792fbc4a7b1a7c041b1503d430ee029304c8e61b3002e"
+        },
+        {
+          "path": "hair/toigo_inverted_bob/bob_inverted.obj",
+          "bytes": 118025,
+          "sha256": "a6b7c685b8558b9983cb8a883ebacf0272a238931ca20482671fe5da64a31c10"
+        },
+        {
+          "path": "hair/toigo_inverted_bob/BakedHair_spec.png",
+          "bytes": 5464748,
+          "sha256": "57889d479bc327d3854c7f12689c6c53ce3ef8c445bb7da4dda0ffde9cf5f9b8"
+        },
+        {
+          "path": "hair/toigo_inverted_bob/GoldenBlondHair.png",
+          "bytes": 7877907,
+          "sha256": "0d839379f85e757aa8d5cd92281efe830beba1e34f1ffd93954eac704d729378"
+        },
+        {
+          "path": "hair/learning_anime_hair/learning_anime_hair.thumb",
+          "bytes": 50302,
+          "sha256": "050f67c3005335e6f514a002f302138600df95bc9d8a132c4ad33c2ca737914c"
+        },
+        {
+          "path": "hair/learning_anime_hair/pink.png",
+          "bytes": 322909,
+          "sha256": "e283893bd9a1686bd237ee48dfd3e053b6c1205b35e32f3f5e04ffd458dc47b7"
+        },
+        {
+          "path": "hair/learning_anime_hair/animehair.obj",
+          "bytes": 4085611,
+          "sha256": "66ef3379a1444ca37772ae4dccb1a7a798d7ab1612efaf02d231c1b228b0cf95"
+        },
+        {
+          "path": "hair/learning_anime_hair/learning_anime_hair.mhclo",
+          "bytes": 3108063,
+          "sha256": "eb59d05809b2d0c1f707f480e13a3dbd0864b068766205bc97c7bd841ae18c0b"
+        },
+        {
+          "path": "hair/learning_anime_hair/animehair.mhmat",
+          "bytes": 487,
+          "sha256": "14ce1aee56bb3fbbd88f9665cb33f08bd842a980c9d9e3d510ac25ea936ed2b9"
+        },
+        {
+          "path": "hair/littleright_bobcut_hair/littleright_bobcut_hair.mhclo",
+          "bytes": 129746,
+          "sha256": "9fcfcb4fb308927a508df59be0c947b82673e222c87ebf879c5b7164ca3f263b"
+        },
+        {
+          "path": "hair/littleright_bobcut_hair/littleright_hair_bobcut.obj",
+          "bytes": 127949,
+          "sha256": "c690451eccb81328de5888e61fedd6daf020e85dd16277582c2bd563a4a220a8"
+        },
+        {
+          "path": "hair/littleright_bobcut_hair/littleright_bobcut_hair.thumb",
+          "bytes": 56772,
+          "sha256": "1ead8743235cd9ba5134a7bbf0f876c9fa11d79e855babce672734d42c703c6e"
+        },
+        {
+          "path": "hair/littleright_bobcut_hair/littleright_hair_bobcut.mhmat",
+          "bytes": 469,
+          "sha256": "0d79096d8d9360327433d2619f595109d04ff3c621e312404c98931947321cc3"
+        },
+        {
+          "path": "hair/littleright_bobcut_hair/hairtex.png",
+          "bytes": 353923,
+          "sha256": "57a7924c9a7a5c6174e1bc27d6c182cd31e88cf900238dc941156dae85bf1e15"
+        },
+        {
+          "path": "hair/toigo_blunt_bob_with_bangs/BakedHairNORMAL.png",
+          "bytes": 10260549,
+          "sha256": "f0b761f31129ef5f808394a4f71b04e902fbd5eadfcad0f3ae0c8d89f87a73cb"
+        },
+        {
+          "path": "hair/toigo_blunt_bob_with_bangs/AuburnHair.png",
+          "bytes": 8344296,
+          "sha256": "87515d144d5e6f7722bac12fcf424bce6f7ffa1045425bf8fe959ad55efe9af6"
+        },
+        {
+          "path": "hair/toigo_blunt_bob_with_bangs/toigo_blunt_bob_with_bangs.thumb",
+          "bytes": 48497,
+          "sha256": "33151472381e7d035ef857f534b9a2a6f7fdf3312f442bf99651c21a09e06276"
+        },
+        {
+          "path": "hair/toigo_blunt_bob_with_bangs/bob_blunt_bangs.obj",
+          "bytes": 211773,
+          "sha256": "88429d8919a9bf30bdf3ace3a0f18751561e02ef67c8fc839c57a610fa49dfe4"
+        },
+        {
+          "path": "hair/toigo_blunt_bob_with_bangs/toigo_blunt_bob_with_bangs.mhclo",
+          "bytes": 179911,
+          "sha256": "a10c85fea05740d19fbdb378169052ed0a857281753b5d286080c7a8720fee50"
+        },
+        {
+          "path": "hair/toigo_blunt_bob_with_bangs/bob_blunt_bangs.mhmat",
+          "bytes": 558,
+          "sha256": "1e284e295c9b87684fdf434696c6a12b29d24d858fcc411947cb6a32baa8b3bf"
+        },
+        {
+          "path": "hair/toigo_blunt_bob_with_bangs/BakedHair_spec.png",
+          "bytes": 5464748,
+          "sha256": "57889d479bc327d3854c7f12689c6c53ce3ef8c445bb7da4dda0ffde9cf5f9b8"
+        },
+        {
+          "path": "hair/cortu_short_messy_hair/short_messy.mhmat",
+          "bytes": 854,
+          "sha256": "28e4ba6df3f1af7a3b68ffde131509be4add84f397409d26b8fc6f8d6efd475d"
+        },
+        {
+          "path": "hair/cortu_short_messy_hair/short_messy_diff.png",
+          "bytes": 530185,
+          "sha256": "ddf92030eeefe80fdc12703ef44624ba4dd690f458042def549f2853b0daa0dc"
+        },
+        {
+          "path": "hair/cortu_short_messy_hair/short_messy.obj",
+          "bytes": 52093,
+          "sha256": "d6dd3d11d44424e8dcd63d98b15763f1c3bb754be8eb02a527ec5f04724a54b1"
+        },
+        {
+          "path": "hair/cortu_short_messy_hair/cortu_short_messy_hair.mhclo",
+          "bytes": 56368,
+          "sha256": "868ae0221ba97b23c3c5d1d1c5757e6fd01ddad4a2992affffb6fd7880e3cda7"
+        },
+        {
+          "path": "hair/cortu_short_messy_hair/short_messy_objnorm.png",
+          "bytes": 364140,
+          "sha256": "22f397b8ffd19f4a8036034650defc6c964ab9a664c96f8a2db124a956d8a212"
+        },
+        {
+          "path": "hair/cortu_short_messy_hair/cortu_short_messy_hair.thumb",
+          "bytes": 55988,
+          "sha256": "b83505f7464a504cd25838b56c5f4c309e5702db9158aac695cb598d359ac9dc"
+        },
+        {
+          "path": "hair/elvs_double_mh_braid/double_mhbraid.obj",
+          "bytes": 540640,
+          "sha256": "3abccab116e66858d6bce49dffb397f024e83ef9855100e7bd780a731c39add6"
+        },
+        {
+          "path": "hair/elvs_double_mh_braid/elvs_double_mh_braid.mhclo",
+          "bytes": 543904,
+          "sha256": "053db1ac6d1530c4396adb2033471d61c93f7ded65bfe75ca825150f6cec44fb"
+        },
+        {
+          "path": "hair/elvs_double_mh_braid/double_mhbraid.mhmat",
+          "bytes": 756,
+          "sha256": "949b342476f5ed3d17e073793719f385b958a3ed361684603d396031bd5d438b"
+        },
+        {
+          "path": "hair/elvs_double_mh_braid/braid01_diffuse_black.png",
+          "bytes": 1418285,
+          "sha256": "058319440189c364116efe0b0dda4a8ee1e2330425dd34d6a9d84972c39cd533"
+        },
+        {
+          "path": "hair/elvs_double_mh_braid/elvs_double_mh_braid.thumb",
+          "bytes": 30972,
+          "sha256": "3ab29aa682ce32c49109231609eaf102421883041d196aeec62d09cf4599e82c"
+        },
+        {
+          "path": "hair/o4saken_long01/o4saken_long01.mhclo",
+          "bytes": 1016141,
+          "sha256": "581d190f38086aba1c47cd4e589fee469a3cc0157f98fc74ce7bcb76a1caa646"
+        },
+        {
+          "path": "hair/o4saken_long01/o4saken_long01.thumb",
+          "bytes": 56566,
+          "sha256": "85bca7a042d786ebbec7c519ac57327cc0d6a84d11775b1b5bfa5c0759c0c8f2"
+        },
+        {
+          "path": "hair/o4saken_long01/o4saken_long01_nrm.png",
+          "bytes": 3467551,
+          "sha256": "e529aa236fdb858e78d86476be956565d5c0bad8ac461946bf2a15be70f91d12"
+        },
+        {
+          "path": "hair/o4saken_long01/o4saken_long01.png",
+          "bytes": 4139233,
+          "sha256": "436f34ddbd3d27275ecbfb7ea3e3159dc16ff8039313c003fdea30bcbdcefb10"
+        },
+        {
+          "path": "hair/o4saken_long01/o4saken_long01.mhmat",
+          "bytes": 884,
+          "sha256": "f954943466c9c1ff92348ee9241594ec6e1380abe557bf4316059c83f427e05c"
+        },
+        {
+          "path": "hair/o4saken_long01/o4saken_long01.obj",
+          "bytes": 907650,
+          "sha256": "3b58e92dae179dd6d0d9b0be07d5996827d8a8dd4158579d6bcc2e48ebd60c17"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob_with_bangs/BakedHairNORMAL.png",
+          "bytes": 10260549,
+          "sha256": "f0b761f31129ef5f808394a4f71b04e902fbd5eadfcad0f3ae0c8d89f87a73cb"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob_with_bangs/toigo_curled_under_bob_with_bangs.thumb",
+          "bytes": 49057,
+          "sha256": "f21fdd706389d4cd568e2d910fc6e9bfe3dd68d3e7dbf3f83e9df0ea419fe561"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob_with_bangs/BlondHair.png",
+          "bytes": 13659477,
+          "sha256": "bf5b6f5a8671c14cc2da31bb2b8b77bc5983b0b53329f99fe859ffd9972a3449"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob_with_bangs/bob_curled_under_bangs.mhmat",
+          "bytes": 556,
+          "sha256": "d3a89ff38712dc767071b2094de5bc7781adbd0e5aa54d0d31e445c889560f86"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob_with_bangs/bob_curled_under_bangs.obj",
+          "bytes": 206188,
+          "sha256": "5a94e7d3d979410ccb5df2bda9d9ccdee2dad396033ed478a41091a781994533"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob_with_bangs/BakedHair_spec.png",
+          "bytes": 5464748,
+          "sha256": "57889d479bc327d3854c7f12689c6c53ce3ef8c445bb7da4dda0ffde9cf5f9b8"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob_with_bangs/toigo_curled_under_bob_with_bangs.mhclo",
+          "bytes": 179915,
+          "sha256": "ec629512656e225686074514d806ba307fe331028960b42e093a25d77b83e523"
+        },
+        {
+          "path": "hair/toigo_blunt_bob/BakedHairNORMAL.png",
+          "bytes": 10260549,
+          "sha256": "f0b761f31129ef5f808394a4f71b04e902fbd5eadfcad0f3ae0c8d89f87a73cb"
+        },
+        {
+          "path": "hair/toigo_blunt_bob/toigo_blunt_bob.thumb",
+          "bytes": 45693,
+          "sha256": "3cb51989c89e9eb91d389c397122a15c82cd56e3d11513cf925f3abb5f5e7e8a"
+        },
+        {
+          "path": "hair/toigo_blunt_bob/bob_blunt.mhmat",
+          "bytes": 576,
+          "sha256": "2cb32864aaa374bb45dfb0224a023b0a5993dfaafbac051aea170c2cbe6dfea1"
+        },
+        {
+          "path": "hair/toigo_blunt_bob/StrawberryBlondHair.png",
+          "bytes": 10549971,
+          "sha256": "2612df792dc3f1aa919e6a07ab7107ba79ce108cefb81d02913ae577d2862f57"
+        },
+        {
+          "path": "hair/toigo_blunt_bob/bob_blunt.obj",
+          "bytes": 118207,
+          "sha256": "e77b50e03ed0957fa596cc6d388cade25629c8650f734b16b581a1b51bbf11ff"
+        },
+        {
+          "path": "hair/toigo_blunt_bob/toigo_blunt_bob.mhclo",
+          "bytes": 102588,
+          "sha256": "252f6b2edbc9f1568b85ff7f367709f5c328110023573df35720a4c84879f4e1"
+        },
+        {
+          "path": "hair/toigo_blunt_bob/BakedHair_spec.png",
+          "bytes": 5464748,
+          "sha256": "57889d479bc327d3854c7f12689c6c53ce3ef8c445bb7da4dda0ffde9cf5f9b8"
+        },
+        {
+          "path": "hair/cortu_shaggy_green_hair/shaggy_green_diff.png",
+          "bytes": 367935,
+          "sha256": "e685eb7ca5b432b55fa110031743b3f3a42051f1850e6595ccf74068d436b1b4"
+        },
+        {
+          "path": "hair/cortu_shaggy_green_hair/cortu_shaggy_green_hair.thumb",
+          "bytes": 47205,
+          "sha256": "60ba3d0cba4d6a3fdc45eb3ba2ffd672d7336967e2dce6ce1177e35afebf52cf"
+        },
+        {
+          "path": "hair/cortu_shaggy_green_hair/shaggy_green_norm.png",
+          "bytes": 367144,
+          "sha256": "b71f73416586630c3963c0afc3d630cafa4ac773b1a92b0da717f1ec0620a019"
+        },
+        {
+          "path": "hair/cortu_shaggy_green_hair/cortu_shaggy_green_hair.mhclo",
+          "bytes": 65636,
+          "sha256": "38c021053137d4dff2e02b5e216700f5e7162ae2a3fa0f9fa8efccd85bab899f"
+        },
+        {
+          "path": "hair/cortu_shaggy_green_hair/shaggy_green.mhmat",
+          "bytes": 857,
+          "sha256": "06b4274597e63a0813b3f96023d0093f234803e1dea43ccdc5e3e0acec035788"
+        },
+        {
+          "path": "hair/cortu_shaggy_green_hair/shaggy_green.obj",
+          "bytes": 60884,
+          "sha256": "0f28f6e6c02826779ab447be90ae9c03e7ba8c20e77f3b49bb91a9266662d234"
+        },
+        {
+          "path": "hair/elvs_reverse_french_braid_bun/elvs_reverse_french_braid_bun.thumb",
+          "bytes": 65712,
+          "sha256": "6cdfd8b0ad262322d60a108a3c7808810a9bcf3d1246cd5acddfdbc58f6ef24d"
+        },
+        {
+          "path": "hair/elvs_reverse_french_braid_bun/elvs_reverse_french_braid_bun.mhclo",
+          "bytes": 388054,
+          "sha256": "01046e726dafbae2d9e73a07546e755985afe1c8d771a80da8ba57172f96120c"
+        },
+        {
+          "path": "hair/elvs_reverse_french_braid_bun/rev_fr_braidbun1.obj",
+          "bytes": 392939,
+          "sha256": "d5ef1b59f48da38c33d93f40a8f78b830017e40062d3f8ac7b6791aa5240bb02"
+        },
+        {
+          "path": "hair/elvs_reverse_french_braid_bun/rev_fr_braidbun1.mhmat",
+          "bytes": 762,
+          "sha256": "3391786ef5f2e33dd2e2a24e7fae26b31dde1343d1c3b7285ca36885446efff5"
+        },
+        {
+          "path": "hair/elvs_reverse_french_braid_bun/braid01_diffuse_grapewash.png",
+          "bytes": 3374947,
+          "sha256": "cb2f5476fb6e68dc2dfbf18ef6efb8aabf4fe981d0bde76700e690262e1fe946"
+        },
+        {
+          "path": "hair/culturalibre_hair_06/pink.png",
+          "bytes": 241693,
+          "sha256": "bd540186299c9c3f15dc882322b1f7b9ff3420646fb84ba6431eb9b805b9c911"
+        },
+        {
+          "path": "hair/culturalibre_hair_06/culturalibre_hair_06.thumb",
+          "bytes": 59323,
+          "sha256": "077954e1efb5f339f54b4a46f688b4b7bcd3831de53f8b8e4b44df6ed1196318"
+        },
+        {
+          "path": "hair/culturalibre_hair_06/hair_06.mhmat",
+          "bytes": 219,
+          "sha256": "8174acc4f42532dba16bf61acaa95086365f71180c8a15bbb2a593ec80d776e4"
+        },
+        {
+          "path": "hair/culturalibre_hair_06/hair_06.obj",
+          "bytes": 776535,
+          "sha256": "94625d491707002bcd16ef11111284949988f95bd2114988ca131b60deff6f9b"
+        },
+        {
+          "path": "hair/culturalibre_hair_06/culturalibre_hair_06.mhclo",
+          "bytes": 510220,
+          "sha256": "fb5835f77df605cdaa866b9d62e22c87426eaf0116c5c70ffd3cb3263d9f0888"
+        },
+        {
+          "path": "hair/culturalibre_hair_01/normals.png",
+          "bytes": 3091840,
+          "sha256": "56ece5605b230300b6fa1e7d1bff9d2bb73a327a797c0af0ec3ea1101a97a44b"
+        },
+        {
+          "path": "hair/culturalibre_hair_01/fhair01.mhmat",
+          "bytes": 774,
+          "sha256": "b6f62ee549fb3f7462ba7b5140f58144de5e9ec232f36de362e1eea1c45c4e36"
+        },
+        {
+          "path": "hair/culturalibre_hair_01/fhair01.obj",
+          "bytes": 214425,
+          "sha256": "81633b2ced28f3f932c3b0c37c308ffc03fab73af53e3209027602f000d4caad"
+        },
+        {
+          "path": "hair/culturalibre_hair_01/culturalibre_hair_01.thumb",
+          "bytes": 57687,
+          "sha256": "809d3d430b513eea8287abf8aac9c984bf36d2aa317131c6ed1321beea73d365"
+        },
+        {
+          "path": "hair/culturalibre_hair_01/culturalibre_hair_01.mhclo",
+          "bytes": 212444,
+          "sha256": "2644c85c6bcf5cdcd9abbe288ad44807b791c1386f8c59614c38b18d241d34c9"
+        },
+        {
+          "path": "hair/culturalibre_hair_01/diffuse_black.png",
+          "bytes": 2876277,
+          "sha256": "e3d5d88951ffb2d79bac00c67a900661666b95ce8b4a70fb867c51b14b2e31f8"
+        },
+        {
+          "path": "hair/cortu_strawberry_cloud_hair/cortu_strawberry_cloud_hair.mhclo",
+          "bytes": 32727,
+          "sha256": "1e621daaa55ef9ee0f7e71561d1ac50ca88b7a2b3d61b62004af9a97813d4d55"
+        },
+        {
+          "path": "hair/cortu_strawberry_cloud_hair/strawberry_cloud_diff.png",
+          "bytes": 623320,
+          "sha256": "f2e518683de468eba5b9506bc3395c10db95f7f068b144a6f6199f926166c887"
+        },
+        {
+          "path": "hair/cortu_strawberry_cloud_hair/strawberry_cloud_norm.png",
+          "bytes": 566388,
+          "sha256": "242e07fb56ebe992c866169fc4ec60404463ae011f3d0a568b5d4bea6a483477"
+        },
+        {
+          "path": "hair/cortu_strawberry_cloud_hair/strawberry_cloud.obj",
+          "bytes": 29029,
+          "sha256": "f7ba38267df948580f200d0b3018bd22b37005682a1a3b69cf6cb1b238cadf33"
+        },
+        {
+          "path": "hair/cortu_strawberry_cloud_hair/cortu_strawberry_cloud_hair.thumb",
+          "bytes": 66788,
+          "sha256": "f25b8a753fbf94edd3764e2b67ec5a07b0b7c14ccb3f58744755ea7107242b37"
+        },
+        {
+          "path": "hair/cortu_strawberry_cloud_hair/strawberry_cloud.mhmat",
+          "bytes": 870,
+          "sha256": "fc2ea104095ac973228f9cc7b050722b3486cfda8aa2f098810160afa42f90b5"
+        },
+        {
+          "path": "hair/toigo_inverted_bob_with_bangs/BakedHairNORMAL.png",
+          "bytes": 10260549,
+          "sha256": "f0b761f31129ef5f808394a4f71b04e902fbd5eadfcad0f3ae0c8d89f87a73cb"
+        },
+        {
+          "path": "hair/toigo_inverted_bob_with_bangs/BlackHair.png",
+          "bytes": 2735341,
+          "sha256": "a284c2d6224bb69350c83c384121899bd0bd5b6ce7f87beca8c75c1cc91b2292"
+        },
+        {
+          "path": "hair/toigo_inverted_bob_with_bangs/toigo_inverted_bob_with_bangs.mhclo",
+          "bytes": 180524,
+          "sha256": "0621b98b006dd135801caff2c5abdc2fd1f7603ed4319ba75b4d6ffe164b6e83"
+        },
+        {
+          "path": "hair/toigo_inverted_bob_with_bangs/bob_inverted_bangs.mhmat",
+          "bytes": 556,
+          "sha256": "94a95b07070d29dd66a1d6991e3b60c36923844d92ef45c70afd8ebf9483acc7"
+        },
+        {
+          "path": "hair/toigo_inverted_bob_with_bangs/BakedHair_spec.png",
+          "bytes": 5464748,
+          "sha256": "57889d479bc327d3854c7f12689c6c53ce3ef8c445bb7da4dda0ffde9cf5f9b8"
+        },
+        {
+          "path": "hair/toigo_inverted_bob_with_bangs/bob_inverted_bangs.obj",
+          "bytes": 209719,
+          "sha256": "ed11cc0e72c5bd99525e8c90c83d09381e19315d1564eb4a1e58ab85fdef6613"
+        },
+        {
+          "path": "hair/toigo_inverted_bob_with_bangs/toigo_inverted_bob_with_bangs.thumb",
+          "bytes": 46234,
+          "sha256": "10bdfa4a0e49e00864de8f96e1ae32ed513fc02ef49b7e25bc2cc2e72717059b"
+        },
+        {
+          "path": "hair/culturalibre_hair_02/culturalibre_hair_02.thumb",
+          "bytes": 45849,
+          "sha256": "f4e578ed22b637f6b6f58c73243c0c20e7caa42209182b561c26b2e97154af78"
+        },
+        {
+          "path": "hair/culturalibre_hair_02/male02_diffuse_black.png",
+          "bytes": 4390775,
+          "sha256": "d3ef0f625df4d5cea6c9cd89e00b9e86c3b488d63672f9ed5b1327a17abd60dc"
+        },
+        {
+          "path": "hair/culturalibre_hair_02/male02_black.mhmat",
+          "bytes": 847,
+          "sha256": "8855b7d027258c8b5c860462fb05ce34b001e534914197860158be6f7b941557"
+        },
+        {
+          "path": "hair/culturalibre_hair_02/mhair02.obj",
+          "bytes": 163203,
+          "sha256": "d8aa9a81cd2d49134c76906a2a50efae578d36ff26883795993d326daa804725"
+        },
+        {
+          "path": "hair/culturalibre_hair_02/culturalibre_hair_02.mhclo",
+          "bytes": 156223,
+          "sha256": "5d24186eb4248a7bebad93c769e288605b7ab9f2f086789d91a99a9b15206118"
+        },
+        {
+          "path": "hair/elvs_unkempt_french_braid/elvs_unkempt_french_braid.thumb",
+          "bytes": 30703,
+          "sha256": "2c6d2bf8602c669c416ef77f2b457c666c855ad564b42fd03d7fc8be61ab5a2d"
+        },
+        {
+          "path": "hair/elvs_unkempt_french_braid/braid01_diffuse_brightginger.png",
+          "bytes": 2023125,
+          "sha256": "693077a34ec5f53aa2d1e0a0b15ba98a2f1932190831962f14554c230d4ac4fa"
+        },
+        {
+          "path": "hair/elvs_unkempt_french_braid/elvs_unkempt_french_braid.mhclo",
+          "bytes": 443703,
+          "sha256": "868347915e98326679c1b764ba2e7909c7abffa31fd9ecc27735e709c66846a3"
+        },
+        {
+          "path": "hair/elvs_unkempt_french_braid/unkempt_mhbraidfr.mhmat",
+          "bytes": 765,
+          "sha256": "66ff079db4742538fd3c62f7ace6c86743e118c5082c34c4fb902a131085469f"
+        },
+        {
+          "path": "hair/elvs_unkempt_french_braid/unkempt_mhbraidfr.obj",
+          "bytes": 443879,
+          "sha256": "f78c3165cf049d39ffc506eb6ba612f0a14c2f255ca5bd9d94780350785e3ff9"
+        },
+        {
+          "path": "hair/elvs_french_braid_variation/elvs_french_braid_variation.mhclo",
+          "bytes": 440039,
+          "sha256": "61ea506301f39cff5079485597aac6bf876689c1922c0ae2386d45226578d340"
+        },
+        {
+          "path": "hair/elvs_french_braid_variation/elvs_french_braid_variation.thumb",
+          "bytes": 28524,
+          "sha256": "88549ffb80057d2944227e384f90cbbdb7e0d4645a5a6f9d9463f9599436ffd4"
+        },
+        {
+          "path": "hair/elvs_french_braid_variation/frenchbraid1mh01.obj",
+          "bytes": 440567,
+          "sha256": "708f019f2cbcc11f883890aa6c0b5a98209e6f1fc45833851c160b9385d89a34"
+        },
+        {
+          "path": "hair/elvs_french_braid_variation/frenchbraid1mh01.mhmat",
+          "bytes": 761,
+          "sha256": "a7086f921beb8509eeeb67a36f2f92edc66254a1fd4d3ca127627e0be47de815"
+        },
+        {
+          "path": "hair/elvs_french_braid_variation/braid01_diffuse_mahogany.png",
+          "bytes": 3258198,
+          "sha256": "0da05671e97c74bed8091aac68d34b30d2992e1b577ca6038667f3c1b5e86cb8"
+        },
+        {
+          "path": "hair/rehmanpolanski_hair_bun_brown/rehmanpolanski_hair_bun_brown.thumb",
+          "bytes": 36318,
+          "sha256": "7959c41cfe448d57062633ee33c85305b009347f5877fd4491f4a34c7cf6e5fc"
+        },
+        {
+          "path": "hair/rehmanpolanski_hair_bun_brown/hair_bun_brown.obj",
+          "bytes": 194911,
+          "sha256": "87620ef37e13235c103415db778ae583b4f1abab21323ac1180bce57bef64856"
+        },
+        {
+          "path": "hair/rehmanpolanski_hair_bun_brown/hair_bun_brown.mhmat",
+          "bytes": 467,
+          "sha256": "4f5c86a531b73707505632b36507c30f8759cea2f001de06d794aa1c4e1be716"
+        },
+        {
+          "path": "hair/rehmanpolanski_hair_bun_brown/rehmanpolanski_hair_bun_brown.mhclo",
+          "bytes": 171791,
+          "sha256": "54f136555d516f940268881e75453305789ff430be85032f25864d773ebe9676"
+        },
+        {
+          "path": "hair/rehmanpolanski_hair_bun_brown/Hair_bun_brown.png",
+          "bytes": 4326322,
+          "sha256": "ebcf2d58a5f8dfe11db376e559d0308e57da00170cde1c1304871bab10d251fa"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob/BakedHairNORMAL.png",
+          "bytes": 10260549,
+          "sha256": "f0b761f31129ef5f808394a4f71b04e902fbd5eadfcad0f3ae0c8d89f87a73cb"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob/bob_curled_under.mhmat",
+          "bytes": 558,
+          "sha256": "4bce159101adc6b182366eae66eeadd2138150a12ddac5ed95feb0def995d490"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob/bob_curled_under.obj",
+          "bytes": 111278,
+          "sha256": "0d57c1689f5972a405c3e251151fba9ab0ffbff7e19c2da8056c16d0929b7841"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob/toigo_curled_under_bob.mhclo",
+          "bytes": 102450,
+          "sha256": "725bf6f11fbea1ec2f461a52ed73774df195180c3e113716fbbc00639d81e78a"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob/toigo_curled_under_bob.thumb",
+          "bytes": 42369,
+          "sha256": "512f0159e5d333ee46160b65ed8a05487457333d69161c16236be045d9fa524b"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob/BakedHair_spec.png",
+          "bytes": 5464748,
+          "sha256": "57889d479bc327d3854c7f12689c6c53ce3ef8c445bb7da4dda0ffde9cf5f9b8"
+        },
+        {
+          "path": "hair/toigo_curled_under_bob/GingerHair.png",
+          "bytes": 10620085,
+          "sha256": "d87528154919da855eb5cf05d9a9a036fc5f8510c2a0d7baea155d7890ebfdc8"
+        },
+        {
+          "path": "hair/sonntag78_junglebook_hair/junglebookhair.mhmat",
+          "bytes": 707,
+          "sha256": "06525142aeae3f979f3891269b00548cb627940bf4c84dadc5a92f846c24c846"
+        },
+        {
+          "path": "hair/sonntag78_junglebook_hair/sonntag78_junglebook_hair.thumb",
+          "bytes": 56094,
+          "sha256": "3ac543726c5dd070a51aab43cab1ec47e982f57679d13c2b71ad225a1aa96396"
+        },
+        {
+          "path": "hair/sonntag78_junglebook_hair/sonntag78_junglebook_hair.mhclo",
+          "bytes": 329609,
+          "sha256": "424a6a929632ade6f99cb6b802f235ebf020592dcd30df6d58d5223dc35c6ee0"
+        },
+        {
+          "path": "hair/sonntag78_junglebook_hair/Hairblackseamless2png.png",
+          "bytes": 5189025,
+          "sha256": "0ebfaa8fc9ad9a629e31c95553b789ec2178bb449e9f41012c0d755b3d06d5cb"
+        },
+        {
+          "path": "hair/sonntag78_junglebook_hair/junglebookhair.obj",
+          "bytes": 372375,
+          "sha256": "78b669add65fb0e2b573bda71bc04f7b07454a9b1c965426c37e929bd7d7e02c"
+        },
+        {
+          "path": "packs/hair01.json",
+          "bytes": 16798,
+          "sha256": "b1f3c32a877cf7fb681ed54d28715d53a4d9660656ae063c6a50229181830de7"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "system_clothes_materials01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/system_clothes_materials01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/system_clothes_materials01/system_clothes_materials01_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 48153166,
+      "archiveSha256": "d99fdd8d393b46c545ad40ac6f1304c43dd47e215300e0021d740124b5cd05f5",
+      "files": [
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_gray_pinstripe_with_paisley_tie/toigo_male_elegant_suit_gray_pinstripe_with_paisley_tie.mhmat",
+          "bytes": 1846,
+          "sha256": "21bcfffc3436803209dcfb2ed3551dd47aec5e012ca8f9bda7fb2da561f580c1"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_gray_pinstripe_with_paisley_tie/toigo_male_elegant_suit_gray_pinstripe_with_paisley_tie.thumb",
+          "bytes": 36435,
+          "sha256": "598825e87919f3e2d3f4881841aa0dcb6b503061ecdfe1fb99d77f89c727b0ba"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_gray_pinstripe_with_paisley_tie/male_elegantsuit01_Pinstripe.png",
+          "bytes": 202092,
+          "sha256": "6bf74a682adb6b90cdae2808eed57c9c06f07c3a5e812112308ab0c295bfcfc7"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_blue_with_red_striped_tie/toigo_male_elegant_suit_blue_with_red_striped_tie.mhmat",
+          "bytes": 1841,
+          "sha256": "10e36c5e24a119718cad0b392679b7bf4e86def597a7de27062b9deb7d1484ce"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_blue_with_red_striped_tie/male_elegantsuit01_Blue.png",
+          "bytes": 1249926,
+          "sha256": "c16f4ee93c8e718a555e5b37bc0ce1cd77d6ecaf822826f6f08023637e40ae3e"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_blue_with_red_striped_tie/toigo_male_elegant_suit_blue_with_red_striped_tie.thumb",
+          "bytes": 37014,
+          "sha256": "97bee5d77bb41fced26c023c339c4973e9143583a88373ba4a07ab7975fb0df7"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_teal/toigo_male_elegant_suit_teal.mhmat",
+          "bytes": 1841,
+          "sha256": "2cbbb83a687c7cc40e5a1e29f74aa30c33b0520be44a967c18d59bb95c0349ed"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_teal/male_elegantsuit01_Teal.png",
+          "bytes": 1293516,
+          "sha256": "8d7655f608276746309779090d2a925dc059d718d32974d75b4a6797d9229e49"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_teal/toigo_male_elegant_suit_teal.thumb",
+          "bytes": 37021,
+          "sha256": "efcc95fa3dbb5dcc21abf33a99ce19edfe7079c42c1f6fbd0e0b29e4385fb223"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_olive/male_elegantsuit01_Olive.png",
+          "bytes": 1331741,
+          "sha256": "a3ce9c821b641f2e7b97f75be33f357b775ee84e550f641c63cff897342b27df"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_olive/toigo_male_elegant_suit_olive.thumb",
+          "bytes": 37410,
+          "sha256": "ad6df1752c97dbb69447764e0bd84194d11f544639e9bed7b62e76bf1f33f774"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_olive/toigo_male_elegant_suit_olive.mhmat",
+          "bytes": 1842,
+          "sha256": "69a33bacfdf190d7857ff0ca41e7ee6c8905df323a7b56e1b1c7b46812ed4447"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_eggplant/male_elegantsuit01_Eggplant.png",
+          "bytes": 1295189,
+          "sha256": "9ba578a1861d0d4410bc2c37b94823160874926b6dd7557c4c8645222516814b"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_eggplant/toigo_male_elegant_suit_eggplant.thumb",
+          "bytes": 37592,
+          "sha256": "810d3d718672f59f49b714b234ec040f9197a7366f6d6ecefa441512d75d8b05"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_eggplant/toigo_male_elegant_suit_eggplant.mhmat",
+          "bytes": 1845,
+          "sha256": "79bdfc145b7640599370b416476268b1c30452f26a80be6410e3f7eb42d748be"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_gray/toigo_male_elegant_suit_gray.mhmat",
+          "bytes": 1841,
+          "sha256": "03dec449eed76b70e4bb2be0de20dc165ef0938bf8591fc6440aead70bf96d6a"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_gray/toigo_male_elegant_suit_gray.thumb",
+          "bytes": 36480,
+          "sha256": "2d2a74de18635302bbb6b5bd9b90b0bd19cbdf6d4276dbbbcea724e28c6144d7"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_gray/male_elegantsuit01_Gray.png",
+          "bytes": 1650108,
+          "sha256": "9ba5d1564ccbef3d635c7750a37177141aa33a5c556fc8e3af9ca2f916770bce"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_blue_pinstripe_with_paisley_tie/toigo_male_elegant_suit_blue_pinstripe_with_paisley_tie.mhmat",
+          "bytes": 1850,
+          "sha256": "d0d07936f1b79788d69b1374bf80d2c63c14253242ee2e3be06d15134dc50f64"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_blue_pinstripe_with_paisley_tie/toigo_male_elegant_suit_blue_pinstripe_with_paisley_tie.thumb",
+          "bytes": 37017,
+          "sha256": "293dbe9022ac2d7e244eb3f61a702265190937978464854e0f86c8f1b93ef22e"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_blue_pinstripe_with_paisley_tie/male_elegantsuit01_PinstripeBlue.png",
+          "bytes": 218048,
+          "sha256": "01d5c929c0e0e9da54b2d861238d0ab9e46892ab860bb87fb6b3955dcd2cf2dd"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_burgundy/male_elegantsuit01_Burgundy.png",
+          "bytes": 1162675,
+          "sha256": "e6970e293048a88c8799cb8c8667e343b747b383eb749f2a7b056948d07113d6"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_burgundy/toigo_male_elegant_suit_burgundy.thumb",
+          "bytes": 37306,
+          "sha256": "debe71c0de40cd29e510b7b406e67a39f9464e4e5d4b20178ad3a1d8f451bdf6"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_burgundy/toigo_male_elegant_suit_burgundy.mhmat",
+          "bytes": 1845,
+          "sha256": "b81cd91e0217f2901e155eb9441ea88643cec31411b515f3b53913585064f916"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_brown/toigo_male_elegant_suit_brown.thumb",
+          "bytes": 37363,
+          "sha256": "d3cff616a5099e72a8ae6412e578953b728d277c2fb316d7fdc9ac68c02f537b"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_brown/toigo_male_elegant_suit_brown.mhmat",
+          "bytes": 1842,
+          "sha256": "e91c1e0055cde7d6152433406e16b274a0430538ea5ac536d8a310d60da40459"
+        },
+        {
+          "path": "clothes/male_elegantsuit01/toigo_male_elegant_suit_brown/male_elegantsuit01_Brown.png",
+          "bytes": 1429528,
+          "sha256": "c7beac724f30212959241c45915087ab537d5b3a6873136fd1411c37f0ca380a"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_teal_shirt_with_black_jeans/toigo_male_casual_suit_01_teal_shirt_with_black_jeans.thumb",
+          "bytes": 39105,
+          "sha256": "28f2612926e3e53e415e7d234a179b028f8288810ab78a680b3893692df4e21f"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_teal_shirt_with_black_jeans/male_casualsuit01_normal.png",
+          "bytes": 1738660,
+          "sha256": "ff029fc5a3350ebc72813cdf050afcffd23064c7701d99e664572713cfa98a5f"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_teal_shirt_with_black_jeans/male_casualsuit01_TealShirt-BlackJeans.png",
+          "bytes": 3011251,
+          "sha256": "daf18a90129713c29b771f2861473437b2f86d960508c201ea2ed5906fccaa83"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_teal_shirt_with_black_jeans/toigo_male_casual_suit_01_teal_shirt_with_black_jeans.mhmat",
+          "bytes": 1909,
+          "sha256": "fee2407389ce9e38b0158ee3e1e2948e7c31d6409ec427730ddb431b40a954f6"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_khaki/male_casualsuit01_normal.png",
+          "bytes": 1738660,
+          "sha256": "ff029fc5a3350ebc72813cdf050afcffd23064c7701d99e664572713cfa98a5f"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_khaki/toigo_male_casual_suit_01_khaki.mhmat",
+          "bytes": 1894,
+          "sha256": "c44bae5fc440d074c98b3425cc7382e9c77cb8e9a64fb8970f320d35e273cee7"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_khaki/male_casualsuit01_Khaki.png",
+          "bytes": 4783623,
+          "sha256": "3e898cd642c367e3163d63ee36f932bf95768a545d7fdbab41255d482e55da68"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_khaki/toigo_male_casual_suit_01_khaki.thumb",
+          "bytes": 39593,
+          "sha256": "624c2a14c6b10e838728e6dbd56d4bfaa95a94257d897e04c7a06adb05848779"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_red_shirt_with_black_jeans/male_casualsuit01_normal.png",
+          "bytes": 1738660,
+          "sha256": "ff029fc5a3350ebc72813cdf050afcffd23064c7701d99e664572713cfa98a5f"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_red_shirt_with_black_jeans/toigo_male_casual_suit_01_red_shirt_with_black_jeans.mhmat",
+          "bytes": 1908,
+          "sha256": "5f123de3d1c636b61dd900b1b26588451341bea185803bc70ac83c2a02067105"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_red_shirt_with_black_jeans/male_casualsuit01_RedShirt-BlackJeans.png",
+          "bytes": 3149820,
+          "sha256": "2e84fc4130042790af0b21e0ca28bd85d10a5dafb452ec72cb17ec4e4e86e21e"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_red_shirt_with_black_jeans/toigo_male_casual_suit_01_red_shirt_with_black_jeans.thumb",
+          "bytes": 38916,
+          "sha256": "2493b85fe2a7de6aee8ca7a469d5649a743889d141591d17a4d21b6ce9f412ed"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_purple_shirt_with_black_jeans/toigo_male_casual_suit_01_purple_shirt_with_black_jeans.thumb",
+          "bytes": 39042,
+          "sha256": "cbd8041567d92e7024d475fdc0f75deadce352ec553ecf0b1472530e388fb0f4"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_purple_shirt_with_black_jeans/male_casualsuit01_normal.png",
+          "bytes": 1738660,
+          "sha256": "ff029fc5a3350ebc72813cdf050afcffd23064c7701d99e664572713cfa98a5f"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_purple_shirt_with_black_jeans/male_casualsuit01_PurpleShirt-BlackJeans.png",
+          "bytes": 3030611,
+          "sha256": "178e57d3b7dca2328e4e694edcc1d2e2dcbd65f06ea96d8aa0eb1ba729fae9c3"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_purple_shirt_with_black_jeans/toigo_male_casual_suit_01_purple_shirt_with_black_jeans.mhmat",
+          "bytes": 1911,
+          "sha256": "2ac5b7290e66af53df2753346626a49bf10860f6b87426ae27eb84acc6eac559"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_white_shirt/male_casualsuit01_whiteShirt.png",
+          "bytes": 3580281,
+          "sha256": "aa5ce32c8c8507a5c705387387df1f2f0f542ddbed6d0933579b3d84a132a1be"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_white_shirt/toigo_male_casual_suit_01_white_shirt.mhmat",
+          "bytes": 1899,
+          "sha256": "7be9855adc2f4df25053b358cb9b5d72a5532f7acb80d6d6ea09ddcdea7122f0"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_white_shirt/male_casualsuit01_normal.png",
+          "bytes": 1738660,
+          "sha256": "ff029fc5a3350ebc72813cdf050afcffd23064c7701d99e664572713cfa98a5f"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_white_shirt/toigo_male_casual_suit_01_white_shirt.thumb",
+          "bytes": 39889,
+          "sha256": "695505d3439cabe54eb773632167208402dca8b4d1f04e1c15e77d6d4d93a99f"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_purple_shirt/male_casualsuit01_normal.png",
+          "bytes": 1738660,
+          "sha256": "ff029fc5a3350ebc72813cdf050afcffd23064c7701d99e664572713cfa98a5f"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_purple_shirt/male_casualsuit01_PurpleShirt.png",
+          "bytes": 4121412,
+          "sha256": "e0d74caaa9c9b2ca0296c18fc6a7496625d1d27810e8cabfcb60d4033755ecf9"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_purple_shirt/toigo_male_casual_suit_01_purple_shirt.thumb",
+          "bytes": 39976,
+          "sha256": "d090f57e98450b1e7dc464dc838b247506273b6277fc13fd091f4a0ad0332641"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_purple_shirt/toigo_male_casual_suit_01_purple_shirt.mhmat",
+          "bytes": 1900,
+          "sha256": "142c76ead8a865ada83b02a30bf397668dbb26502fe21bc5252eaf11fe1ae316"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_yellow_shirt/male_casualsuit01_YellowShirt.png",
+          "bytes": 4108541,
+          "sha256": "f06b857ad978e99947b92937aa2c08633b366755511f79477f3419aacb6ae664"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_yellow_shirt/toigo_male_casual_suit_01_yellow_shirt.mhmat",
+          "bytes": 1900,
+          "sha256": "f2cb7b4897089e4b1d1722b103b1dbbdbfd11a18b454f30f7cdf9b05ec8aa55e"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_yellow_shirt/male_casualsuit01_normal.png",
+          "bytes": 1738660,
+          "sha256": "ff029fc5a3350ebc72813cdf050afcffd23064c7701d99e664572713cfa98a5f"
+        },
+        {
+          "path": "clothes/male_casualsuit01/toigo_male_casual_suit_01_yellow_shirt/toigo_male_casual_suit_01_yellow_shirt.thumb",
+          "bytes": 40940,
+          "sha256": "c50187ed642908f21b479e3aa227488d7d70856fad81fa0deaaf8649382313a4"
+        },
+        {
+          "path": "packs/system_clothes_materials01.json",
+          "bytes": 8526,
+          "sha256": "326410c1f7e6e329b639436f5761e9886a1347c3f0948ae84c141ab099e33e67"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "bodyparts04",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/bodyparts04.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/bodyparts04/bodyparts04_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 4560444,
+      "archiveSha256": "60ae7536f143d087a7e3ae9b05ef86b628ccfbc63f0e3cd10694defb3974b025",
+      "files": [
+        {
+          "path": "clothes/toigo_long_fingernails_blue_butterfly/LongFingernailsSpec.png",
+          "bytes": 10744,
+          "sha256": "eefb66f2294559079af8a5feafa0e6259aa2a48fb1aa94b9ac4998260e9cfb31"
+        },
+        {
+          "path": "clothes/toigo_long_fingernails_blue_butterfly/longfingernails_bluebutterfly.mhmat",
+          "bytes": 536,
+          "sha256": "470b4ce63040510902052e6f840a2ded0178e1d0d180ed01853832fc32a051a2"
+        },
+        {
+          "path": "clothes/toigo_long_fingernails_blue_butterfly/toigo_long_fingernails_blue_butterfly.thumb",
+          "bytes": 24804,
+          "sha256": "3f78f93a876527fb23ea9afd1c3c3ba763c065f44e7edee56390a42a985754cc"
+        },
+        {
+          "path": "clothes/toigo_long_fingernails_blue_butterfly/longfingernails_bluebutterfly.obj",
+          "bytes": 81632,
+          "sha256": "736f74ac6acb5ff5396824639b978393847ec1b96413924019bc59daf41302aa"
+        },
+        {
+          "path": "clothes/toigo_long_fingernails_blue_butterfly/B-flyBlue.png",
+          "bytes": 59373,
+          "sha256": "203ea62f787fbae1aaf17359eccddc1dc0b72d3058302a596cd43a8ffb875b11"
+        },
+        {
+          "path": "clothes/toigo_long_fingernails_blue_butterfly/toigo_long_fingernails_blue_butterfly.mhclo",
+          "bytes": 69190,
+          "sha256": "bfb7e77ffcceaa7202570c214f45ea72f3bad976c66420a305f83beeae8c625a"
+        },
+        {
+          "path": "clothes/grinsegold_fingernails_female_natural/fingernails_elegant.obj",
+          "bytes": 44696,
+          "sha256": "ea23e3a52e4b0e1a83bd0bb5b70b3e156828cc12f8588bec2a114ddee7404ddf"
+        },
+        {
+          "path": "clothes/grinsegold_fingernails_female_natural/toenail_natural_diff.png",
+          "bytes": 8403289,
+          "sha256": "d5b2a31bb4db0041d6e93ec8f01cc28d735d75caf1f2c62b19b01ac95fbd7917"
+        },
+        {
+          "path": "clothes/grinsegold_fingernails_female_natural/fingernails_elegant.mhmat",
+          "bytes": 548,
+          "sha256": "4601c213792f2f049fe08b0944556b9be7106a7a6338f50bd7d3d64e0ac7b6ce"
+        },
+        {
+          "path": "clothes/grinsegold_fingernails_female_natural/toenail_natural_Normal.png",
+          "bytes": 378212,
+          "sha256": "60e6976debb083846b6caebcbb8b2c390fe037036cd6ebd74fe8b9fb6a654795"
+        },
+        {
+          "path": "clothes/grinsegold_fingernails_female_natural/grinsegold_fingernails_female_natural.thumb",
+          "bytes": 20975,
+          "sha256": "d1b89ccbf30185c51a1da574442b187e9b88940d4f2812bae8a5578ac48eeeaf"
+        },
+        {
+          "path": "clothes/grinsegold_fingernails_female_natural/grinsegold_fingernails_female_natural.mhclo",
+          "bytes": 39579,
+          "sha256": "472f56e1b684b71795a7f4f5f4b4c71cf16f7b1f6c491fc8412e50c93c543c24"
+        },
+        {
+          "path": "clothes/wolgade_female_fingernails/wolgade_female_fingernails.mhclo",
+          "bytes": 6346,
+          "sha256": "d4c0b4a7279a87d6530abe1c7a630a3400b5366cb25a7d0e190966d070add731"
+        },
+        {
+          "path": "clothes/wolgade_female_fingernails/female_fingernails.obj",
+          "bytes": 9707,
+          "sha256": "369566dde4f8928e5ab9e9cff5d6be88d6dcac6b92af3ea9eb50032d82c23578"
+        },
+        {
+          "path": "clothes/wolgade_female_fingernails/female_fingernails.mhmat",
+          "bytes": 550,
+          "sha256": "d88d206055c56c2136196a69132bd045f050faa01ea01276a4bb9b1227bcaa4e"
+        },
+        {
+          "path": "clothes/wolgade_female_fingernails/female_fingernails_normal.png",
+          "bytes": 84494,
+          "sha256": "17d2fcce173e64f5ad64d7eb9bb51f9b0162247a7d0a02b3ee0ec991211d200e"
+        },
+        {
+          "path": "clothes/wolgade_female_fingernails/female_fingernails_diffuse.png",
+          "bytes": 756606,
+          "sha256": "f7b208764a929f5fc9bfc7f61c7baad49423b7acca813639ec47deb4643be831"
+        },
+        {
+          "path": "clothes/wolgade_female_fingernails/wolgade_female_fingernails.thumb",
+          "bytes": 11308,
+          "sha256": "39d8ec5eb118a54bba9916e1b6876fa5a41ff964e3d32f6298c581c6d89655e1"
+        },
+        {
+          "path": "clothes/mindfront_nails_toes_01/Nails_Toes_01_SPEC.png",
+          "bytes": 256534,
+          "sha256": "432af34b1cc017e476e562bd8c1addca7571872d8a467e99d544a66dd5ed0e48"
+        },
+        {
+          "path": "clothes/mindfront_nails_toes_01/mindfront_nails_toes_01.mhclo",
+          "bytes": 43261,
+          "sha256": "d902d75a9e30750c32cfad83eac4ef0eaae62e1836867f2d86176b68aa303604"
+        },
+        {
+          "path": "clothes/mindfront_nails_toes_01/Nails_Toes_01.png",
+          "bytes": 275669,
+          "sha256": "dcd932934b0b9c702f1173768735c99fec6830ff8c99c6532be28f3a7c0d7543"
+        },
+        {
+          "path": "clothes/mindfront_nails_toes_01/mindfront_nails_toes_01.thumb",
+          "bytes": 26929,
+          "sha256": "b48387092d11363010431d896223c4e4b9e8970410cc94f38b320a01e33a72e2"
+        },
+        {
+          "path": "clothes/mindfront_nails_toes_01/Nails_Toes_01_NRM.png",
+          "bytes": 158900,
+          "sha256": "e55564e5fcadeb646ebc80aff31f6cfd64e24731b5dae0e0cdf2128cb712f2ed"
+        },
+        {
+          "path": "clothes/mindfront_nails_toes_01/mind_nails_toes_01.obj",
+          "bytes": 46405,
+          "sha256": "55f331d188ee74519a92dc6cb064d78ae96d3103445958b401a44d901f9de950"
+        },
+        {
+          "path": "clothes/mindfront_nails_toes_01/mind_nails_toes_01.mhmat",
+          "bytes": 620,
+          "sha256": "e4253aeea8a6fce58645aa4ce85066e908f68007e1dcdb2cb5da3c646985ce41"
+        },
+        {
+          "path": "clothes/mindfront_nails_01_short/Nails_01_SPEC.png",
+          "bytes": 256534,
+          "sha256": "432af34b1cc017e476e562bd8c1addca7571872d8a467e99d544a66dd5ed0e48"
+        },
+        {
+          "path": "clothes/mindfront_nails_01_short/mindfront_nails_01_short.thumb",
+          "bytes": 18588,
+          "sha256": "3b878e5e37c776442f6a934f7643aa0a66c14098627aacc4b188e459251c390c"
+        },
+        {
+          "path": "clothes/mindfront_nails_01_short/Nails_01.png",
+          "bytes": 275669,
+          "sha256": "dcd932934b0b9c702f1173768735c99fec6830ff8c99c6532be28f3a7c0d7543"
+        },
+        {
+          "path": "clothes/mindfront_nails_01_short/mind_nails_01_short.mhmat",
+          "bytes": 606,
+          "sha256": "bdd124aab876e32068cc008fb4a7c38bab1f2e0ebf3fd7dbd9d2c1561d0bcc4c"
+        },
+        {
+          "path": "clothes/mindfront_nails_01_short/mind_nails_01_short.obj",
+          "bytes": 29383,
+          "sha256": "229d6d57acc212f08e489488c501455a94bfeba574d2e539f43b9c883b8ba003"
+        },
+        {
+          "path": "clothes/mindfront_nails_01_short/Nails_01_NRM.png",
+          "bytes": 158900,
+          "sha256": "e55564e5fcadeb646ebc80aff31f6cfd64e24731b5dae0e0cdf2128cb712f2ed"
+        },
+        {
+          "path": "clothes/mindfront_nails_01_short/mindfront_nails_01_short.mhclo",
+          "bytes": 28271,
+          "sha256": "625901cd63cfd3668635a83eb5a742c0cc1ad949cb2e000d6be4d131f3bf7cc0"
+        },
+        {
+          "path": "clothes/mindfront_nails_02_medium/Nails_02_SPEC.png",
+          "bytes": 256534,
+          "sha256": "432af34b1cc017e476e562bd8c1addca7571872d8a467e99d544a66dd5ed0e48"
+        },
+        {
+          "path": "clothes/mindfront_nails_02_medium/mind_nails_02_medium.mhmat",
+          "bytes": 607,
+          "sha256": "27bca90f6f64835316507f0dae61071dbae77c0b5d9571f820aa8a1dea61a833"
+        },
+        {
+          "path": "clothes/mindfront_nails_02_medium/Nails_02.png",
+          "bytes": 275669,
+          "sha256": "dcd932934b0b9c702f1173768735c99fec6830ff8c99c6532be28f3a7c0d7543"
+        },
+        {
+          "path": "clothes/mindfront_nails_02_medium/mindfront_nails_02_medium.mhclo",
+          "bytes": 28294,
+          "sha256": "9ea2cb77e3b5e38181199864cf87394c1b7795284d50b8ce2e34aeee8abf6494"
+        },
+        {
+          "path": "clothes/mindfront_nails_02_medium/Nails_02_NRM.png",
+          "bytes": 158900,
+          "sha256": "e55564e5fcadeb646ebc80aff31f6cfd64e24731b5dae0e0cdf2128cb712f2ed"
+        },
+        {
+          "path": "clothes/mindfront_nails_02_medium/mindfront_nails_02_medium.thumb",
+          "bytes": 21514,
+          "sha256": "8875028c2ad01cd49dcc5c05037d38fd47157ab3fe5b2ac9368ebf6483ae74b6"
+        },
+        {
+          "path": "clothes/mindfront_nails_02_medium/mind_nails_02_medium.obj",
+          "bytes": 29383,
+          "sha256": "33ba0400803d0a0f772153f1b442b0530f90bbe3c5d5d77a8158bd906f2b8705"
+        },
+        {
+          "path": "clothes/mindfront_nails_03_long/Nails_03.png",
+          "bytes": 275669,
+          "sha256": "dcd932934b0b9c702f1173768735c99fec6830ff8c99c6532be28f3a7c0d7543"
+        },
+        {
+          "path": "clothes/mindfront_nails_03_long/mindfront_nails_03_long.thumb",
+          "bytes": 24256,
+          "sha256": "482c4026f67a014927623eb0956cf5aa76f3d8fa7902b7c35cf1cd4da7f8c1fc"
+        },
+        {
+          "path": "clothes/mindfront_nails_03_long/mind_nails_03_long.obj",
+          "bytes": 38621,
+          "sha256": "6f57e9f8ec079adc4473cd8f7482451d5b7070da2d0894fcc958a968c68e0823"
+        },
+        {
+          "path": "clothes/mindfront_nails_03_long/mindfront_nails_03_long.mhclo",
+          "bytes": 36782,
+          "sha256": "55dc85abdeb7c4a1ede6cb1269a71da34f0394dba4aed9a7ba10347227259f02"
+        },
+        {
+          "path": "clothes/mindfront_nails_03_long/Nails_03_NRM.png",
+          "bytes": 158900,
+          "sha256": "e55564e5fcadeb646ebc80aff31f6cfd64e24731b5dae0e0cdf2128cb712f2ed"
+        },
+        {
+          "path": "clothes/mindfront_nails_03_long/Nails_03_SPEC.png",
+          "bytes": 256534,
+          "sha256": "432af34b1cc017e476e562bd8c1addca7571872d8a467e99d544a66dd5ed0e48"
+        },
+        {
+          "path": "clothes/mindfront_nails_03_long/mind_nails_03_long.mhmat",
+          "bytes": 605,
+          "sha256": "cf0f5a2de32580b60084648e1c4d275d97291f49e603602194a59c8aee2f4432"
+        },
+        {
+          "path": "packs/bodyparts04.json",
+          "bytes": 4375,
+          "sha256": "de3bda7fa6bfe77d99d7307985120a9f8b3ea98880ca1881c7f3c39fff8e1932"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "bodyparts05",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/bodyparts05.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/bodyparts05/bodyparts05_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 6616507,
+      "archiveSha256": "262bba42246f85b2a91f493dd920296b258a3b4544eb495c91c4d08e57c528fd",
+      "files": [
+        {
+          "path": "clothes/rehmanpolanski_beard_viking/beardviking.mhmat",
+          "bytes": 729,
+          "sha256": "e1e7c48c0931d5cd17db9088258bcb670fc3483aa4173998ad995336a305cf85"
+        },
+        {
+          "path": "clothes/rehmanpolanski_beard_viking/beardviking.obj",
+          "bytes": 381389,
+          "sha256": "517f4005fecc8b63e05115103295d755e6eaa22e9a72f94cbe1431808e81d515"
+        },
+        {
+          "path": "clothes/rehmanpolanski_beard_viking/rehmanpolanski_beard_viking.thumb",
+          "bytes": 44510,
+          "sha256": "cd4d335c505b5345d7cf8593a393cc62c311cb6a900a204c504bbfb87a02e82e"
+        },
+        {
+          "path": "clothes/rehmanpolanski_beard_viking/rehmanpolanski_beard_viking.mhclo",
+          "bytes": 444944,
+          "sha256": "87e313af6cb9aaa66dc99f81a1fc537bd3fb134a2df83c80e51e590dbb970344"
+        },
+        {
+          "path": "clothes/rehmanpolanski_beard_viking/BeardViking.png",
+          "bytes": 1050703,
+          "sha256": "5e2d2163cd7157a3a53fc128495f3a86c7a7c91810943d62eb18e2cfc6c0aed2"
+        },
+        {
+          "path": "clothes/wdg_scruffy_beard/scruffy_beard.mhmat",
+          "bytes": 494,
+          "sha256": "8d5bd8b0ba2bbfbf9322295804ac9060cffa59d153e9bdbbb93dcb8ea82d9a81"
+        },
+        {
+          "path": "clothes/wdg_scruffy_beard/beard2_texture-SMUDGE2.png",
+          "bytes": 809372,
+          "sha256": "16b952b26327428c26c0fb6b7712af350ccbb0f93ebab9a1cf2d9a0a8f859f6f"
+        },
+        {
+          "path": "clothes/wdg_scruffy_beard/wdg_scruffy_beard.mhclo",
+          "bytes": 156173,
+          "sha256": "d17d455c62e79f905ed5b953c338f6ced397af142f6283ced135c3d917fe35b3"
+        },
+        {
+          "path": "clothes/wdg_scruffy_beard/scruffy_beard.obj",
+          "bytes": 145962,
+          "sha256": "03df2bc4be18525e2e54408bdbb1b38021645c198d095dcebdad302c90a7f5fd"
+        },
+        {
+          "path": "clothes/wdg_scruffy_beard/wdg_scruffy_beard.thumb",
+          "bytes": 50488,
+          "sha256": "604285e5fc95a9e741827c1143b894a530c369c24d4703c84a37645d2367bb56"
+        },
+        {
+          "path": "clothes/rehmanpolanski_moustache_viking/rehmanpolanski_moustache_viking.mhclo",
+          "bytes": 108786,
+          "sha256": "7623518490914b5f968db07d6fd744c048bae02da4cde54003d896fc0489d6c1"
+        },
+        {
+          "path": "clothes/rehmanpolanski_moustache_viking/MoustacheViking.png",
+          "bytes": 248381,
+          "sha256": "a04f14f45e2beb1fee055a87754846057fb8cd15c4f84f76d57fcb86d3f949ee"
+        },
+        {
+          "path": "clothes/rehmanpolanski_moustache_viking/moustacheviking.mhmat",
+          "bytes": 733,
+          "sha256": "38eaa94425e54214bad95240f92362393b63986625930f0dd2f93eae1ab17052"
+        },
+        {
+          "path": "clothes/rehmanpolanski_moustache_viking/rehmanpolanski_moustache_viking.thumb",
+          "bytes": 28708,
+          "sha256": "bbab13a138542ae28408d22d80b98f8c74afcce247fa9f12984cf01f74686c94"
+        },
+        {
+          "path": "clothes/rehmanpolanski_moustache_viking/moustacheviking.obj",
+          "bytes": 89790,
+          "sha256": "297c14a76a9d0796d95129afdf8e614efa0a080558b4034d56926932bc69ed3e"
+        },
+        {
+          "path": "clothes/grinsegold_beard_sigmund_wip/grinsegold_beard_sigmund_wip.thumb",
+          "bytes": 44208,
+          "sha256": "f8c391d22d9bb989b70440f796c3810b7c1e6f93953ee8e2104af23bef5b6e38"
+        },
+        {
+          "path": "clothes/grinsegold_beard_sigmund_wip/Material_Diffuse_Color1_hn.png",
+          "bytes": 1271266,
+          "sha256": "3af187ad0842bc72c50f48537537ae1a185794b24599be4d18aa429d1e4d8fad"
+        },
+        {
+          "path": "clothes/grinsegold_beard_sigmund_wip/grinsegold_beard_sigmund_wip.mhclo",
+          "bytes": 34763,
+          "sha256": "2e44fc29e0f005a23addee83d1e98976cdd6b970ec07d5fe31e20594faf3c9dc"
+        },
+        {
+          "path": "clothes/grinsegold_beard_sigmund_wip/Material_Diffuse_Color1_s.png",
+          "bytes": 826815,
+          "sha256": "45ad6119465b6e7daa68429c77510b4828b8b1f506af440d3d5ac51bac6f8fec"
+        },
+        {
+          "path": "clothes/grinsegold_beard_sigmund_wip/beard_sigmund.obj",
+          "bytes": 35167,
+          "sha256": "35b82ecf0526498128752686729fe19701fce642e4fef0fbed78a7cbfeaf9653"
+        },
+        {
+          "path": "clothes/grinsegold_beard_sigmund_wip/Material_Diffuse_Color1_d.png",
+          "bytes": 858783,
+          "sha256": "bbcacb4f3e2e55f9a630a8bc4c7728646268f57f30a51d0cb818beb1ded3e279"
+        },
+        {
+          "path": "clothes/grinsegold_beard_sigmund_wip/Material_Diffuse_Color1_h.png",
+          "bytes": 447310,
+          "sha256": "618913c86ccb159e97005fd450ed568eff7a0e047716fd4371006bd0c99e12f6"
+        },
+        {
+          "path": "clothes/grinsegold_beard_sigmund_wip/beard_sigmund.mhmat",
+          "bytes": 1031,
+          "sha256": "874e75e8b3bef7028957a743f6c8ea3044a898b6bf25a083ecff756b901b5fd4"
+        },
+        {
+          "path": "clothes/culturalibre_faun_beard/faun_beard.obj",
+          "bytes": 433263,
+          "sha256": "a4724d225b813d31aa98846541cff8002e7c4d311ecd6abcc83ef4fcc3141084"
+        },
+        {
+          "path": "clothes/culturalibre_faun_beard/brown.png",
+          "bytes": 484952,
+          "sha256": "74e9328fc5dc5149c3cb3b0deac362a6cc15738bd81fd9a053f14debcaa28543"
+        },
+        {
+          "path": "clothes/culturalibre_faun_beard/culturalibre_faun_beard.mhclo",
+          "bytes": 353177,
+          "sha256": "a13f5810f1dbf6c18146a1107758bb6b4fd10b9cac1c8106afea43bd384bca0a"
+        },
+        {
+          "path": "clothes/culturalibre_faun_beard/faun_beard.mhmat",
+          "bytes": 219,
+          "sha256": "c070de4e8bcc0bcdbdcca35d9503d1d7378bf9aeeef69b67a9c7d7878027bba4"
+        },
+        {
+          "path": "clothes/culturalibre_faun_beard/culturalibre_faun_beard.thumb",
+          "bytes": 25287,
+          "sha256": "f8159bf042380b029748c8e80962511b01b8640b463a71ea51536b6ba7b4f00f"
+        },
+        {
+          "path": "packs/bodyparts05.json",
+          "bytes": 2690,
+          "sha256": "ff285c64ff0ed6efcccec862e28bbdd32703e2c6a1c45213c78df4b4f176f160"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "arms01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/arms01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/arms01/arms01_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 210241,
+      "archiveSha256": "ea415e07a5e642c0dd9fbcf19d81d644125708c131eaf024800465fb18b1bf7b",
+      "files": [
+        {
+          "path": "targets/arms/elvs_ladies_elbow_dimples.target",
+          "bytes": 7635,
+          "sha256": "8bafbf74f69dac1aef5fde7f38aedecdc07d75ddf67d5dbc6d8d699c5605dc9f"
+        },
+        {
+          "path": "targets/arms/mindfront_armpit.thumb",
+          "bytes": 42050,
+          "sha256": "ced5abe0cacaeccb81b961555df00092fd694d30a0eee8775c8d72ef537f2ee9"
+        },
+        {
+          "path": "targets/arms/mindfront_arm_lower_shape.thumb",
+          "bytes": 31391,
+          "sha256": "b50ef03a57521c50580a2000e8bfbb360b34c12e2ba7273311279bc198917d52"
+        },
+        {
+          "path": "targets/arms/mindfront_arm_wrist_ulna.thumb",
+          "bytes": 40696,
+          "sha256": "6ff7cf127d946ff6df9a329b9a1805237dd58da9bea3c390a4813a8f10063770"
+        },
+        {
+          "path": "targets/arms/elvs_ladies_elbow_dimples.thumb",
+          "bytes": 32246,
+          "sha256": "007a0d595201e57f06d801c15b7136d16e9ae0f8fd03516b81d66d7cf6888da1"
+        },
+        {
+          "path": "targets/arms/mindfront_arm_upper_shape.thumb",
+          "bytes": 53628,
+          "sha256": "d3ceac3822b3e896f4f3663d788f2b76209865c0cacdda3be00cdbfabe543b8b"
+        },
+        {
+          "path": "targets/arms/mindfront_arm_lower_shape.target",
+          "bytes": 8783,
+          "sha256": "c230b285bca33096bbd2fb9357532bdd32aa31bd919bb9f51bb57f8ebf533508"
+        },
+        {
+          "path": "targets/arms/mindfront_arm_upper_shape.target",
+          "bytes": 5707,
+          "sha256": "af28fcf95854a63787a454d351a063c92c13b96892c87c6c779d88d742717c82"
+        },
+        {
+          "path": "targets/arms/mindfront_arm_wrist_ulna.target",
+          "bytes": 1056,
+          "sha256": "08c5671ebb59165434110fc356bccd15e333429af8770d99d928ca355fabebcf"
+        },
+        {
+          "path": "targets/arms/mindfront_armpit.target",
+          "bytes": 1310,
+          "sha256": "9ea5e501f08b4f031e1550ddefaa36b2950580421877e79936d8dfcb79cb3275"
+        },
+        {
+          "path": "packs/arms01.json",
+          "bytes": 3439,
+          "sha256": "307bc58b97be1a93b4718d7bf99e0ce38f35bcf192bba516e23cbde1eedc3642"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "cheek01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/cheek01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/cheek01/cheek01_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 354207,
+      "archiveSha256": "ee96e19850878bbacaa8ac2b6a8ea871b667d36b21ca079e74062385b8fae1e9",
+      "files": [
+        {
+          "path": "targets/cheek/elvs_chipmunk_cheeks_high_1.target",
+          "bytes": 6415,
+          "sha256": "652c82977390e98b95cc4ed6d903fccf501409023af4f2fd7ca1ff09ab0dca81"
+        },
+        {
+          "path": "targets/cheek/elvs_sunken_cheeks_1.target",
+          "bytes": 1555,
+          "sha256": "16cf4cf139b8639d12b7bfe2105796a85e73891d5ed8c8c094e9aa04d41776ba"
+        },
+        {
+          "path": "targets/cheek/elvs_jowls_1.target",
+          "bytes": 1985,
+          "sha256": "1b95b23d42f1aef09bcce29763295789da0c14d8367d2256d834c8822851a7c1"
+        },
+        {
+          "path": "targets/cheek/elvs_jowls_1.thumb",
+          "bytes": 69073,
+          "sha256": "8675fb47f556a0495f06ed3ee95cfab9f266855a7c452defd8e066b2b2c28915"
+        },
+        {
+          "path": "targets/cheek/elvs_high_chubby_cheekbones_1.thumb",
+          "bytes": 69301,
+          "sha256": "04b352a99aec138b28fd6b8b7d5a815823bd3369a1ef6b3efa613bca4442a88c"
+        },
+        {
+          "path": "targets/cheek/elvs_high_chubby_cheekbones_1.target",
+          "bytes": 6714,
+          "sha256": "937774f73dce9415ebdc7992cc2381172996788a303a9c92edea034d29aa5d0d"
+        },
+        {
+          "path": "targets/cheek/elvs_chipmunk_cheeks_low_1.target",
+          "bytes": 6604,
+          "sha256": "4a843af074dfbab981ac89f56716e28aa347705609dfdea71ef1301c3769df63"
+        },
+        {
+          "path": "targets/cheek/elvs_chipmunk_cheeks_low_1.thumb",
+          "bytes": 69254,
+          "sha256": "5b32676668097673bc5ebcc5c9cc08d86307a9cf2b1fb90e6c3ecb6a079710a0"
+        },
+        {
+          "path": "targets/cheek/elvs_chipmunk_cheeks_high_1.thumb",
+          "bytes": 69325,
+          "sha256": "13dae6e6caf3fad88b6391e5fc68875535cbaf574e0d009d699b941eac5dfe4f"
+        },
+        {
+          "path": "targets/cheek/elvs_sunken_cheeks_1.thumb",
+          "bytes": 69083,
+          "sha256": "f8263bb9947146d1d15a895b22c6030f5adff0dc6e25acf9d29cc8c05d5eefd9"
+        },
+        {
+          "path": "packs/cheek01.json",
+          "bytes": 2390,
+          "sha256": "7a314c802dba9b603d9944d16827810d4083c0df19c4334b3ac0ed04c746e07d"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "ears01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/ears01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/ears01/ears01_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 568297,
+      "archiveSha256": "d32691d10015c7cd0f382f0101dca375153ecfaabd2a875d2b26cc38e17a30dd",
+      "files": [
+        {
+          "path": "targets/ears/mindfront_ear_in.target",
+          "bytes": 10419,
+          "sha256": "d625c91955a467f8912302968b9e3bd191ecce92a8cad572ab2f752fe536728d"
+        },
+        {
+          "path": "targets/ears/elvs_flap_ears_1.target",
+          "bytes": 15311,
+          "sha256": "177a2791c87710d519b7bdccdf55e04a97b71ffe739c39384d5ee87d1a950c27"
+        },
+        {
+          "path": "targets/ears/mindfront_ear_in.thumb",
+          "bytes": 52597,
+          "sha256": "914a28d29d1348f74611214cfe955091ff214674d1e3bdce7143e0af784b756e"
+        },
+        {
+          "path": "targets/ears/mindfront_ear_details.target",
+          "bytes": 12464,
+          "sha256": "4358c2f5008e17021e9416fb1434bc11160f385cdba7083f0d1a9458328a8b9e"
+        },
+        {
+          "path": "targets/ears/jujube_ear_canal.target",
+          "bytes": 1933,
+          "sha256": "d0a643317fb7f365c42bda15944d1692d1d1d5f3069354f82e06c170a430d08d"
+        },
+        {
+          "path": "targets/ears/rehmanpolanski_ear_flatten.thumb",
+          "bytes": 54567,
+          "sha256": "021bba769f751fcf676b3f42b45de4c6a7cbf131b620fd107bdbd84229d0e41d"
+        },
+        {
+          "path": "targets/ears/elvs_flap_ears_3.target",
+          "bytes": 10728,
+          "sha256": "3afa900281f897b4e2d42b1a6d377d5a83fa1d852572150711115b3ea5130c0a"
+        },
+        {
+          "path": "targets/ears/elvs_flap_ears_2.thumb",
+          "bytes": 57231,
+          "sha256": "c268b32202911b9cf178a1ada6570a59e3fd38a25620fdf3fa30c19b3607a260"
+        },
+        {
+          "path": "targets/ears/elvs_ear_flap_bottom_out.thumb",
+          "bytes": 61265,
+          "sha256": "3dad1a371dd615b091c9b3e343256f46c4024b1dc6ecab022700cd74e0f7eccd"
+        },
+        {
+          "path": "targets/ears/jujube_ear_canal.thumb",
+          "bytes": 80817,
+          "sha256": "16cd0bac731219323ee3d46285852b22fc91d142649c7df2d725b12c34323984"
+        },
+        {
+          "path": "targets/ears/mindfront_ear_details.thumb",
+          "bytes": 99418,
+          "sha256": "61ea80c2159cbc44f0ff40e777ba74e35f61bc01fdfbf882de67326867cd3890"
+        },
+        {
+          "path": "targets/ears/elvs_flap_ears_2.target",
+          "bytes": 5507,
+          "sha256": "9ccf900fd4b314b48f1ee603a78cadb183257315b900476010e5fa5f43a1759c"
+        },
+        {
+          "path": "targets/ears/rehmanpolanski_ear_flatten.target",
+          "bytes": 12204,
+          "sha256": "0257187dec063a8303e8b0c6f9e5803156b7ab52bd5358921460e77e6839b301"
+        },
+        {
+          "path": "targets/ears/elvs_ear_flap_bottom_out.target",
+          "bytes": 3427,
+          "sha256": "2884fc66e22cfc8a78f9077ef68b8a9fda0c892862327882a7c8543f40a38de6"
+        },
+        {
+          "path": "targets/ears/elvs_flap_ears_3.thumb",
+          "bytes": 68048,
+          "sha256": "bf180150e3bf3b17700d5de60f9cef0caae8595bb115eabebb32417aa1fe45bc"
+        },
+        {
+          "path": "targets/ears/elvs_flap_ears_1.thumb",
+          "bytes": 69958,
+          "sha256": "89ba76dec24893cba7fa1364c8e2e543ee66dddf318ca757c37f4a257dd75fe5"
+        },
+        {
+          "path": "packs/ears01.json",
+          "bytes": 4132,
+          "sha256": "ea9021c7476d29ee61c39865e28ef80ec88a902c5447cf6af310718a50c3a63a"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "nose01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/nose01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/nose01/nose01_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 1322139,
+      "archiveSha256": "21ab5bbd05ec3f1ccad44ff2d7a679cf8f2d8e8b368f5b7367ba00c7701db906",
+      "files": [
+        {
+          "path": "targets/nose/habanero_nostril_alar_rounding.target",
+          "bytes": 3920,
+          "sha256": "73c3550abadc1d9685acd86ce961072972af1a844034126386955d4a4a35570b"
+        },
+        {
+          "path": "targets/nose/jujube_nasiolabial_sharp_angle.thumb",
+          "bytes": 47988,
+          "sha256": "8ca4db12957d3a614b6498acc18ab3f4990922d2c5fcf09273d9e036fdaabdea"
+        },
+        {
+          "path": "targets/nose/mindfront_nose_hole_up.thumb",
+          "bytes": 103485,
+          "sha256": "2c46d010bca5a5d2a8254df28aa29a293ef049f690fff08b2c6f162f9b3eaca7"
+        },
+        {
+          "path": "targets/nose/habanero_nostril_alar_rounding.thumb",
+          "bytes": 103843,
+          "sha256": "635159daa477060934f73d0ee686796be2038d42efe9dbdb0ed548523b6f193c"
+        },
+        {
+          "path": "targets/nose/jujube_nose_straight_columella.target",
+          "bytes": 1635,
+          "sha256": "0e3bb080de52027ec715fa5ae698c4ce7dee6abaf3c667141a3362da49bc2392"
+        },
+        {
+          "path": "targets/nose/jujube_nostril_deepen.target",
+          "bytes": 3530,
+          "sha256": "497b1b8fa8836ce826f077ac6331a2617d62bb155fd6895597ea34e0cfb724a4"
+        },
+        {
+          "path": "targets/nose/mindfront_nose_alar_crease.thumb",
+          "bytes": 82075,
+          "sha256": "9acc3cda991ac748e2043e7a22f07f2d0c7c738866b3dfa8e972c857eee8de1f"
+        },
+        {
+          "path": "targets/nose/jujube_nose_straight_columella.thumb",
+          "bytes": 64638,
+          "sha256": "0becad4f1285fb763222f6fc0cb7446d160137a9c3863cc264586d48fe702872"
+        },
+        {
+          "path": "targets/nose/mindfront_nose_hole_center.target",
+          "bytes": 1764,
+          "sha256": "5c0e015ce529a4b26e43c28a4e1aa4274c374dfbf737bd2167b3fca451799b12"
+        },
+        {
+          "path": "targets/nose/jujube_nostril_rim_sharp.target",
+          "bytes": 2846,
+          "sha256": "887449324728ad934b99f10ee31bb15c462a34ad8bb513c5869f852a24aba678"
+        },
+        {
+          "path": "targets/nose/jujube_nasiolabial_sharp_angle.target",
+          "bytes": 788,
+          "sha256": "1aab141e8ec6e3d6f81be2f3e47ffb2dcdd582c9e89f25b283d255d7d8ffbc6c"
+        },
+        {
+          "path": "targets/nose/jujube_nostril_bean_shape.target",
+          "bytes": 1276,
+          "sha256": "2a606deff3e5cf9fd1ec9550053c3273061927844c6ec13fb9c97f0d99679520"
+        },
+        {
+          "path": "targets/nose/jujube_greek_statue_nose.target",
+          "bytes": 8630,
+          "sha256": "f7d7247bb3f2f3fb891bc82f7ac3f0c744d70cb15164bc29058c4bccd712f884"
+        },
+        {
+          "path": "targets/nose/jujube_nostril_up.target",
+          "bytes": 2120,
+          "sha256": "9f57bbf72983beda3e2754f3ee5167701939d190e23387eebaabf74bb62ebff5"
+        },
+        {
+          "path": "targets/nose/jujube_nostril_rim_sharp.thumb",
+          "bytes": 103176,
+          "sha256": "366b2a2cf083f76fae4635a906a85d6a0207a8e5cc27b959e43b9975d9387c3f"
+        },
+        {
+          "path": "targets/nose/jujube_nostril_shrink.thumb",
+          "bytes": 103991,
+          "sha256": "93142ad94b460b47d0be2c54c7e77f6137a9a202c896c8bd3cc4bb411a721835"
+        },
+        {
+          "path": "targets/nose/jujube_nostril_up.thumb",
+          "bytes": 70690,
+          "sha256": "675f6a7d129034c829bfdce3614bc984355c49cf7bbbbb7026ca3ee7f0414878"
+        },
+        {
+          "path": "targets/nose/jujube_nostril_shrink.target",
+          "bytes": 2342,
+          "sha256": "ee4bbe7e57ef392d722a881271b7124667db1e48b664a0b7eaf4b04857b25c9b"
+        },
+        {
+          "path": "targets/nose/mindfront_nose_hole_center.thumb",
+          "bytes": 103341,
+          "sha256": "a8c27ac5ae91794c3d5e02420459e6490720c5465b7528b7f5ddd10c2cd1ac2f"
+        },
+        {
+          "path": "targets/nose/mindfront_nose_alar_crease.target",
+          "bytes": 1461,
+          "sha256": "34fd77abdc65112903e62cde58b1de12758c5348f1eae592dfcb083b669b3bc0"
+        },
+        {
+          "path": "targets/nose/elvs_bulbous_nose_1.target",
+          "bytes": 1280,
+          "sha256": "19ed0667b0f0ed24e21423240f55f9bb3d2aaf72178e4c8f539bc23454a6ba89"
+        },
+        {
+          "path": "targets/nose/elvs_nose_widening_1.target",
+          "bytes": 7746,
+          "sha256": "dc75f7a2d872a098f4b977863d06fa38e95ae873c7f54fdc7b11df03319724b9"
+        },
+        {
+          "path": "targets/nose/elvs_bulbous_nose_1.thumb",
+          "bytes": 55138,
+          "sha256": "abb4d98fab1b137b02328794a92560f75889a8c877d4edabbf8544d03ffc5683"
+        },
+        {
+          "path": "targets/nose/jujube_nostril_deepen.thumb",
+          "bytes": 103470,
+          "sha256": "ced2b94d2105e20d2354120690580e49ea1c66143a2a3c871e553e15aba34bee"
+        },
+        {
+          "path": "targets/nose/elvs_nose_widening_1.thumb",
+          "bytes": 100724,
+          "sha256": "81db7284b4122cbe7fd0b8b1e408214a55c513e28ee37366a1bcf3e03a079282"
+        },
+        {
+          "path": "targets/nose/jujube_greek_statue_nose.thumb",
+          "bytes": 102737,
+          "sha256": "283e6f9d83631f33f180610f808006771d759cd4033fbbeafbff6c4e2cbceb94"
+        },
+        {
+          "path": "targets/nose/jujube_nasolabial_angle_crease.thumb",
+          "bytes": 46753,
+          "sha256": "2e9052c11dbeb7f59db8ea575b83a6275af14acc4be3dd20424f703abb53a3ef"
+        },
+        {
+          "path": "targets/nose/jujube_nostril_bean_shape.thumb",
+          "bytes": 111449,
+          "sha256": "58e7e74c787fed4e99691dbfd5cf9c4b48e2796c298d2533a1b71e484e4b59ca"
+        },
+        {
+          "path": "targets/nose/jujube_nasolabial_angle_crease.target",
+          "bytes": 460,
+          "sha256": "34bd707f924f8491b5a80a7227610854fe99f97af383a8d8b3790dddea11e444"
+        },
+        {
+          "path": "targets/nose/mindfront_nose_hole_up.target",
+          "bytes": 1239,
+          "sha256": "444485876c1f60e558f28f05933ec3849d5b152a204a63e457051be81df16e32"
+        },
+        {
+          "path": "packs/nose01.json",
+          "bytes": 7302,
+          "sha256": "7d41b68449f80cce1437f916973b8b452f7926f402d6b33d5755cae192326679"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "gloves01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/gloves01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/gloves01/gloves01_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 3192691,
+      "archiveSha256": "ecdaee1d02749d17352791d415cb622a883350cc8a4b90eda3725aef35d9afb2",
+      "files": [
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_2/red.png",
+          "bytes": 14210,
+          "sha256": "fd4e3ad4ee6d26b76afd620cd2b983c8638825276284230f39c8cbf4e228531c"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_2/culturalibre_hero-heroine_gloves_2.mhclo",
+          "bytes": 349717,
+          "sha256": "97b77197867731697a740805c9d8adda656207286abf4033657c44b0761d6a42"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_2/hero-heroine_gloves_2.mhmat",
+          "bytes": 217,
+          "sha256": "75cb5668a812a8b05efd5bc36ec0976355dbe38e7319681fe4f29b9103ef4c6d"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_2/hero-heroine_gloves_2.obj",
+          "bytes": 611411,
+          "sha256": "b4bd1b7dd367d10363ead28ea7c03a185ca3183b416e4534643dd07ae3c077c5"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_2/culturalibre_hero-heroine_gloves_2.thumb",
+          "bytes": 30594,
+          "sha256": "62d1f6c8d85a601372c8158d873c5e2f0a3c2c10f814ad93afba9686a994b0c9"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_1/hero-heroine_gloves_1.mhmat",
+          "bytes": 219,
+          "sha256": "672b4e5deffe23cdf55988e51a6dfd9ce24c70ef5862de0d9465f0b4d674828b"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_1/culturalibre_hero-heroine_gloves_1.mhclo",
+          "bytes": 153999,
+          "sha256": "76c82c726c23cd7eb53d2ccf731b92cf18a57e680370caeb000a99936b33645c"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_1/hero-heroine_gloves_1.obj",
+          "bytes": 186275,
+          "sha256": "0cb92fcfdbd65bacda29ad725c2f8e80050d562b69748791a3a99ffc274cb190"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_1/culturalibre_hero-heroine_gloves_1.thumb",
+          "bytes": 29344,
+          "sha256": "0e8ceec3dbb1ce719082d8f68c90b1af09ac08f77e50aa1163d1f2053216e5f2"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_1/black.png",
+          "bytes": 39324,
+          "sha256": "84a059f08bc388238522671a84bb75db1b7d9338223a84fc34f1235a90daa6b0"
+        },
+        {
+          "path": "clothes/toigo_gloves_short/gloves_hand.obj",
+          "bytes": 191976,
+          "sha256": "a8b6fdd27ccb8f912dfe970ee59e7d19b242611aab9ba849f9ad074742c1a7b3"
+        },
+        {
+          "path": "clothes/toigo_gloves_short/toigo_gloves_short.thumb",
+          "bytes": 23785,
+          "sha256": "f8d41f7a86e3273696bc44def9c42fa03611def04e5306d42c180d5f5a0ca74e"
+        },
+        {
+          "path": "clothes/toigo_gloves_short/Gloves03UV.png",
+          "bytes": 296906,
+          "sha256": "968a107a7bb51130a2bced729867071283f621445d49a5e6481b31a615f5c753"
+        },
+        {
+          "path": "clothes/toigo_gloves_short/toigo_gloves_short.mhclo",
+          "bytes": 155651,
+          "sha256": "cf06eb65ea34018b629a735c879930e5c41c06737b6fc6794dcd2bb1237b1659"
+        },
+        {
+          "path": "clothes/toigo_gloves_short/gloves_hand.mhmat",
+          "bytes": 482,
+          "sha256": "dc0ab8dc8fd1d18f5d84990bd995cf115ca0fac6fbd553316ca04f58de2116ad"
+        },
+        {
+          "path": "clothes/toigo_gloves_long/gloves_long.mhmat",
+          "bytes": 482,
+          "sha256": "da94895ba6561fa9933fc933f5d97487a971391c4fa2f6e2fdba444751f1f116"
+        },
+        {
+          "path": "clothes/toigo_gloves_long/toigo_gloves_long.mhclo",
+          "bytes": 234425,
+          "sha256": "e7b426008f728bc5f71a03b4b5f2d30735c27dced90053f8442f5694660bf16c"
+        },
+        {
+          "path": "clothes/toigo_gloves_long/toigo_gloves_long.thumb",
+          "bytes": 40601,
+          "sha256": "fa4bcc1dca0f114fe4891333c07f9772d0a29cf0f4e9d7dddc1c330408968549"
+        },
+        {
+          "path": "clothes/toigo_gloves_long/Gloves01UV.png",
+          "bytes": 282807,
+          "sha256": "a1b2996f09b929d2d712cb35ebb0e2ec640daa07bfe6b352df29a88735857630"
+        },
+        {
+          "path": "clothes/toigo_gloves_long/gloves_long.obj",
+          "bytes": 290883,
+          "sha256": "4573e52983966ee3218c5381362924a23661087ff91136a3173535a6910417ee"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_5/hero-heroine_gloves_5.obj",
+          "bytes": 215238,
+          "sha256": "3817b8f1dccc59eaac7ee923e1480eeab06edf98cd942bf76b100da5fbd09ccc"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_5/culturalibre_hero-heroine_gloves_5.thumb",
+          "bytes": 32889,
+          "sha256": "2931d9588ed26293612f4be963491a6525740b17a2753ba4bfacbddfc4b33a1e"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_5/culturalibre_hero-heroine_gloves_5.mhclo",
+          "bytes": 178287,
+          "sha256": "3a9bb69f7dc4be39c3ef73a6c4e21dc9b9454b846a3317ea5cabbb33362840cd"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_5/hero-heroine_gloves_5.mhmat",
+          "bytes": 235,
+          "sha256": "239fa4bb6e275ec1da38fc972ea270ca73782462c6d2972ad09208de0dd85be0"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_5/hero-heroine_gloves_5.png",
+          "bytes": 11576,
+          "sha256": "25d7be034dfa340586fdbb095314866aa802aaee95837381b8f9399c4a5f767b"
+        },
+        {
+          "path": "clothes/toigo_gloves_medium/gloves_medium.mhmat",
+          "bytes": 482,
+          "sha256": "a518b63cf948a22e80c820a06d081d1a71f5ef33a6a51137b5ac96ff6d3f74a7"
+        },
+        {
+          "path": "clothes/toigo_gloves_medium/toigo_gloves_medium.thumb",
+          "bytes": 28364,
+          "sha256": "691f234c4869b9ab16a57b24e86aa3dcfaaf3f1767343426853dcaf683758409"
+        },
+        {
+          "path": "clothes/toigo_gloves_medium/gloves_medium.obj",
+          "bytes": 243790,
+          "sha256": "f23757b4bdf43d922d48f385b8addb49ec8a8764e83ceec57a8a68702c2f6518"
+        },
+        {
+          "path": "clothes/toigo_gloves_medium/Gloves02UV.png",
+          "bytes": 294000,
+          "sha256": "9203f090484e8834b94f3259c603f27ffbbab50ba02ac1a3523248a7ccec33ed"
+        },
+        {
+          "path": "clothes/toigo_gloves_medium/toigo_gloves_medium.mhclo",
+          "bytes": 196394,
+          "sha256": "d6acdee0f74444bcddfccc81b9524648f177fc9d75982139a63e29e4449845ff"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_3/hero-heroine_gloves_3.obj",
+          "bytes": 967795,
+          "sha256": "7ebfd2176464dec5bc20ef94669253331991655e493886d9302f0a8f332806f6"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_3/hero-heroine_gloves_3.mhmat",
+          "bytes": 219,
+          "sha256": "f0738f57471b57e8eead4d2078f456b2ea038d2390168350387464ad371b8a0f"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_3/culturalibre_hero-heroine_gloves_3.thumb",
+          "bytes": 27974,
+          "sha256": "bceb366aaba1e02d3f38071f8f56f680785db478600db5f8b3e1cf46ed685c36"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_3/green.png",
+          "bytes": 11948,
+          "sha256": "04684ff02d1bdb04d5e3445d1ef7331a3362d34ab6f0996d9f6239e1b8640663"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_3/culturalibre_hero-heroine_gloves_3.mhclo",
+          "bytes": 332592,
+          "sha256": "1053eaa48057446a7848122480002943add5c328bd98e142963c61fada4198b4"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_4/culturalibre_hero-heroine_gloves_4.thumb",
+          "bytes": 40989,
+          "sha256": "ace7ae44a34e490b341443bcc836b8ec1ec5c29c8a8ede7695737a13f3f6e547"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_4/red.png",
+          "bytes": 12745,
+          "sha256": "0f8d2bc882dcbec3366f8e7bbc8c2c5b38d96d503de313cb9ad60f1d31cbb556"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_4/culturalibre_hero-heroine_gloves_4.mhclo",
+          "bytes": 565554,
+          "sha256": "262f613ada06cde63a8af4804f425068cae0285e8eb252540da009239b3c0429"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_4/hero-heroine_gloves_4.obj",
+          "bytes": 698319,
+          "sha256": "e4c29b9f9d34c9c73fdc9c4609301829ddd91191b6c8ac74863b664a9e63b492"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_gloves_4/hero-heroine_gloves_4.mhmat",
+          "bytes": 217,
+          "sha256": "75cb5668a812a8b05efd5bc36ec0976355dbe38e7319681fe4f29b9103ef4c6d"
+        },
+        {
+          "path": "clothes/learning_mma_fighting_gloves/tex2.png",
+          "bytes": 25629,
+          "sha256": "3fe00fbbd4c2937cafc40a74db67646c4d8f7f72ab95046b81ac2a4d4cfbce6d"
+        },
+        {
+          "path": "clothes/learning_mma_fighting_gloves/learning_mma_fighting_gloves.mhclo",
+          "bytes": 186191,
+          "sha256": "d9941430c0a6ce1029df1526606d66a5ff1e801975939e19808c2fd1c7eca38a"
+        },
+        {
+          "path": "clothes/learning_mma_fighting_gloves/mma_gloves.obj",
+          "bytes": 204997,
+          "sha256": "ecd6c00a8989bf20723edc0e4d83d0246983ca7d995435bdfae42100f3cd6f89"
+        },
+        {
+          "path": "clothes/learning_mma_fighting_gloves/mma_gloves.mhmat",
+          "bytes": 494,
+          "sha256": "d01dea42b8e358288c902f8ad0feddd025902128b478a10a40357603a5cc17eb"
+        },
+        {
+          "path": "clothes/learning_mma_fighting_gloves/learning_mma_fighting_gloves.thumb",
+          "bytes": 23038,
+          "sha256": "fde2b3e718c5f2309834a3aa83c7046256afecf86c6e87c26bc3d83769204813"
+        },
+        {
+          "path": "packs/gloves01.json",
+          "bytes": 5348,
+          "sha256": "5f728d58d4eda50c6c217d749393b0cc937376b057b67468fd9c5428042734ec"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "masks01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/masks01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/masks01/masks01_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 4296547,
+      "archiveSha256": "868e0e92cd84d34abf225f68a99e00c1ca5d9c14a4f558ed62cdaeb77b806206",
+      "files": [
+        {
+          "path": "clothes/culturalibre_hero_mask_2/hero_mask_2.mhmat",
+          "bytes": 210,
+          "sha256": "d6191dbb7ecc077ef77c1f2a01be733e87082cbbb55481e84c97bc51810fac12"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_2/hero_mask_2.obj",
+          "bytes": 2425138,
+          "sha256": "64e1614f12f6a9e4364be406b65bd93af3be230a83dceec935883fd8e7e788fe"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_2/hero_mask_2.png",
+          "bytes": 155826,
+          "sha256": "c76b7b96afc4ee636208fcef050ccda7a0a77ceb4da5ef3bfd6eb0231d03e05f"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_2/culturalibre_hero_mask_2.mhclo",
+          "bytes": 1870980,
+          "sha256": "fa60534d84387b574a5ef341f422974d7e1b5f9a2d4ffb7d265e043de3d6099e"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_2/culturalibre_hero_mask_2.thumb",
+          "bytes": 23943,
+          "sha256": "d74cf1755bccba804c3e4bef1ecced36c26269b1ca46c40429d9d731643f8c67"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_4/hero_mask_4.mhmat",
+          "bytes": 219,
+          "sha256": "672b4e5deffe23cdf55988e51a6dfd9ce24c70ef5862de0d9465f0b4d674828b"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_4/culturalibre_hero_mask_4.thumb",
+          "bytes": 25113,
+          "sha256": "85eb55b09f6fa52de8dcccc0f0bc57d635b334b1d1fce2e1ff2f3c46b313b914"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_4/hero_mask_4.obj",
+          "bytes": 60821,
+          "sha256": "d4349874375f6061ebfc9a8230d94ca3b0997c32b7c11349f092824f60608082"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_4/culturalibre_hero_mask_4.mhclo",
+          "bytes": 55521,
+          "sha256": "be050ba17f37b2f3c2dc1f20ea7025ac67d70d65d7d0f03753c13b6664347fe1"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_4/black.png",
+          "bytes": 9332,
+          "sha256": "e92c1ccbd41662ba791c8ecebf1113b4444b1508a305f780c597c87cb2d6b957"
+        },
+        {
+          "path": "clothes/culturalibre_heroine_mask_1/red.png",
+          "bytes": 11196,
+          "sha256": "7c2574bae421ed13f8b3a24e7fb0574bd16c4a14f53af5448f2d308e80f0211b"
+        },
+        {
+          "path": "clothes/culturalibre_heroine_mask_1/culturalibre_heroine_mask_1.thumb",
+          "bytes": 39772,
+          "sha256": "244dd9412b4454414c250c9042592427a5a77889984c4c82fdcc0a81d80bdcd0"
+        },
+        {
+          "path": "clothes/culturalibre_heroine_mask_1/heroine_mask_1.mhmat",
+          "bytes": 218,
+          "sha256": "c99b4af8943df8659362526d7c997a705725ccd3f604149caa24d943125f474d"
+        },
+        {
+          "path": "clothes/culturalibre_heroine_mask_1/heroine_mask_1.obj",
+          "bytes": 201789,
+          "sha256": "5521188f8add286b799bebcdb5672cfd94cfbdd1cf7ae12a5239550d02e239eb"
+        },
+        {
+          "path": "clothes/culturalibre_heroine_mask_1/culturalibre_heroine_mask_1.mhclo",
+          "bytes": 101860,
+          "sha256": "2fc3c52c4c47ac5601063bac68a546b209ae28f6a18c58faa417e875108bc3f1"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_3/culturalibre_hero_mask_3.thumb",
+          "bytes": 28462,
+          "sha256": "835216f6cb5f76da0defaea226fd8fe20d866e65a16d9bf86232d0f9101952af"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_3/purple.png",
+          "bytes": 8910,
+          "sha256": "55c47291719dc369fac871cb91d451d9f062c2a4c7eff41611220d9fa3eddefb"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_3/culturalibre_hero_mask_3.mhclo",
+          "bytes": 70516,
+          "sha256": "f410776648ddd8459d3fc14360164ba6d680acc42125fb96dc288773e65ed1a8"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_3/hero_mask_3.obj",
+          "bytes": 77788,
+          "sha256": "351925f0a4083568d48fdb3ef9a091ac0d661b8e721d5d9445cbc1a263c5e28e"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_3/hero_mask_3.mhmat",
+          "bytes": 220,
+          "sha256": "ee7c576d75659b0d756dd37ccd721b69ebea3e453d22451e2b2dda6e21bd2839"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_5/culturalibre_hero_mask_5.mhclo",
+          "bytes": 878061,
+          "sha256": "71acf2780d37b0fa8ad7fc90958cee5271a8f2e6006313ac1de39221edd60c8a"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_5/hero_mask_5.obj",
+          "bytes": 1100615,
+          "sha256": "56ec0377a230e242f9ee030f6865ad59a8e7538028c793a3c6ad7edddf4cc831"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_5/hero_mask_5.mhmat",
+          "bytes": 225,
+          "sha256": "507c8cdbf1293baca97c4dd7fa15d28d508339703b4ba0dcd26ceeb8492af675"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_5/hero_mask_5.png",
+          "bytes": 29789,
+          "sha256": "0814b5b61402605fa09bb7475c6472061706a33b557d92153e263edfc954cf46"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_5/culturalibre_hero_mask_5.thumb",
+          "bytes": 50436,
+          "sha256": "7e81644129340af5d7779c2c72d3350f9eccd6d11562cb2c1ab264b8f21aa4b2"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_hood_1/hero-heroine_hood_1.obj",
+          "bytes": 119637,
+          "sha256": "1324120faf9fb7109050a3bf5ecb498735e02fb8e8822601e574c6cd22e0ef70"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_hood_1/hero-heroine_hood_1.mhmat",
+          "bytes": 233,
+          "sha256": "8a9d72a8f4bfc76725d51460318f556b1ede6f073a81eee1db5d4fe82b16d16c"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_hood_1/hero-heroine_hood_1.png",
+          "bytes": 54212,
+          "sha256": "2ce5303e2ae51db35d976986dd3faa2aaca4fb3e3aa3dd0f0bee5a47cbf488b1"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_hood_1/culturalibre_hero-heroine_hood_1.thumb",
+          "bytes": 40059,
+          "sha256": "7996ce2bca1e8de5e43289c8a4a11aa92c650d4db140b0e00960ab4c1e59951c"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_hood_1/culturalibre_hero-heroine_hood_1.mhclo",
+          "bytes": 103204,
+          "sha256": "e0e2614f836bba0248ec3dfa984b919a3dc630eac986f171b5040301c098cc67"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_1/hero_mask_1.png",
+          "bytes": 134465,
+          "sha256": "6ac89290bbb91ca1f36e8e6aeedb3635212cba85c895560776ba9af81fd6ac36"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_1/culturalibre_hero_mask_1.mhclo",
+          "bytes": 167803,
+          "sha256": "4e9b45f8586cbaf5d353f5015e83783fa6c4aecff77f3d411f2cc932719ccb36"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_1/hero_mask_1.obj",
+          "bytes": 199012,
+          "sha256": "486cc5a37c41376f97d7c85688ce8086e068510a48d863dbbd11e46d0ae910c8"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_1/culturalibre_hero_mask_1.thumb",
+          "bytes": 39361,
+          "sha256": "a2701c9c24031c6a8d672455ac080f0cc2f59f1bfb571e40746ba528a26d3643"
+        },
+        {
+          "path": "clothes/culturalibre_hero_mask_1/hero_mask_1.mhmat",
+          "bytes": 225,
+          "sha256": "9c93c6b34b33ee0ae97f0bec93ffd957bef5c2baa4e40aba0cd3af1c04bc5332"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_hood_2/culturalibre_hero-heroine_hood_2.thumb",
+          "bytes": 42500,
+          "sha256": "e4c51d5748f2c44424496faee67ae0a1c9d85e1ad8894944825ca29280c61235"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_hood_2/hero-heroine_hood_2.mhmat",
+          "bytes": 233,
+          "sha256": "0b04662d3aad9664b3a0f9e67fdfc784c43478b9f3d887e62fbf15a74b17bf45"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_hood_2/culturalibre_hero-heroine_hood_2.mhclo",
+          "bytes": 134755,
+          "sha256": "cf9634009125531fe2902eaa6881f00ba15b5c8d4c860171df3bec7b7dd45df2"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_hood_2/hero-heroine_hood_2.png",
+          "bytes": 48532,
+          "sha256": "2b35ef1745bd076e05358a4850098b4ecf9a228feded7ef6c081bdd38cc2a289"
+        },
+        {
+          "path": "clothes/culturalibre_hero-heroine_hood_2/hero-heroine_hood_2.obj",
+          "bytes": 157025,
+          "sha256": "2c30751e224585f47af3fdee68fd9bbd8ae8d6b7efc8e2dd91d4ebcd3ad168e4"
+        },
+        {
+          "path": "clothes/joepal_medical_mouth_protection/joepal_medical_mouth_protection.mhclo",
+          "bytes": 10798,
+          "sha256": "7658627b3c4995313b587c4b94a71de71612106b0f12de3e5d870e48c9efc7ff"
+        },
+        {
+          "path": "clothes/joepal_medical_mouth_protection/munskydd.mhmat",
+          "bytes": 746,
+          "sha256": "d43d77d84e49343a58d39836bfad280089d849e161081e9a83d22dbfa35398df"
+        },
+        {
+          "path": "clothes/joepal_medical_mouth_protection/munskydd.obj",
+          "bytes": 8684,
+          "sha256": "0f06e297972a9676b701889479e7a376db23de9c1fe7428a8f512a2da7182c13"
+        },
+        {
+          "path": "clothes/joepal_medical_mouth_protection/joepal_medical_mouth_protection.thumb",
+          "bytes": 29772,
+          "sha256": "3930aeb0a9419d195ca9556dd3470d1a1b7b8dd72b6c1a79e4459d535afa017a"
+        },
+        {
+          "path": "clothes/joepal_medical_mouth_protection/munskydd-normal.png",
+          "bytes": 884256,
+          "sha256": "35b454c1d2ece0740cd9d0a6c7a7355c5da7d44b77abb4fd8d0e9fb2ac7f2da6"
+        },
+        {
+          "path": "clothes/joepal_medical_mouth_protection/munskydd.png",
+          "bytes": 477837,
+          "sha256": "68768caafd3f325d3634029b314e8cd435406cd061a9975b30d700728338f0d3"
+        },
+        {
+          "path": "packs/masks01.json",
+          "bytes": 4791,
+          "sha256": "be06936d2b8449ac5bc9baeb0b0da9d924d31d668dd932a64c32c7f6b1923729"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    }
+  ]
+}
