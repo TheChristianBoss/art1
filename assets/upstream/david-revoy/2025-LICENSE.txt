@@ -1,0 +1,3 @@
+David Revoy, Krita brushes 2025-01 bundle, 2025-01-11. CC0-1.0 for brushes per explicit License section; article artwork is CC BY and is excluded. Eight brushes added relative to prior bundle per changelog; versions may overlap.
+https://www.davidrevoy.com/article1060/krita-brushes-2025-01-bundle
+SHA256: 4c628a9418fcde63abacafdcb143881f2cbbf907275cb4f72335545841cf8173 (creator published)

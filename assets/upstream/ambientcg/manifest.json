@@ -1,0 +1,140 @@
+{
+  "provider": "ambientCG",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://docs.ambientcg.com/license/",
+  "verification": "ZIP CRC and SHA256 recorded; no provider checksum claimed.",
+  "assets": [
+    {
+      "id": "Paper001",
+      "file": "Paper001_1K-JPG.zip",
+      "bytes": 5028873,
+      "sha256": "5be094ffad8a6343ed96ec728e6eda3d84ae542cd2b16c32bc2ad67bb57a0013",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Paper001",
+      "download": "https://ambientcg.com/get?file=Paper001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Paper002",
+      "file": "Paper002_1K-JPG.zip",
+      "bytes": 5579518,
+      "sha256": "15b07f4abef6960de4e8b890228cf96dbadd86522c2053b46f6eaa5000426110",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Paper002",
+      "download": "https://ambientcg.com/get?file=Paper002_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Paper003",
+      "file": "Paper003_1K-JPG.zip",
+      "bytes": 2545301,
+      "sha256": "90b44da4c960ba044b37c26713c50ef1986687a522f1bbe847aeb9b471409040",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Paper003",
+      "download": "https://ambientcg.com/get?file=Paper003_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Paper004",
+      "file": "Paper004_1K-JPG.zip",
+      "bytes": 7902488,
+      "sha256": "989536db3723c328da7fd7a1063cdf3f1e61d76622b220e790ea73f19b32109c",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Paper004",
+      "download": "https://ambientcg.com/get?file=Paper004_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Paper005",
+      "file": "Paper005_1K-JPG.zip",
+      "bytes": 5351445,
+      "sha256": "5e9d07bf4f3718b97c107f6c54943a7779e19a2051ccead72e7740efb9d149c0",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Paper005",
+      "download": "https://ambientcg.com/get?file=Paper005_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Paper006",
+      "file": "Paper006_1K-JPG.zip",
+      "bytes": 4754836,
+      "sha256": "cd21850eb598b374f16c4ff2eaf2e22d8b56e0fe0b4b94d83db807a928bfce57",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Paper006",
+      "download": "https://ambientcg.com/get?file=Paper006_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Fabric001",
+      "file": "Fabric001_1K-JPG.zip",
+      "bytes": 6297718,
+      "sha256": "cea13f8f2b44ba8a9d4bced83d26ab344e39502dba24b0b4025b7bd3a180a4c2",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Fabric001",
+      "download": "https://ambientcg.com/get?file=Fabric001_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Fabric002",
+      "file": "Fabric002_1K-JPG.zip",
+      "bytes": 7984153,
+      "sha256": "be568ea449f79b5c9ad4a573e5144892cc4ae14de03bab5a0e87eab225c393c2",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Fabric002",
+      "download": "https://ambientcg.com/get?file=Fabric002_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Fabric003",
+      "file": "Fabric003_1K-JPG.zip",
+      "bytes": 5391891,
+      "sha256": "c6248fb842ab504fda6d09f17f79d131f2f655a89aefbe9854bda43e795114a0",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Fabric003",
+      "download": "https://ambientcg.com/get?file=Fabric003_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Leather002",
+      "file": "Leather002_1K-JPG.zip",
+      "bytes": 7033418,
+      "sha256": "b89254019445720ae96b1db684ddd0fe48264ceae4a39249178b9cfb1b6557c6",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Leather002",
+      "download": "https://ambientcg.com/get?file=Leather002_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Wood002",
+      "file": "Wood002_1K-JPG.zip",
+      "bytes": 6472468,
+      "sha256": "d6bf03521b562d6fb9899e8f8b61031a049db20cb74147de51f243358717fb7a",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Wood002",
+      "download": "https://ambientcg.com/get?file=Wood002_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Cardboard002",
+      "file": "Cardboard002_1K-JPG.zip",
+      "bytes": 6039839,
+      "sha256": "c9e666f77d36889873c5e9cfcdd470f153802ac3025cb0d3f765b64725184f2c",
+      "archiveMembers": 10,
+      "source": "https://ambientcg.com/view?id=Cardboard002",
+      "download": "https://ambientcg.com/get?file=Cardboard002_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    }
+  ]
+}
