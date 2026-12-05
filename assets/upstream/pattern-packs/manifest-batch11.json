@@ -1,0 +1,53 @@
+{
+  "note": "Licenses from creator upload pages. Original archives with locally recorded checksums; image counts include variants and sheets. See source pages for creator attribution.",
+  "packs": [
+    {
+      "author": "Screaming Brain Studios",
+      "source": "https://opengameart.org/content/abstract-noise-pack",
+      "download": "https://opengameart.org/sites/default/files/sbs_-_abstract_noise_pack_-_512x512.zip",
+      "file": "sbs_-_abstract_noise_pack_-_512x512.zip",
+      "license": "CC0-1.0",
+      "sha256": "8b9821a1cb057492f7852fda89b807d833bb232eef15d31fb3c6415b8ed0db34",
+      "bytes": 9587822,
+      "counts": {
+        ".png": 100,
+        ".svg": 0,
+        ".jpg": 0,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "Screaming Brain Studios",
+      "source": "https://opengameart.org/content/tiny-texture-pack",
+      "download": "https://opengameart.org/sites/default/files/sbs_-_tiny_texture_pack_-_256x256.zip",
+      "file": "sbs_-_tiny_texture_pack_-_256x256.zip",
+      "license": "CC0-1.0",
+      "sha256": "ed61f4c8a860a5206842cf551bf62a9abd43ea12a19d965b68859f2dc52d3c18",
+      "bytes": 40769436,
+      "counts": {
+        ".png": 125,
+        ".svg": 0,
+        ".jpg": 0,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "OpenGameArt contributor",
+      "source": "https://opengameart.org/content/100-grunge-brushstrokes-and-splatters-set",
+      "download": "https://opengameart.org/sites/default/files/grunge_brushes.zip",
+      "file": "grunge_brushes.zip",
+      "license": "CC0-1.0",
+      "sha256": "ce17c54ed6ca8b3ecfb92e46a68a46b1c0d52f77fcdae5bfa310fc3afc092d2a",
+      "bytes": 34694320,
+      "counts": {
+        ".png": 206,
+        ".svg": 0,
+        ".jpg": 6,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "source": "https://github.com/Deevad/deevad-krita-brushpresets",
+  "commit": "3bdb52a4f2c9ebbddc438820bc03057212a345e3",
+  "license": "CC BY 4.0",
+  "note": "David Revoy, www.davidrevoy.com, V8.2, March 8 2017. Attribution required on redistribution and modifications; original README contains license terms. Legacy presets for reference; possible overlap with later bundles.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4950,
+      "sha256": "82547a29c0bce66553638b90efb4d8c8f6c1f9bd2161d8a1993631e51e151fc5",
+      "gitBlobSha": "325400c51ebfe0f80aaf9503cd6d95302d90e384"
+    },
+    {
+      "path": "brushes/3_blury-dot-single.png",
+      "bytes": 905,
+      "sha256": "f8f5ce9e173afb1f02234a796dac8245b1f94ec103c3182a752c602783c1a7e5",
+      "gitBlobSha": "9a7b6bdc71e4b4c7ab8bb93be9f67411de6a8ce4"
+    },
+    {
+      "path": "brushes/3_dotted-flat2.png",
+      "bytes": 911,
+      "sha256": "5b5c852670fe8c591f617f0a89f97ad0d044b1bf38478a3e41f3696d55bb1b61",
+      "gitBlobSha": "b82b2f998a46344fe29a0f02e660db21ba955658"
+    },
+    {
+      "path": "brushes/3_eroded.gih",
+      "bytes": 16670,
+      "sha256": "f8f08a0cd1ad64dbf12e7424303a847e6bffa82e1b557a1dc30fad86baac2226",
+      "gitBlobSha": "775679dfc5cbe737c6c44f573d1b5da3ad18ea18"
+    },
+    {
+      "path": "brushes/3_flat-brush.png",
+      "bytes": 1194,
+      "sha256": "51e667bae1811db3798495dc4f1a0519ba41febd29b3b890753204822d0c2e5f",
+      "gitBlobSha": "c468c723e9654732e62a8e29932d956db06a95a2"
+    },
+    {
+      "path": "brushes/3_paint-sketch-b.png",
+      "bytes": 44790,
+      "sha256": "bb564b639cdc2c46b5ffad67a74f1dcccf9b95a2ab11cabf6dffec5d1e3714c1",
+      "gitBlobSha": "f2e4374c1bd38d49e8185f81a7eb593293e90bb2"
+    },
+    {
+      "path": "brushes/3_paint-sketch-rough.png",
+      "bytes": 36325,
+      "sha256": "b28625e70f73d26c80f65fff1cdd6b86689f207dc6311ddddbe4ed06bb9f2060",
+      "gitBlobSha": "1f9b63a8e43a2f6c45efe72709ee28c706dd4972"
+    },
+    {
+      "path": "brushes/3_rake.png",
+      "bytes": 9275,
+      "sha256": "7a06b61ce7d98b6688e78c0c7043984464d2f66d724b2f646a6eb0bc486a503d",
+      "gitBlobSha": "3ab61382ce8cdc543ee5ca188a4ac66228a9e545"
+    },
+    {
+      "path": "brushes/3_splat.png",
+      "bytes": 959,
+      "sha256": "000ab5141af34ff7643e792661d2d3cf032aa9a01669f1af20cc3ea1c6e28774",
+      "gitBlobSha": "e7a5fce3e71e35812d88ee0b372fc8942a5ee6cc"
+    },
+    {
+      "path": "brushes/3_square.png",
+      "bytes": 4230,
+      "sha256": "37e57eae8dbebaf167af3e1ac3db8838bcc683246e040a6c3683807ca167f02f",
+      "gitBlobSha": "e5f6bb4739ee49fc6aeae26d4448128456af2f2f"
+    },
+    {
+      "path": "brushes/3_starfield.png",
+      "bytes": 3171,
+      "sha256": "09789acc5f001ca3cba5c40ba35871161f3782d2cda5c8d6f9ec62d684d35de7",
+      "gitBlobSha": "2e7b3236be69073bb0e03cee5bc81a1456f622fb"
+    },
+    {
+      "path": "brushes/3_texture.png",
+      "bytes": 216291,
+      "sha256": "4be4e7464997ba1b944645ff96d53655b62843403af8b0b88d96d3aba4d30569",
+      "gitBlobSha": "8a92bf39ad5dfa04202ddfc36d7967d813bd8a2e"
+    },
+    {
+      "path": "brushes/A_Angular_church.gbr",
+      "bytes": 10045,
+      "sha256": "03b3dc6d20f0f913c34fe90cb54d9fd0bdc3ed3df4466f74114c224700f22474",
+      "gitBlobSha": "45b9b2966628b56602eaa939823bbf76f69e9340"
+    },
+    {
+      "path": "brushes/A_Angular_church_HR.gbr",
+      "bytes": 10048,
+      "sha256": "4b13adb70fd90c5e10c8a2f5ab3335d967397986f83248305e411a95629a6de8",
+      "gitBlobSha": "165b7940e7104833342ecdd06d5a3f53c5bd4865"
+    },
+    {
+      "path": "brushes/A_Chain.gbr",
+      "bytes": 4132,
+      "sha256": "433ae0b17e709bf2c9ef42661d06528614f548ea0d751e3ad7b03081d1933afc",
+      "gitBlobSha": "4e22d297f243b6670afcb1dc7712f02a1113f4bd"
+    },
+    {
+      "path": "brushes/A_craqules.gbr",
+      "bytes": 16423,
+      "sha256": "cda0e5efeff731bd18ee20853eb430609836154ce44c10e57492d9b37543c079",
+      "gitBlobSha": "6a257b885a323f2afd006536e67b1b15945ec9b9"
+    },
+    {
+      "path": "brushes/A_eroded-brush2.gih",
+      "bytes": 33246,
+      "sha256": "08027fcaea4d654d1a8e8c69ed44c943929f30c937c29d3121863f947f1ba21c",
+      "gitBlobSha": "cfdd884d3f22b66fbbc22a34540e6cbcfc205393"
+    },
+    {
+      "path": "brushes/A_fairy-dust.gih",
+      "bytes": 16551,
+      "sha256": "07d8298fa0d2466be1c200331755574ad01c6c76927fa3a6372547f1647306d5",
+      "gitBlobSha": "3d35541d84a2ee8ecf10507f26e6292fef974a12"
+    },
+    {
+      "path": "brushes/A_forest.gih",
+      "bytes": 262432,
+      "sha256": "9bcd1ef98af0a1466c87df301e85a5654e3c208f7620f84999101aa019bf3c7e",
+      "gitBlobSha": "ed1db67bc4ef2cf95bb7620e8941165d6c4d9425"
+    },
+    {
+      "path": "brushes/A_grass-floor.gih",
+      "bytes": 65840,
+      "sha256": "866c997b708a7eeb756eacf3959b8cd3113bf1e9ba5695de149b92d50aa215ca",
+      "gitBlobSha": "83898447f6f74ad0bcb60c0225b69eae217bd03c"
+    },
+    {
+      "path": "brushes/A_random-vegetal2.gih",
+      "bytes": 86453,
+      "sha256": "367900ead7da211c90a69afa294011d25a2fa334ce733c5b256040f171f15315",
+      "gitBlobSha": "ddbb75e47e8316b564584671b1eee64e9033b80b"
+    },
+    {
+      "path": "brushes/A_snow-pack.gih",
+      "bytes": 49408,
+      "sha256": "f7e899c32d29dbfad159807aa2555c8736efe6287b12e3af8da0a63af18f3f3e",
+      "gitBlobSha": "c8a280e88a0557b926632d9ca7e057ba91508b03"
+    },
+    {
+      "path": "brushes/A_sparkle3.gbr",
+      "bytes": 4139,
+      "sha256": "1bc74c1c12dba9ba97ed83ea3ed212c3448cddb8f57a4a3685dd93463e9ce9c4",
+      "gitBlobSha": "ff7d27c781427f2156d317a1629fd534556d80a6"
+    },
+    {
+      "path": "brushes/P_Graphite_Black_Grass.gih",
+      "bytes": 139745,
+      "sha256": "bdbfc5a21c12f4a6a5f117a522436d273978dfee5973818292c5479e5a9ab274",
+      "gitBlobSha": "3c9d9d615260247ee7dac2fdfcdc4a5e458ce08c"
+    },
+    {
+      "path": "brushes/S_splats_02.gih",
+      "bytes": 205867,
+      "sha256": "3ee50f28acb6f3dc9d24b9d96aeb389fbb4038c6be3bcaca6877543d9654eb23",
+      "gitBlobSha": "6294cd6d0d93298bab055fa7656ee5cf32d47f9b"
+    },
+    {
+      "path": "brushes/U_Circle_shape_5.gbr",
+      "bytes": 15543,
+      "sha256": "f57ea96ebeb487984182f7138fc16cc023db1cd6a2da2401429f409759ca0cd0",
+      "gitBlobSha": "4b477114e9b36f97a7a5de3accb014ac2fddeec6"
+    },
+    {
+      "path": "brushes/deevad_hair.png",
+      "bytes": 1299,
+      "sha256": "a0d677053d418a8d95331b7d586359bf1f6fc809bffe2219ebe625248285d990",
+      "gitBlobSha": "41992e524f10c1128656871c942e995e9eeaab1f"
+    },
+    {
+      "path": "brushes/deevad_vegetal-stylised_colormask_01.gih",
+      "bytes": 82144,
+      "sha256": "9676d1a697462b00d72e86e8435f6065c355ba924380201ebb459571c8859f10",
+      "gitBlobSha": "7ec5e6704f5bc152913baa5a845c0753e53994b2"
+    },
+    {
+      "path": "brushes/rake_textured_02.gbr",
+      "bytes": 22545,
+      "sha256": "4bf21fb83dad4ab67668d4bfb4b25076c50afb4c12059d4003431b4b3a04cf20",
+      "gitBlobSha": "c13624b5c3178195bc5b55fd3463d8c4eed252ca"
+    },
+    {
+      "path": "brushes/tree flowers speedpainting strokes.gbr",
+      "bytes": 1659,
+      "sha256": "24fe112d8f025696d98d6c5859d4edd572604dcef6dec9a6fafaab64b2be0df1",
+      "gitBlobSha": "5ad6e5456d65480f38c7eb91d32122e3acec6c20"
+    },
+    {
+      "path": "paintoppresets/deevad 1a eraser thin.kpp",
+      "bytes": 32915,
+      "sha256": "de51a14cb0a7c315ba240845985353031cc000d7986e7a8f000c34864699aa4f",
+      "gitBlobSha": "52be21eb1bcd87967e56a3e471db0cc87ef62c10"
+    },
+    {
+      "path": "paintoppresets/deevad 1a1 eraser line-art.kpp",
+      "bytes": 41487,
+      "sha256": "64104be16ff0a9cafe3666617ebd35b24a6226cd993d079a722ec4aedabf5fa6",
+      "gitBlobSha": "ea63089685ac4a80350a98a243187cb63cee9f7c"
+    },
+    {
+      "path": "paintoppresets/deevad 1b eraser large.kpp",
+      "bytes": 26743,
+      "sha256": "d3b4ed384fc5859730827c7ee68e348667bc275d5917697b9b718c6786355036",
+      "gitBlobSha": "5b734eb4a2870a3bd5de9851f71e1c3ac7e6e101"
+    },
+    {
+      "path": "paintoppresets/deevad 1c pencil sketch.kpp",
+      "bytes": 35967,
+      "sha256": "c7282eb24807cb421cd4212fb59242130a33e7c77ece5f38c934f84698dd32f0",
+      "gitBlobSha": "ab2b108e39d2f6bfb3c14620d8f9d20f4e7b9bf3"
+    },
+    {
+      "path": "paintoppresets/deevad 1d pencil.kpp",
+      "bytes": 32933,
+      "sha256": "12840b40791535f621b403fe330271e47d197d426ab7f85089d57cb85bc7bdeb",
+      "gitBlobSha": "0e6aeebd30e0392213b781eeaeeb527da321bfc8"
+    },
+    {
+      "path": "paintoppresets/deevad 1e annotation pen.kpp",
+      "bytes": 43079,
+      "sha256": "ee5cdb55e7bc1cf49bd417c231d4b23ba71a24e0e3c7cb4a76cb2d0850038a72",
+      "gitBlobSha": "0e35a85a48290f127fa060c070179bcc53a893b8"
+    },
+    {
+      "path": "paintoppresets/deevad 1e digital smooth inking.kpp",
+      "bytes": 35646,
+      "sha256": "39f9f38c15d187903afab4ffc645efb23dd94e5bb9c08aeb216135e976400b8f",
+      "gitBlobSha": "2b903a7feda84357d0b6cf1528641919d9c7de94"
+    },
+    {
+      "path": "paintoppresets/deevad 1e inking gpen.kpp",
+      "bytes": 38455,
+      "sha256": "e303971fbb5192079dc583bb455b14f868b0db3d4179c391e84ebead4a5eeace",
+      "gitBlobSha": "c1243061555f10a6e6cd19a49fd8aa81f08215b7"
+    },
+    {
+      "path": "paintoppresets/deevad 1e rigger.kpp",
+      "bytes": 26442,
+      "sha256": "b00ad54c0732d0d8beccfe1d3532128d67f1cf185bd65838f9731806c9e9b31d",
+      "gitBlobSha": "5f0c71a986de560c7776d6f410b9bcf849441efb"
+    },
+    {
+      "path": "paintoppresets/deevad 1f draw brush.kpp",
+      "bytes": 36502,
+      "sha256": "e9f5f53915a980a12e31477b0e347ea39e24ad08a5f677526271a26380dd4bb3",
+      "gitBlobSha": "3685b25c1a60203596309c65d8ba0bcc72ad2b1f"
+    },
+    {
+      "path": "paintoppresets/deevad 2a deform.kpp",
+      "bytes": 31734,
+      "sha256": "226e4d336f0be1d3e91cb9ab92667afdb58a5049f0fa15d310bfa3fa90b4e33c",
+      "gitBlobSha": "87575c9a54d9c65db2427e1b5bf95a8e69c784c0"
+    },
+    {
+      "path": "paintoppresets/deevad 2a paint sketch.kpp",
+      "bytes": 27281,
+      "sha256": "40d473d9d46f491220e1fe21b4c53073b64674b4f6d5130857b210c4263b94ce",
+      "gitBlobSha": "e06443d31bc0fa19127befe3be2f12ef7806207e"
+    },
+    {
+      "path": "paintoppresets/deevad 2b roller.kpp",
+      "bytes": 34638,
+      "sha256": "abfb43a4af241f66bba0718e383c36123631a604f021b8f7bc3a05becc13bc83",
+      "gitBlobSha": "a15bcfcfafdc419e66e34f733f67beb5bfb27536"
+    },
+    {
+      "path": "paintoppresets/deevad 2b used old brush.kpp",
+      "bytes": 45638,
+      "sha256": "3f27f455d6b4556ed64073dd194aad1d58ea63e926221c2a4dd5300a8612f136",
+      "gitBlobSha": "ad19b8b966773ca3bb5b66ff28a046d406102e65"
+    },
+    {
+      "path": "paintoppresets/deevad 2c flat - 100.kpp",
+      "bytes": 36629,
+      "sha256": "0903722641da8ea18ed02377ccee4715cdb449596d99f1e26c9a8febba39bdd2",
+      "gitBlobSha": "a8fec9a00850e89405aecab5995c25ff16f39832"
+    },
+    {
+      "path": "paintoppresets/deevad 2c flat - soft.kpp",
+      "bytes": 38562,
+      "sha256": "96f0aa326781d0806a6f0a9f9673dcd1fd7b8360c6195a7fa62aa6e639885697",
+      "gitBlobSha": "fd0b964de153a3cba67e238e55fc0456c37430f8"
+    },
+    {
+      "path": "paintoppresets/deevad 2c flat.kpp",
+      "bytes": 41277,
+      "sha256": "334ec43a74d7f80672317789ecbd9e6d6c61329c36b32cfc4ede6a1ff96e46fe",
+      "gitBlobSha": "d9ad4a842612bc6329a30e3b3c5eae622f78ead4"
+    },
+    {
+      "path": "paintoppresets/deevad 2c glazing brush.kpp",
+      "bytes": 42485,
+      "sha256": "7b885e85ae379c2fb476f2dc4cd9197af01f021df84ef984aecf462c3a23bc05",
+      "gitBlobSha": "dc9f95b7779b1e8ffc36596da294f5fcd520ea6b"
+    },
+    {
+      "path": "paintoppresets/deevad 2c hair.kpp",
+      "bytes": 38951,
+      "sha256": "ca374da1d00fb104580dbc5292ef70765f45bd6187992b47709b98e4fd88c1de",
+      "gitBlobSha": "eb09c2715a8299cfc360ea352847e8284a4758dc"
+    },
+    {
+      "path": "paintoppresets/deevad 2d expressive thin.kpp",
+      "bytes": 40950,
+      "sha256": "c56bb3d9abd786582886b483967ec07605dc7876d94ede85af5a87d6b227629f",
+      "gitBlobSha": "ffa1b4af8ab2d4ee340ade95920b7c009d79fd89"
+    },
+    {
+      "path": "paintoppresets/deevad 2d flat old.kpp",
+      "bytes": 46299,
+      "sha256": "e91a33ea7729ab09d26a48b2ed264dafda9dfff532163d03502ba0d8b61347e8",
+      "gitBlobSha": "7bd140f1fee9cc317e14a6b61a6ea66ab0d21fdb"
+    },
+    {
+      "path": "paintoppresets/deevad 2e big brush flat.kpp",
+      "bytes": 48944,
+      "sha256": "7bece6a79a9ccb6cf399e80d878970a73c8986995605bb8edb6e672fd0af360e",
+      "gitBlobSha": "a199c42000bd4dc01d69c4730b3e9e0bb514eca0"
+    },
+    {
+      "path": "paintoppresets/deevad 2e big brush.kpp",
+      "bytes": 49215,
+      "sha256": "67535967c4011ea7803b7bd87f1d0efb408278370b40a1245906dc33d8fc3dad",
+      "gitBlobSha": "4e8cda2dcde35400f0c0019f01b2280a2f1d9adb"
+    },
+    {
+      "path": "paintoppresets/deevad 2e digital sketch rounded.kpp",
+      "bytes": 36772,
+      "sha256": "1327904beb72d3b9d1a6db1485977f094a0299fb581a6bfb2570d9071aa7f949",
+      "gitBlobSha": "4ecc0b7d1eb1cff4b86eb0a3228f54cdd22341e6"
+    },
+    {
+      "path": "paintoppresets/deevad 2e digital sketch.kpp",
+      "bytes": 37852,
+      "sha256": "13023c3ed1d28889b3aa3cdce50c9c308b733901c19a25433bfdf820edf1ee20",
+      "gitBlobSha": "590fac79965aecf2a569399ef836946185a86fd9"
+    },
+    {
+      "path": "paintoppresets/deevad 2e fill brush.kpp",
+      "bytes": 36537,
+      "sha256": "e4a6032b7ae559622908ea96b0d1ebb85cbc3b2ae81ed284f2188e672d9bd2cc",
+      "gitBlobSha": "a1a07fb22fba622b840a9ef49515b3b9d24440e9"
+    },
+    {
+      "path": "paintoppresets/deevad 2f basic flow.kpp",
+      "bytes": 28430,
+      "sha256": "85193d5dc611cfecd81a645edeb7369f22ed610d5a4548f94014e51a00fa537b",
+      "gitBlobSha": "c0a5c62bb4911d18e8b468226031278b57869f62"
+    },
+    {
+      "path": "paintoppresets/deevad 3a alchemy.kpp",
+      "bytes": 36707,
+      "sha256": "0cbb056bb778a14d62ce8401687c54814d4a787d991a5416c14eaa11f15a9366",
+      "gitBlobSha": "82471003e536ec20c1eea5354c7ba8b73e3a55ee"
+    },
+    {
+      "path": "paintoppresets/deevad 3b paint brush.kpp",
+      "bytes": 39424,
+      "sha256": "494b78885b689c63dc4c1254d1207098d0f3ad834024d91f2674b3c55847fe87",
+      "gitBlobSha": "6e9784533327fdc986d62fc333b7b18a8ab17d03"
+    },
+    {
+      "path": "paintoppresets/deevad 3c blend and paint.kpp",
+      "bytes": 41349,
+      "sha256": "3b3898623e8547d210080088a9207f3cbdf1243da1deff66a6b256589d189a8c",
+      "gitBlobSha": "cbd6a5e6af31a0615c66150fe17ed38e12430a8c"
+    },
+    {
+      "path": "paintoppresets/deevad 3c brush textured wet.kpp",
+      "bytes": 197170,
+      "sha256": "be5d407de2220d9bf72483c8bdf2a631b8d3f7084ae8286e7e26e0c756bf5d66",
+      "gitBlobSha": "ff95a610ec99d13c736acff86afdb9817c001302"
+    },
+    {
+      "path": "paintoppresets/deevad 3d watercolor.kpp",
+      "bytes": 42592,
+      "sha256": "68d3a564bace576178e206bbbc0e19f5aea97217684dfd1a7cfef978a3587967",
+      "gitBlobSha": "69e5af010dd2a2d9e0317728737c2e6030e093cd"
+    },
+    {
+      "path": "paintoppresets/deevad 3e blending.kpp",
+      "bytes": 31339,
+      "sha256": "739e9dedbe5fad76ce8c72590860a058c8b3c742f067cb27062c15a6e6c2d9a6",
+      "gitBlobSha": "6e8822300ef407e9c541f4273325ad04e87a2ea1"
+    },
+    {
+      "path": "paintoppresets/deevad 3f bristtle smear.kpp",
+      "bytes": 196523,
+      "sha256": "375de209bdb970f4da70449e9fb9827a69ab507c2b330806120500ba4464aef8",
+      "gitBlobSha": "5d766175f1c952e20986b1dd43235bdfc34d2627"
+    },
+    {
+      "path": "paintoppresets/deevad 3f smear.kpp",
+      "bytes": 25410,
+      "sha256": "0ada3ca0d04c893f02a8a2b9151e54d5d033ed08e3e5b869527115aaa6d2e929",
+      "gitBlobSha": "e46ba00019642c725dcc7549941d4c08db4a8221"
+    },
+    {
+      "path": "paintoppresets/deevad 4a airbrush.kpp",
+      "bytes": 35631,
+      "sha256": "00b9cd0103ffcebb8bc7d50abf240b7d660947f4c1d8c3d362fb8457c4ed4b18",
+      "gitBlobSha": "726ac51cb79ff351af40eaad097052132fc5346e"
+    },
+    {
+      "path": "paintoppresets/deevad 4b adjust color.kpp",
+      "bytes": 40762,
+      "sha256": "e658bc66f22f320d6a0e39ed2127b5011b82f15f10a430a83feaafa13aacf7aa",
+      "gitBlobSha": "4059276be9c172e992be57fa817d0cc0e2670f41"
+    },
+    {
+      "path": "paintoppresets/deevad 4c adjust lighten.kpp",
+      "bytes": 34055,
+      "sha256": "07cb47cb1263d10eb0247fd284389d6cabb0e046b779ef4baee820a8903f5093",
+      "gitBlobSha": "f555cbb00cea0c2f58c5a3e4e8dbe72653141a0a"
+    },
+    {
+      "path": "paintoppresets/deevad 4d adjust multiply.kpp",
+      "bytes": 32877,
+      "sha256": "d3032fcd88d07abe8876471929f8f148b9b743b9ee10d339e0b28b6251660709",
+      "gitBlobSha": "9cfe2492cdc4b651e67880fac1341fbf2e8a9564"
+    },
+    {
+      "path": "paintoppresets/deevad 4e adjust overlay.kpp",
+      "bytes": 35535,
+      "sha256": "45b7c4d300ffd817f4a89e30c57b224a65f669f3932558942525b6cac5d829e7",
+      "gitBlobSha": "f1ce3f85ca3931096c177a4c4ff0e76dea8e886f"
+    },
+    {
+      "path": "paintoppresets/deevad 4f adjust dodge.kpp",
+      "bytes": 36735,
+      "sha256": "eabc2b24b46db08030592f05a151f7f3aa8082b80f80cdcbaedb215ee016d886",
+      "gitBlobSha": "dc50edcd6b2d8fb876c1bfc0f1a53c36ecbf8861"
+    },
+    {
+      "path": "paintoppresets/deevad 5a clone.kpp",
+      "bytes": 34413,
+      "sha256": "76c6341650d06e6b8cf7f6820f4f9a80735b929a4c22167503989eb419cbfca9",
+      "gitBlobSha": "4a7191284c9429c868a0c081562d03a0d337ab3f"
+    },
+    {
+      "path": "paintoppresets/deevad 5b pixel fixmap.kpp",
+      "bytes": 31495,
+      "sha256": "34815ce03ae7d385598aef529445a3c045f811767deb730d3413a76b74e3ae73",
+      "gitBlobSha": "7734d94483d56ccdfe97859cb26bb2ad70612be7"
+    },
+    {
+      "path": "paintoppresets/deevad 5b pixel.kpp",
+      "bytes": 28233,
+      "sha256": "4160597470f6d8d39db8dd712f9874c8a0d8875764a00392e778b6031a154839",
+      "gitBlobSha": "1e4b1c634af8a47657d3759e3cbd9bf47a5f600e"
+    },
+    {
+      "path": "paintoppresets/deevad 5c screentones.kpp",
+      "bytes": 43493,
+      "sha256": "7fad086d109b971fc843f4069e4cb5e762f608d3ef7d7db3c368f68a3341a129",
+      "gitBlobSha": "cd1bcf48e68dcb4b8fb8498fa735382044abc189"
+    },
+    {
+      "path": "paintoppresets/deevad 5d reptilian texture.kpp",
+      "bytes": 510682,
+      "sha256": "ea865d35cd7ae549c9461d2d66d0712ee42a3ee142131202bf1f00bc5b5a7971",
+      "gitBlobSha": "f33a9eca21ae4f85e911ad97364980b8c479f717"
+    },
+    {
+      "path": "paintoppresets/deevad 5e paper textured.kpp",
+      "bytes": 206631,
+      "sha256": "2214b21aa59fd650205def0e9375520ae8c34aa5bc56a238ce9c8ea93a85d580",
+      "gitBlobSha": "387e85874a0696e10671ef8d7e7eccf5c666732e"
+    },
+    {
+      "path": "paintoppresets/deevad 6a stamp painting touch.kpp",
+      "bytes": 38371,
+      "sha256": "b3897ec1bd3f0a4ab85535b2548129279d5339f7c05fafd344165b2f134fa181",
+      "gitBlobSha": "7f8705394226c83eab18194ff19242927687fae5"
+    },
+    {
+      "path": "paintoppresets/deevad 6b stamp noise.kpp",
+      "bytes": 45125,
+      "sha256": "acb6fb5cd345499efe1a9c0798448b85d2a371d9c8577642d53c743473539979",
+      "gitBlobSha": "be32f8c4945ae89d353337ee07f005303c6e3e1d"
+    },
+    {
+      "path": "paintoppresets/deevad 6c stamp splat.kpp",
+      "bytes": 51568,
+      "sha256": "0f422d6c289816c34f8c2b25b992ec3df012109a0d4d1b7734f56f0722686003",
+      "gitBlobSha": "45207df494b0825ed56802ef6a4e5405bd939989"
+    },
+    {
+      "path": "paintoppresets/deevad 6d stamp drop.kpp",
+      "bytes": 49581,
+      "sha256": "7223674c0c7a82d03201c9d719fc59059b3fa035b6642875aedeadcf59563390",
+      "gitBlobSha": "db99a27cd15df2adbca052937581b46f8f3a29ac"
+    },
+    {
+      "path": "paintoppresets/deevad 6e stylised vegetal.kpp",
+      "bytes": 42831,
+      "sha256": "3effefa6db84043a62d820d38d17a144b51a980844d3b9955e5327ff41e860a8",
+      "gitBlobSha": "401f5cb645ec708497b3fb080dfbc0a70e9b66a9"
+    },
+    {
+      "path": "paintoppresets/deevad 6f stamp herbal stylised.kpp",
+      "bytes": 44591,
+      "sha256": "791b4495656f3105208b2d540e541c2c37fa281b2994feae9fc2abe31b0443aa",
+      "gitBlobSha": "e1240b7fdcb94650089183da6f933cf06055f9de"
+    },
+    {
+      "path": "paintoppresets/deevad 6g stamp herbs.kpp",
+      "bytes": 41749,
+      "sha256": "22abccc9f446d97fc8cf2478ce2c648f6f07834f53adb98049a7edcbb6804b51",
+      "gitBlobSha": "ad99ee2006ae08fcfe0a2f2f02b3bed74a41ebf1"
+    },
+    {
+      "path": "paintoppresets/deevad 6h stamp sparkles.kpp",
+      "bytes": 39813,
+      "sha256": "34dcb66957920539bc79931afa3431d253bf91190c5902b5144db3a4f4f34a27",
+      "gitBlobSha": "bcdafc214751aed7bcf1d5226f0cf3c661012d0f"
+    },
+    {
+      "path": "paintoppresets/deevad 6i stamp crackles.kpp",
+      "bytes": 50938,
+      "sha256": "32a2f54f35194fa07bd75bd59eff5f4ac3446c51ea8e38295ab2eef89dce4144",
+      "gitBlobSha": "40f59fb88aeaaca3edd1888777396f93e3771067"
+    },
+    {
+      "path": "paintoppresets/deevad 6k stamp wood.kpp",
+      "bytes": 215019,
+      "sha256": "8500da23858ac932fa8e9c875c471033a390c15a4e7bf0ad7eee84d183cb3518",
+      "gitBlobSha": "a2b40d85954b374aab23743decdd82316c0d8b5f"
+    },
+    {
+      "path": "paintoppresets/deevad 6l stamp starfield.kpp",
+      "bytes": 39610,
+      "sha256": "9b64e955d4c6d637f3785c9852b34308d869066865b261d50883a74bd84f55d0",
+      "gitBlobSha": "62fe99382181d3d6c146b5a227fe3f8f8a428267"
+    },
+    {
+      "path": "paintoppresets/deevad 6m stamp chain.kpp",
+      "bytes": 40978,
+      "sha256": "57b3618500fc6690d32f0bdace0a74e140fc4a50ffc17368d3937e27a18902bf",
+      "gitBlobSha": "b8c3ddb897b868eb0e2df6b78de40b4cf465747a"
+    },
+    {
+      "path": "paintoppresets/deevad 6n stamp floor particles.kpp",
+      "bytes": 45323,
+      "sha256": "d932039a981816f2509541d61d70e163d08f9f84c631ba86acdf41771fb9a6c2",
+      "gitBlobSha": "0784041520eda7af3c19f95acb21aff2d7823767"
+    },
+    {
+      "path": "paintoppresets/deevad 6n stamp leaves.kpp",
+      "bytes": 41627,
+      "sha256": "977c0a8650be636920cc4e3b21f8541804a8fc2da4f9d3944c98bea1ed15fb1a",
+      "gitBlobSha": "deb5e1e75018fc7cc93972265d09901b3e3729bb"
+    },
+    {
+      "path": "paintoppresets/deevad 6o stamp floor.kpp",
+      "bytes": 47736,
+      "sha256": "2a0b7cce0707bd1d4cb18f7e3fe331fa4b1774f3fd09b1428a59e22e3bab9f5e",
+      "gitBlobSha": "7fd66aa642317e36d74751cc71e2f4b63645d87b"
+    },
+    {
+      "path": "paintoppresets/deevad 6p stamp texture big.kpp",
+      "bytes": 55439,
+      "sha256": "4d1fe8ee34cd4e6e937d8e64d9e5680f9d0a95666e51187dae1f16141e6c201b",
+      "gitBlobSha": "7d76a5272ab2f7d9f5bc473f3886c30b20b64025"
+    },
+    {
+      "path": "paintoppresets/deevad 6q bokeh.kpp",
+      "bytes": 36916,
+      "sha256": "99935ec1f9c3813701bc8940ee022aa82d0f71b0dea756ef8f44ceeddb28f51e",
+      "gitBlobSha": "ae4fa8a5b60719322b99a59d041f1c0fd9867410"
+    },
+    {
+      "path": "palettes/deevad-mini.gpl",
+      "bytes": 2128,
+      "sha256": "6cb433154e6a7505dd0c81fe778875419ce2ef77c2c60f717c8efb03385a6cbe",
+      "gitBlobSha": "97bc628bc67523bdf3d565f4b8f35615b54eb99b"
+    },
+    {
+      "path": "palettes/deevad.gpl",
+      "bytes": 4605,
+      "sha256": "b11d38d920e75e8cc98288e57561068cfbd4d66572b119b4c83066ecec65ccca",
+      "gitBlobSha": "dc378acd4f0ff425a522ca3a6282cea482a1e5e4"
+    },
+    {
+      "path": "patterns/22_texture-reptile.png",
+      "bytes": 250090,
+      "sha256": "16ec709aaed411fb2290d0b0b48086f2887818c44b72aa63af4c8b27b836a0ff",
+      "gitBlobSha": "bb65ecad8b684c5542d2aed06c391f3fa04d79ce"
+    },
+    {
+      "path": "patterns/23-dynamic-screentone-A.png",
+      "bytes": 1044,
+      "sha256": "18b7d8df609399a985872809a35618bfb4e3644553d3a3b2e9204e0f11fa4d41",
+      "gitBlobSha": "e0997b99df6af3b4479d43ac2af8a734925be393"
+    },
+    {
+      "path": "patterns/4-flathack-black55.png",
+      "bytes": 832,
+      "sha256": "e26e062b18d1d2171a393bd28d96e2bbc2327bda4725471870d94f4eb4eafb2b",
+      "gitBlobSha": "d2e573fca67c511a2f027bcc831e4b992d56eb67"
+    },
+    {
+      "path": "patterns/4-paper-soft-grain_testdark-black15.png",
+      "bytes": 89720,
+      "sha256": "68530c3ed90bfc5e72543dabaaa30250fa9bc4aef4d0c628be20fb79b8f687ca",
+      "gitBlobSha": "83307bd4e898a5f732e88345aa996327266d48e4"
+    },
+    {
+      "path": "patterns/4-paper-soft-grain_testdark-black55.png",
+      "bytes": 83488,
+      "sha256": "068fbea36fed3673ad590717fdcec66eac6b64c3a0924a7f50bb2f446544b7ca",
+      "gitBlobSha": "ed475e05aff7129f8a964806714fcd12ce09168a"
+    },
+    {
+      "path": "patterns/flathack.png",
+      "bytes": 719,
+      "sha256": "4591df8c891f60e9706349b4f9b0d5a95c4e54e3628ae51ba13ad3d20214e2b6",
+      "gitBlobSha": "1a41c01f3d53b357ee2b1886352b52ac50e26188"
+    }
+  ]
+}

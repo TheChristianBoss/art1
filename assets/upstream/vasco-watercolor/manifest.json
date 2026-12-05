@@ -1,0 +1,170 @@
+{
+  "source": "https://github.com/vascoalexander/krita-watercolor-set",
+  "commit": "ab899cd1f81f82d8e3039e75bf7c43e62b271669",
+  "license": "CC0-1.0",
+  "note": "Vasco Basqu\u00e9, original watercolor resources; original icons by David Revoy also CC0 per license. Excludes cover artwork and older 2.7 preset variants.",
+  "files": [
+    {
+      "path": "Installation.txt",
+      "bytes": 883,
+      "sha256": "d869af5031d2eefca92c06730a1516fe1817280b25c294cf1ad9c6e6c929ce0a",
+      "gitBlobSha": "cd09c50200b2fc10996ec479f3ba06d76ffc01a8"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AA_WC_Basic.kpp",
+      "bytes": 965849,
+      "sha256": "f0045a9456800b370f47d220c91a27f0bf92b53b04487cb21ffa6120b677e646",
+      "gitBlobSha": "3410d5f05c8a59c044a217122696ec609df822a5"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AB_WC_Fluffy.kpp",
+      "bytes": 970000,
+      "sha256": "4849f017528ec3d8b9bb977dd95a4b94de3942e0d80b1d7addc9cd47ae45f360",
+      "gitBlobSha": "e7ae4bda503381f3e5d131982269e23d6b134f45"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AC_WC_Soft.kpp",
+      "bytes": 966644,
+      "sha256": "b8522513c6dd1c26c775300b2e2e5d622d8bf0eb1248695df8072b93fac5b25c",
+      "gitBlobSha": "3d8ae02c35cc635c2da31711bc4713686b117300"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AD_WC_Details.kpp",
+      "bytes": 949345,
+      "sha256": "46f4fe01f9a1ace135ab72eabe161372bd8da0baaf5ea1b6ccf13421a23f063b",
+      "gitBlobSha": "f79d4198b4420841df50170a9bd5822194ed8115"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AE_WC_Details_Soft_Mix.kpp",
+      "bytes": 960577,
+      "sha256": "6556758352c9a2d0115223154efdf5e27eb6555d4e8ad3d37d6026ea5aa60e92",
+      "gitBlobSha": "2bf5827dc1a1c5ca2994156397620f7cb023fadf"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AF_WC_Scattered_Small.kpp",
+      "bytes": 959796,
+      "sha256": "6cd10a4db7f7b78ce18b4bebe4e6c8ed2d02757104cc4e33f6cf62024cda778b",
+      "gitBlobSha": "fb43644022643c75b383c131b7a523397c065da1"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AG_WC_Scattered_Soft.kpp",
+      "bytes": 973666,
+      "sha256": "1ac57eb359da8713e131456ae0cf902431777a6d782e1745ed6a4d3c71b5469c",
+      "gitBlobSha": "441b0058543aae695dbf7dff7aac87fe19e46dbb"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AH_WC_Scattered_Medium.kpp",
+      "bytes": 973771,
+      "sha256": "fa1887a491303e03512566a97bdd90036e12427af99b0d34046c0471fe58a73d",
+      "gitBlobSha": "caf72bb690acbcca19a02ad8772cadaf90f506c4"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AI_WC_Scattered_Sharp.kpp",
+      "bytes": 980514,
+      "sha256": "5314cb16283c87401b0c2d40d4e7daa37599841ec807608296fb8c54b3d58d57",
+      "gitBlobSha": "31f18f73aaab64dd381e5082fed709821b71a7b0"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AJ_WC_Stains_Soft.kpp",
+      "bytes": 51616,
+      "sha256": "1c637ebeb443769a58b299f20dc4d2ba0304d223b7e21358ff78c2f2fe7d8f25",
+      "gitBlobSha": "b8b22f5003cc86161d7e1e0b30a4e5ce1f09d5d9"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AK_WC_Stains_Medium.kpp",
+      "bytes": 61074,
+      "sha256": "a5353cb1a0b57ceaee51401cfce901f49d94b682d7377d096c3c66162e135281",
+      "gitBlobSha": "1d5cbfd0e0ff9f8c82a9dbd194c553e791104015"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AL_WC_Stains_Sharp.kpp",
+      "bytes": 62196,
+      "sha256": "0ed53c6c447f1e683520b789bfefcc4c85f6f24faa86810313604517c601a1d5",
+      "gitBlobSha": "77fb18147dacff6b1e9dd3b7ac071044792cb734"
+    },
+    {
+      "path": "Krita_2_8/paintoppresets/X9AM_WC_Big_Texture.kpp",
+      "bytes": 52022,
+      "sha256": "d9d13ee397c28dec68f1496a82728cde9971837ef4ec9820a4dabdb0898fb8dc",
+      "gitBlobSha": "1a8ef679d8c6ddaf6b44009a9895c6fb50d6f924"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1352,
+      "sha256": "3fe027bc07c47ea7cac467eb14d3d8a85fb7ef2459ccb738d68d4401f2b326da",
+      "gitBlobSha": "ecd70052329cf1ad1d39b70a906ad63352edb556"
+    },
+    {
+      "path": "brushes/Aqua_016.gbr",
+      "bytes": 331047,
+      "sha256": "fb4c54099cda5ba1fd0164e0d85c6cdaf9a5e6defe27b9d9a946b7435e1e1e5f",
+      "gitBlobSha": "9c9aebe6214c075656853910e02d12126f2a99d4"
+    },
+    {
+      "path": "brushes/Aqua_026.gbr",
+      "bytes": 379934,
+      "sha256": "efef5fb791777656139f04983baebfadc81428d979171c5027f159454db4beb1",
+      "gitBlobSha": "61bcee5329aacfde7af611bad60ec72df21d31d1"
+    },
+    {
+      "path": "brushes/Aqua_046.gbr",
+      "bytes": 347553,
+      "sha256": "36b276d40c19ae168964a689d9526462a2a5deff31afb7972311aa19a4b82275",
+      "gitBlobSha": "6eebe8f274f1ae9f1bc3196d31878bdcffb3676d"
+    },
+    {
+      "path": "brushes/Aqua_053.gbr",
+      "bytes": 186509,
+      "sha256": "2c1e2e20da778ff8fb28cf96f3868a43a12fc9086e08186804ced9654f80ed88",
+      "gitBlobSha": "6c2db19d6cb0dcf0c69e89b42429109fd3a1f92d"
+    },
+    {
+      "path": "brushes/Aqua_066.gbr",
+      "bytes": 55889,
+      "sha256": "b2fb8150f8380bafd3f95db6a0ec02f0bee30668611eeb529afb2a443b301420",
+      "gitBlobSha": "297e3c2220d0ac6a498c885b980807ac939c1327"
+    },
+    {
+      "path": "brushes/Aqua_073.gbr",
+      "bytes": 73988,
+      "sha256": "77c8dafd23e9a5e2b6c1de0e0c2f5982d30c03dd7322b1011d015291f83fd567",
+      "gitBlobSha": "658ebdc48ca9c3749c9906b61bcbcb0962f22e91"
+    },
+    {
+      "path": "brushes/Aqua_081.gbr",
+      "bytes": 282153,
+      "sha256": "cd306913fe4c048131649c6c76227f01e7673df9fc84d28855f5f79b183eede5",
+      "gitBlobSha": "74f2ff9e7d0d8330e93f4e91415317a628e40e26"
+    },
+    {
+      "path": "brushes/Aqua_088.gbr",
+      "bytes": 422806,
+      "sha256": "c7d55f884170854381995f015e6c30b2595bab2f06412dbd734f73adeb456265",
+      "gitBlobSha": "af1b7a350ba8607110f839adadeb8af6c77cb97a"
+    },
+    {
+      "path": "brushes/Aqua_101.gbr",
+      "bytes": 96437,
+      "sha256": "4bffe1c2f69c58976f50b6f82ce7a718c7bcd8c5e4ce7c3462077ec80c5ea58f",
+      "gitBlobSha": "e4c89a5d7f376b9d71af54dfed8b4e5654137f27"
+    },
+    {
+      "path": "brushes/Spiky_000.gbr",
+      "bytes": 88949,
+      "sha256": "a1a4f8ca0ee62c93d149a3ecdff92cb5c43c3892f6bc366451af7fb5b71ba27f",
+      "gitBlobSha": "83cc3cf88ae8ad22971de53460d90ad328614c7e"
+    },
+    {
+      "path": "brushes/Spots034.gbr",
+      "bytes": 142914,
+      "sha256": "e2479c867ccbd8eb8312f2e4f365b0a3bab1f3870be8bf39276fcc6a595389b8",
+      "gitBlobSha": "a97a90ae39f9e568f73b321617659b693df35fe9"
+    },
+    {
+      "path": "license.txt",
+      "bytes": 322,
+      "sha256": "db83f2bbad0a4d0e811ba1bb279920dd6c1b37bd158ec5977d2d1871c420cc8c",
+      "gitBlobSha": "d94bfceb4711f0d77a0abda3c0a3efa69f0fba46"
+    }
+  ]
+}
