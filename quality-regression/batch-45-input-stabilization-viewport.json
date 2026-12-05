@@ -1,0 +1,5398 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results or measured latency.",
+  "interpretation": {
+    "pressure-smoothing": "Normalized scalar exponential moving average seeded with first sample. Weight per event, not time-normalized.",
+    "stroke-stabilization": "Componentwise exponential moving average seeded with first point; not predictive or spline stabilization.",
+    "viewport-transform": "Uniform positive zoom and translation, document and screen coordinates in same axis orientation; no DPI or rotation.",
+    "anchored-zoom": "Adjust translation so the document point under screen anchor remains fixed when zoom changes.",
+    "event-deduplication": "Synthetic stable event IDs; adjacent or stroke-wide identity policy. Never infer duplicate identity merely from equal coordinates or pressure.",
+    "input-schedule": "Ideal periodic input schedule starting at zero, including events at or before duration. No OS coalescing, hardware measurement or end-to-end drawing latency."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "pressure-smoothing": 36,
+    "stroke-stabilization": 25,
+    "viewport-transform": 96,
+    "anchored-zoom": 36,
+    "event-deduplication": 12,
+    "input-schedule": 20
+  },
+  "cases": [
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-0-0",
+      "input": {
+        "pressure": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "weight": 0
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-0-0.125",
+      "input": {
+        "pressure": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        0,
+        0.125,
+        0.109375,
+        0.220703125,
+        0.193115234375
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-0-0.25",
+      "input": {
+        "pressure": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        0,
+        0.25,
+        0.1875,
+        0.390625,
+        0.29296875
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-0-0.5",
+      "input": {
+        "pressure": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        0,
+        0.5,
+        0.25,
+        0.625,
+        0.3125
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-0-0.75",
+      "input": {
+        "pressure": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        0,
+        0.75,
+        0.1875,
+        0.796875,
+        0.19921875
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-0-1",
+      "input": {
+        "pressure": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "weight": 1
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-1-0",
+      "input": {
+        "pressure": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "weight": 0
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-1-0.125",
+      "input": {
+        "pressure": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        0,
+        0.03125,
+        0.08984375,
+        0.17236328125,
+        0.27581787109375
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-1-0.25",
+      "input": {
+        "pressure": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        0,
+        0.0625,
+        0.171875,
+        0.31640625,
+        0.4873046875
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-1-0.5",
+      "input": {
+        "pressure": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        0,
+        0.125,
+        0.3125,
+        0.53125,
+        0.765625
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-1-0.75",
+      "input": {
+        "pressure": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        0,
+        0.1875,
+        0.421875,
+        0.66796875,
+        0.9169921875
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-1-1",
+      "input": {
+        "pressure": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "weight": 1
+      },
+      "expected": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-2-0",
+      "input": {
+        "pressure": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "weight": 0
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-2-0.125",
+      "input": {
+        "pressure": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-2-0.25",
+      "input": {
+        "pressure": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-2-0.5",
+      "input": {
+        "pressure": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-2-0.75",
+      "input": {
+        "pressure": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-2-1",
+      "input": {
+        "pressure": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "weight": 1
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-3-0",
+      "input": {
+        "pressure": [
+          0.2,
+          0.8,
+          0.3,
+          0.9,
+          0.4
+        ],
+        "weight": 0
+      },
+      "expected": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-3-0.125",
+      "input": {
+        "pressure": [
+          0.2,
+          0.8,
+          0.3,
+          0.9,
+          0.4
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        0.2,
+        0.275,
+        0.278125,
+        0.355859375,
+        0.36137695312499996
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-3-0.25",
+      "input": {
+        "pressure": [
+          0.2,
+          0.8,
+          0.3,
+          0.9,
+          0.4
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        0.2,
+        0.35000000000000003,
+        0.3375,
+        0.478125,
+        0.45859375
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-3-0.5",
+      "input": {
+        "pressure": [
+          0.2,
+          0.8,
+          0.3,
+          0.9,
+          0.4
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        0.2,
+        0.5,
+        0.4,
+        0.65,
+        0.525
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-3-0.75",
+      "input": {
+        "pressure": [
+          0.2,
+          0.8,
+          0.3,
+          0.9,
+          0.4
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        0.2,
+        0.6500000000000001,
+        0.3875,
+        0.771875,
+        0.49296875
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-3-1",
+      "input": {
+        "pressure": [
+          0.2,
+          0.8,
+          0.3,
+          0.9,
+          0.4
+        ],
+        "weight": 1
+      },
+      "expected": [
+        0.2,
+        0.8,
+        0.30000000000000004,
+        0.9,
+        0.4
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-4-0",
+      "input": {
+        "pressure": [
+          0
+        ],
+        "weight": 0
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-4-0.125",
+      "input": {
+        "pressure": [
+          0
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-4-0.25",
+      "input": {
+        "pressure": [
+          0
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-4-0.5",
+      "input": {
+        "pressure": [
+          0
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-4-0.75",
+      "input": {
+        "pressure": [
+          0
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-4-1",
+      "input": {
+        "pressure": [
+          0
+        ],
+        "weight": 1
+      },
+      "expected": [
+        0
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-5-0",
+      "input": {
+        "pressure": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weight": 0
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-5-0.125",
+      "input": {
+        "pressure": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        1,
+        0.875,
+        0.765625,
+        0.669921875,
+        0.586181640625
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-5-0.25",
+      "input": {
+        "pressure": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        1,
+        0.75,
+        0.5625,
+        0.421875,
+        0.31640625
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-5-0.5",
+      "input": {
+        "pressure": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        1,
+        0.5,
+        0.25,
+        0.125,
+        0.0625
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-5-0.75",
+      "input": {
+        "pressure": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        1,
+        0.25,
+        0.0625,
+        0.015625,
+        0.00390625
+      ]
+    },
+    {
+      "category": "pressure-smoothing",
+      "id": "pressure-smoothing-5-1",
+      "input": {
+        "pressure": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "weight": 1
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-0-0.125",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0.125,
+          0.25
+        ],
+        [
+          0.359375,
+          0.21875
+        ],
+        [
+          0.689453125,
+          0.44140625
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-0-0.25",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0.25,
+          0.5
+        ],
+        [
+          0.6875,
+          0.375
+        ],
+        [
+          1.265625,
+          0.78125
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-0-0.5",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0.5,
+          1
+        ],
+        [
+          1.25,
+          0.5
+        ],
+        [
+          2.125,
+          1.25
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-0-0.75",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0.75,
+          1.5
+        ],
+        [
+          1.6875,
+          0.375
+        ],
+        [
+          2.671875,
+          1.59375
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-0-1",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "weight": 1
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-1-0.125",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1.25,
+          1.25
+        ],
+        [
+          3.59375,
+          3.59375
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-1-0.25",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          2.5
+        ],
+        [
+          6.875,
+          6.875
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-1-0.5",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          12.5,
+          12.5
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-1-0.75",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          7.5,
+          7.5
+        ],
+        [
+          16.875,
+          16.875
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-1-1",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "weight": 1
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          20,
+          20
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-2-0.125",
+      "input": {
+        "points": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-2-0.25",
+      "input": {
+        "points": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-2-0.5",
+      "input": {
+        "points": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-2-0.75",
+      "input": {
+        "points": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-2-1",
+      "input": {
+        "points": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "weight": 1
+      },
+      "expected": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-3-0.125",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0.125,
+          0
+        ],
+        [
+          0.234375,
+          0.125
+        ],
+        [
+          0.455078125,
+          0.234375
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-3-0.25",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0.25,
+          0
+        ],
+        [
+          0.4375,
+          0.25
+        ],
+        [
+          0.828125,
+          0.4375
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-3-0.5",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0.5,
+          0
+        ],
+        [
+          0.75,
+          0.5
+        ],
+        [
+          1.375,
+          0.75
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-3-0.75",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0.75,
+          0
+        ],
+        [
+          0.9375,
+          0.75
+        ],
+        [
+          1.734375,
+          0.9375
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-3-1",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "weight": 1
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-4-0.125",
+      "input": {
+        "points": [
+          [
+            5,
+            5
+          ]
+        ],
+        "weight": 0.125
+      },
+      "expected": [
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-4-0.25",
+      "input": {
+        "points": [
+          [
+            5,
+            5
+          ]
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-4-0.5",
+      "input": {
+        "points": [
+          [
+            5,
+            5
+          ]
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-4-0.75",
+      "input": {
+        "points": [
+          [
+            5,
+            5
+          ]
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "category": "stroke-stabilization",
+      "id": "stroke-stabilization-4-1",
+      "input": {
+        "points": [
+          [
+            5,
+            5
+          ]
+        ],
+        "weight": 1
+      },
+      "expected": [
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125-0,0-0,0",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          0,
+          0
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125-0,0-0.5,0.25",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          0.0625,
+          0.03125
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125-0,0-1920,1080",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          240,
+          135
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125-0,0--10,5",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -1.25,
+          0.625
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125--50,100-0,0",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          -50,
+          100
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125--50,100-0.5,0.25",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          -49.9375,
+          100.03125
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125--50,100-1920,1080",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          190,
+          235
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125--50,100--10,5",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -51.25,
+          100.625
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125-120,-80-0,0",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          120,
+          -80
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125-120,-80-0.5,0.25",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          120.0625,
+          -79.96875
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125-120,-80-1920,1080",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          360,
+          55
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.125-120,-80--10,5",
+      "input": {
+        "zoom": 0.125,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          118.75,
+          -79.375
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25-0,0-0,0",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          0,
+          0
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25-0,0-0.5,0.25",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          0.125,
+          0.0625
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25-0,0-1920,1080",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          480,
+          270
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25-0,0--10,5",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -2.5,
+          1.25
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25--50,100-0,0",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          -50,
+          100
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25--50,100-0.5,0.25",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          -49.875,
+          100.0625
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25--50,100-1920,1080",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          430,
+          370
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25--50,100--10,5",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -52.5,
+          101.25
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25-120,-80-0,0",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          120,
+          -80
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25-120,-80-0.5,0.25",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          120.125,
+          -79.9375
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25-120,-80-1920,1080",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          600,
+          190
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.25-120,-80--10,5",
+      "input": {
+        "zoom": 0.25,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          117.5,
+          -78.75
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5-0,0-0,0",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          0,
+          0
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5-0,0-0.5,0.25",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          0.25,
+          0.125
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5-0,0-1920,1080",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          960,
+          540
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5-0,0--10,5",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -5,
+          2.5
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5--50,100-0,0",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          -50,
+          100
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5--50,100-0.5,0.25",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          -49.75,
+          100.125
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5--50,100-1920,1080",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          910,
+          640
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5--50,100--10,5",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -55,
+          102.5
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5-120,-80-0,0",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          120,
+          -80
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5-120,-80-0.5,0.25",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          120.25,
+          -79.875
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5-120,-80-1920,1080",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          1080,
+          460
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-0.5-120,-80--10,5",
+      "input": {
+        "zoom": 0.5,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          115,
+          -77.5
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1-0,0-0,0",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          0,
+          0
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1-0,0-0.5,0.25",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          0.5,
+          0.25
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1-0,0-1920,1080",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          1920,
+          1080
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1-0,0--10,5",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -10,
+          5
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1--50,100-0,0",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          -50,
+          100
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1--50,100-0.5,0.25",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          -49.5,
+          100.25
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1--50,100-1920,1080",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          1870,
+          1180
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1--50,100--10,5",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -60,
+          105
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1-120,-80-0,0",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          120,
+          -80
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1-120,-80-0.5,0.25",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          120.5,
+          -79.75
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1-120,-80-1920,1080",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          2040,
+          1000
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-1-120,-80--10,5",
+      "input": {
+        "zoom": 1,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          110,
+          -75
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2-0,0-0,0",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          0,
+          0
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2-0,0-0.5,0.25",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          1,
+          0.5
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2-0,0-1920,1080",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          3840,
+          2160
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2-0,0--10,5",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -20,
+          10
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2--50,100-0,0",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          -50,
+          100
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2--50,100-0.5,0.25",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          -49,
+          100.5
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2--50,100-1920,1080",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          3790,
+          2260
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2--50,100--10,5",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -70,
+          110
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2-120,-80-0,0",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          120,
+          -80
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2-120,-80-0.5,0.25",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          121,
+          -79.5
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2-120,-80-1920,1080",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          3960,
+          2080
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-2-120,-80--10,5",
+      "input": {
+        "zoom": 2,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          100,
+          -70
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4-0,0-0,0",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          0,
+          0
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4-0,0-0.5,0.25",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          2,
+          1
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4-0,0-1920,1080",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          7680,
+          4320
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4-0,0--10,5",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -40,
+          20
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4--50,100-0,0",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          -50,
+          100
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4--50,100-0.5,0.25",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          -48,
+          101
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4--50,100-1920,1080",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          7630,
+          4420
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4--50,100--10,5",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -90,
+          120
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4-120,-80-0,0",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          120,
+          -80
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4-120,-80-0.5,0.25",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          122,
+          -79
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4-120,-80-1920,1080",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          7800,
+          4240
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-4-120,-80--10,5",
+      "input": {
+        "zoom": 4,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          80,
+          -60
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8-0,0-0,0",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          0,
+          0
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8-0,0-0.5,0.25",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          4,
+          2
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8-0,0-1920,1080",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          15360,
+          8640
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8-0,0--10,5",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -80,
+          40
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8--50,100-0,0",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          -50,
+          100
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8--50,100-0.5,0.25",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          -46,
+          102
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8--50,100-1920,1080",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          15310,
+          8740
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8--50,100--10,5",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -130,
+          140
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8-120,-80-0,0",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          120,
+          -80
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8-120,-80-0.5,0.25",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          124,
+          -78
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8-120,-80-1920,1080",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          15480,
+          8560
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-8-120,-80--10,5",
+      "input": {
+        "zoom": 8,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          40,
+          -40
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16-0,0-0,0",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          0,
+          0
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16-0,0-0.5,0.25",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          8,
+          4
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16-0,0-1920,1080",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          30720,
+          17280
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16-0,0--10,5",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          0,
+          0
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -160,
+          80
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16--50,100-0,0",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          -50,
+          100
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16--50,100-0.5,0.25",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          -42,
+          104
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16--50,100-1920,1080",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          30670,
+          17380
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16--50,100--10,5",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          -50,
+          100
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -210,
+          180
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16-120,-80-0,0",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "screen": [
+          120,
+          -80
+        ],
+        "roundTrip": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16-120,-80-0.5,0.25",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          0.5,
+          0.25
+        ]
+      },
+      "expected": {
+        "screen": [
+          128,
+          -76
+        ],
+        "roundTrip": [
+          0.5,
+          0.25
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16-120,-80-1920,1080",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "screen": [
+          30840,
+          17200
+        ],
+        "roundTrip": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "viewport-transform",
+      "id": "viewport-transform-16-120,-80--10,5",
+      "input": {
+        "zoom": 16,
+        "pan": [
+          120,
+          -80
+        ],
+        "documentPoint": [
+          -10,
+          5
+        ]
+      },
+      "expected": {
+        "screen": [
+          -40,
+          0
+        ],
+        "roundTrip": [
+          -10,
+          5
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-0.125-0,0",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 0.125,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          10,
+          -15
+        ],
+        "documentAnchor": [
+          -80,
+          120
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-0.125-100,200",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 0.125,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          60,
+          85
+        ],
+        "documentAnchor": [
+          320,
+          920
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-0.125-0.5,0.75",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 0.125,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          10.25,
+          -14.625
+        ],
+        "documentAnchor": [
+          -78,
+          123
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-0.5-0,0",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 0.5,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          40,
+          -60
+        ],
+        "documentAnchor": [
+          -80,
+          120
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-0.5-100,200",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 0.5,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          -60,
+          -260
+        ],
+        "documentAnchor": [
+          320,
+          920
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-0.5-0.5,0.75",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 0.5,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          39.5,
+          -60.75
+        ],
+        "documentAnchor": [
+          -78,
+          123
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-2-0,0",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 2,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          160,
+          -240
+        ],
+        "documentAnchor": [
+          -80,
+          120
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-2-100,200",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 2,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          -540,
+          -1640
+        ],
+        "documentAnchor": [
+          320,
+          920
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-2-0.5,0.75",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 2,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          156.5,
+          -245.25
+        ],
+        "documentAnchor": [
+          -78,
+          123
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-8-0,0",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 8,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          640,
+          -960
+        ],
+        "documentAnchor": [
+          -80,
+          120
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-8-100,200",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 8,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          -2460,
+          -7160
+        ],
+        "documentAnchor": [
+          320,
+          920
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-0.25-8-0.5,0.75",
+      "input": {
+        "zoom": 0.25,
+        "newZoom": 8,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          624.5,
+          -983.25
+        ],
+        "documentAnchor": [
+          -78,
+          123
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-0.125-0,0",
+      "input": {
+        "zoom": 1,
+        "newZoom": 0.125,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          2.5,
+          -3.75
+        ],
+        "documentAnchor": [
+          -20,
+          30
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-0.125-100,200",
+      "input": {
+        "zoom": 1,
+        "newZoom": 0.125,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          90,
+          171.25
+        ],
+        "documentAnchor": [
+          80,
+          230
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-0.125-0.5,0.75",
+      "input": {
+        "zoom": 1,
+        "newZoom": 0.125,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          2.9375,
+          -3.09375
+        ],
+        "documentAnchor": [
+          -19.5,
+          30.75
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-0.5-0,0",
+      "input": {
+        "zoom": 1,
+        "newZoom": 0.5,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          10,
+          -15
+        ],
+        "documentAnchor": [
+          -20,
+          30
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-0.5-100,200",
+      "input": {
+        "zoom": 1,
+        "newZoom": 0.5,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          60,
+          85
+        ],
+        "documentAnchor": [
+          80,
+          230
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-0.5-0.5,0.75",
+      "input": {
+        "zoom": 1,
+        "newZoom": 0.5,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          10.25,
+          -14.625
+        ],
+        "documentAnchor": [
+          -19.5,
+          30.75
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-2-0,0",
+      "input": {
+        "zoom": 1,
+        "newZoom": 2,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          40,
+          -60
+        ],
+        "documentAnchor": [
+          -20,
+          30
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-2-100,200",
+      "input": {
+        "zoom": 1,
+        "newZoom": 2,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          -60,
+          -260
+        ],
+        "documentAnchor": [
+          80,
+          230
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-2-0.5,0.75",
+      "input": {
+        "zoom": 1,
+        "newZoom": 2,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          39.5,
+          -60.75
+        ],
+        "documentAnchor": [
+          -19.5,
+          30.75
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-8-0,0",
+      "input": {
+        "zoom": 1,
+        "newZoom": 8,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          160,
+          -240
+        ],
+        "documentAnchor": [
+          -20,
+          30
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-8-100,200",
+      "input": {
+        "zoom": 1,
+        "newZoom": 8,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          -540,
+          -1640
+        ],
+        "documentAnchor": [
+          80,
+          230
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-1-8-0.5,0.75",
+      "input": {
+        "zoom": 1,
+        "newZoom": 8,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          156.5,
+          -245.25
+        ],
+        "documentAnchor": [
+          -19.5,
+          30.75
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-0.125-0,0",
+      "input": {
+        "zoom": 4,
+        "newZoom": 0.125,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          0.625,
+          -0.9375
+        ],
+        "documentAnchor": [
+          -5,
+          7.5
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-0.125-100,200",
+      "input": {
+        "zoom": 4,
+        "newZoom": 0.125,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          97.5,
+          192.8125
+        ],
+        "documentAnchor": [
+          20,
+          57.5
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-0.125-0.5,0.75",
+      "input": {
+        "zoom": 4,
+        "newZoom": 0.125,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          1.109375,
+          -0.2109375
+        ],
+        "documentAnchor": [
+          -4.875,
+          7.6875
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-0.5-0,0",
+      "input": {
+        "zoom": 4,
+        "newZoom": 0.5,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          2.5,
+          -3.75
+        ],
+        "documentAnchor": [
+          -5,
+          7.5
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-0.5-100,200",
+      "input": {
+        "zoom": 4,
+        "newZoom": 0.5,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          90,
+          171.25
+        ],
+        "documentAnchor": [
+          20,
+          57.5
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-0.5-0.5,0.75",
+      "input": {
+        "zoom": 4,
+        "newZoom": 0.5,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          2.9375,
+          -3.09375
+        ],
+        "documentAnchor": [
+          -4.875,
+          7.6875
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-2-0,0",
+      "input": {
+        "zoom": 4,
+        "newZoom": 2,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          10,
+          -15
+        ],
+        "documentAnchor": [
+          -5,
+          7.5
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-2-100,200",
+      "input": {
+        "zoom": 4,
+        "newZoom": 2,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          60,
+          85
+        ],
+        "documentAnchor": [
+          20,
+          57.5
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-2-0.5,0.75",
+      "input": {
+        "zoom": 4,
+        "newZoom": 2,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          10.25,
+          -14.625
+        ],
+        "documentAnchor": [
+          -4.875,
+          7.6875
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-8-0,0",
+      "input": {
+        "zoom": 4,
+        "newZoom": 8,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "newPan": [
+          40,
+          -60
+        ],
+        "documentAnchor": [
+          -5,
+          7.5
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-8-100,200",
+      "input": {
+        "zoom": 4,
+        "newZoom": 8,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "newPan": [
+          -60,
+          -260
+        ],
+        "documentAnchor": [
+          20,
+          57.5
+        ]
+      }
+    },
+    {
+      "category": "anchored-zoom",
+      "id": "anchored-zoom-4-8-0.5,0.75",
+      "input": {
+        "zoom": 4,
+        "newZoom": 8,
+        "pan": [
+          20,
+          -30
+        ],
+        "anchor": [
+          0.5,
+          0.75
+        ]
+      },
+      "expected": {
+        "newPan": [
+          39.5,
+          -60.75
+        ],
+        "documentAnchor": [
+          -4.875,
+          7.6875
+        ]
+      }
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-0-adjacent",
+      "input": {
+        "eventIds": [
+          "a",
+          "a",
+          "b",
+          "b",
+          "c"
+        ],
+        "policy": "adjacent"
+      },
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-0-stroke-wide",
+      "input": {
+        "eventIds": [
+          "a",
+          "a",
+          "b",
+          "b",
+          "c"
+        ],
+        "policy": "stroke-wide"
+      },
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-1-adjacent",
+      "input": {
+        "eventIds": [
+          "a",
+          "b",
+          "a",
+          "c"
+        ],
+        "policy": "adjacent"
+      },
+      "expected": [
+        "a",
+        "b",
+        "a",
+        "c"
+      ]
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-1-stroke-wide",
+      "input": {
+        "eventIds": [
+          "a",
+          "b",
+          "a",
+          "c"
+        ],
+        "policy": "stroke-wide"
+      },
+      "expected": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-2-adjacent",
+      "input": {
+        "eventIds": [
+          "a"
+        ],
+        "policy": "adjacent"
+      },
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-2-stroke-wide",
+      "input": {
+        "eventIds": [
+          "a"
+        ],
+        "policy": "stroke-wide"
+      },
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-3-adjacent",
+      "input": {
+        "eventIds": [],
+        "policy": "adjacent"
+      },
+      "expected": []
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-3-stroke-wide",
+      "input": {
+        "eventIds": [],
+        "policy": "stroke-wide"
+      },
+      "expected": []
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-4-adjacent",
+      "input": {
+        "eventIds": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "policy": "adjacent"
+      },
+      "expected": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-4-stroke-wide",
+      "input": {
+        "eventIds": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "policy": "stroke-wide"
+      },
+      "expected": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-5-adjacent",
+      "input": {
+        "eventIds": [
+          "a",
+          "a",
+          "a"
+        ],
+        "policy": "adjacent"
+      },
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "category": "event-deduplication",
+      "id": "event-deduplication-5-stroke-wide",
+      "input": {
+        "eventIds": [
+          "a",
+          "a",
+          "a"
+        ],
+        "policy": "stroke-wide"
+      },
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-60-16",
+      "input": {
+        "hz": 60,
+        "durationMs": 16
+      },
+      "expected": {
+        "count": 1,
+        "firstMs": 0,
+        "lastMs": 0,
+        "intervalMs": 16.666666666666668
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-60-50",
+      "input": {
+        "hz": 60,
+        "durationMs": 50
+      },
+      "expected": {
+        "count": 4,
+        "firstMs": 0,
+        "lastMs": 50,
+        "intervalMs": 16.666666666666668
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-60-100",
+      "input": {
+        "hz": 60,
+        "durationMs": 100
+      },
+      "expected": {
+        "count": 7,
+        "firstMs": 0,
+        "lastMs": 100,
+        "intervalMs": 16.666666666666668
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-60-500",
+      "input": {
+        "hz": 60,
+        "durationMs": 500
+      },
+      "expected": {
+        "count": 31,
+        "firstMs": 0,
+        "lastMs": 500,
+        "intervalMs": 16.666666666666668
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-120-16",
+      "input": {
+        "hz": 120,
+        "durationMs": 16
+      },
+      "expected": {
+        "count": 2,
+        "firstMs": 0,
+        "lastMs": 8.333333333333334,
+        "intervalMs": 8.333333333333334
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-120-50",
+      "input": {
+        "hz": 120,
+        "durationMs": 50
+      },
+      "expected": {
+        "count": 7,
+        "firstMs": 0,
+        "lastMs": 50,
+        "intervalMs": 8.333333333333334
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-120-100",
+      "input": {
+        "hz": 120,
+        "durationMs": 100
+      },
+      "expected": {
+        "count": 13,
+        "firstMs": 0,
+        "lastMs": 100,
+        "intervalMs": 8.333333333333334
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-120-500",
+      "input": {
+        "hz": 120,
+        "durationMs": 500
+      },
+      "expected": {
+        "count": 61,
+        "firstMs": 0,
+        "lastMs": 500,
+        "intervalMs": 8.333333333333334
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-240-16",
+      "input": {
+        "hz": 240,
+        "durationMs": 16
+      },
+      "expected": {
+        "count": 4,
+        "firstMs": 0,
+        "lastMs": 12.5,
+        "intervalMs": 4.166666666666667
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-240-50",
+      "input": {
+        "hz": 240,
+        "durationMs": 50
+      },
+      "expected": {
+        "count": 13,
+        "firstMs": 0,
+        "lastMs": 50,
+        "intervalMs": 4.166666666666667
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-240-100",
+      "input": {
+        "hz": 240,
+        "durationMs": 100
+      },
+      "expected": {
+        "count": 25,
+        "firstMs": 0,
+        "lastMs": 100,
+        "intervalMs": 4.166666666666667
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-240-500",
+      "input": {
+        "hz": 240,
+        "durationMs": 500
+      },
+      "expected": {
+        "count": 121,
+        "firstMs": 0,
+        "lastMs": 500,
+        "intervalMs": 4.166666666666667
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-480-16",
+      "input": {
+        "hz": 480,
+        "durationMs": 16
+      },
+      "expected": {
+        "count": 8,
+        "firstMs": 0,
+        "lastMs": 14.583333333333334,
+        "intervalMs": 2.0833333333333335
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-480-50",
+      "input": {
+        "hz": 480,
+        "durationMs": 50
+      },
+      "expected": {
+        "count": 25,
+        "firstMs": 0,
+        "lastMs": 50,
+        "intervalMs": 2.0833333333333335
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-480-100",
+      "input": {
+        "hz": 480,
+        "durationMs": 100
+      },
+      "expected": {
+        "count": 49,
+        "firstMs": 0,
+        "lastMs": 100,
+        "intervalMs": 2.0833333333333335
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-480-500",
+      "input": {
+        "hz": 480,
+        "durationMs": 500
+      },
+      "expected": {
+        "count": 241,
+        "firstMs": 0,
+        "lastMs": 500,
+        "intervalMs": 2.0833333333333335
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-1000-16",
+      "input": {
+        "hz": 1000,
+        "durationMs": 16
+      },
+      "expected": {
+        "count": 17,
+        "firstMs": 0,
+        "lastMs": 16,
+        "intervalMs": 1
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-1000-50",
+      "input": {
+        "hz": 1000,
+        "durationMs": 50
+      },
+      "expected": {
+        "count": 51,
+        "firstMs": 0,
+        "lastMs": 50,
+        "intervalMs": 1
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-1000-100",
+      "input": {
+        "hz": 1000,
+        "durationMs": 100
+      },
+      "expected": {
+        "count": 101,
+        "firstMs": 0,
+        "lastMs": 100,
+        "intervalMs": 1
+      }
+    },
+    {
+      "category": "input-schedule",
+      "id": "input-schedule-1000-500",
+      "input": {
+        "hz": 1000,
+        "durationMs": 500
+      },
+      "expected": {
+        "count": 501,
+        "firstMs": 0,
+        "lastMs": 500,
+        "intervalMs": 1
+      }
+    }
+  ]
+}
