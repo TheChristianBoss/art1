@@ -1,0 +1,7413 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results.",
+  "interpretation": {
+    "line-distance": "Euclidean closest point on a closed segment, including degenerate point segments; no rasterization.",
+    "ellipse": "Parametric ellipse in mathematical y-up coordinates, positive angle counterclockwise.",
+    "regular-polygon": "Vertices on a circumcircle centered at origin in mathematical y-up coordinates, counterclockwise; no fill rule.",
+    "bezier": "Quadratic or cubic de Casteljau evaluation on [0,1]; no adaptive tessellation.",
+    "rounded-radius": "Uniform nonnegative corner radius capped at half the smaller dimension.",
+    "stroke-cap-bounds": "Continuous bounding rectangle [x,y,width,height] for horizontal positive-length stroke, centered on y=0; not cap rasterization.",
+    "miter-join": "Tip distance from vertex along outer bisector, divided by half stroke width for ratio; bevel fallback above limit. Straight 180-degree case is limiting geometry.",
+    "rectangle-coverage": "Exact area intersection of axis-aligned rectangle with unit pixel; no curved edge antialiasing."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "line-distance": 30,
+    "ellipse": 64,
+    "regular-polygon": 54,
+    "bezier": 28,
+    "rounded-radius": 24,
+    "stroke-cap-bounds": 27,
+    "miter-join": 72,
+    "rectangle-coverage": 60
+  },
+  "cases": [
+    {
+      "category": "line-distance",
+      "id": "line-distance-0-0,0",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          0
+        ],
+        "point": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          0
+        ],
+        "distance": 0
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-0-1,0",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          0
+        ],
+        "point": [
+          1,
+          0
+        ]
+      },
+      "expected": {
+        "closest": [
+          1,
+          0
+        ],
+        "distance": 0
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-0-0,1",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          0
+        ],
+        "point": [
+          0,
+          1
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          0
+        ],
+        "distance": 1
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-0-2,3",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          0
+        ],
+        "point": [
+          2,
+          3
+        ]
+      },
+      "expected": {
+        "closest": [
+          2,
+          0
+        ],
+        "distance": 3
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-0--1,-2",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          0
+        ],
+        "point": [
+          -1,
+          -2
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          0
+        ],
+        "distance": 2.23606797749979
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-0-5,5",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          0
+        ],
+        "point": [
+          5,
+          5
+        ]
+      },
+      "expected": {
+        "closest": [
+          4,
+          0
+        ],
+        "distance": 5.099019513592785
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-1-0,0",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          0,
+          4
+        ],
+        "point": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          0
+        ],
+        "distance": 0
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-1-1,0",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          0,
+          4
+        ],
+        "point": [
+          1,
+          0
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          0
+        ],
+        "distance": 1
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-1-0,1",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          0,
+          4
+        ],
+        "point": [
+          0,
+          1
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          1
+        ],
+        "distance": 0
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-1-2,3",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          0,
+          4
+        ],
+        "point": [
+          2,
+          3
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          3
+        ],
+        "distance": 2
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-1--1,-2",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          0,
+          4
+        ],
+        "point": [
+          -1,
+          -2
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          0
+        ],
+        "distance": 2.23606797749979
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-1-5,5",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          0,
+          4
+        ],
+        "point": [
+          5,
+          5
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          4
+        ],
+        "distance": 5.099019513592785
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-2-0,0",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          4
+        ],
+        "point": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          0
+        ],
+        "distance": 0
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-2-1,0",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          4
+        ],
+        "point": [
+          1,
+          0
+        ]
+      },
+      "expected": {
+        "closest": [
+          0.5,
+          0.5
+        ],
+        "distance": 0.7071067811865476
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-2-0,1",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          4
+        ],
+        "point": [
+          0,
+          1
+        ]
+      },
+      "expected": {
+        "closest": [
+          0.5,
+          0.5
+        ],
+        "distance": 0.7071067811865476
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-2-2,3",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          4
+        ],
+        "point": [
+          2,
+          3
+        ]
+      },
+      "expected": {
+        "closest": [
+          2.5,
+          2.5
+        ],
+        "distance": 0.7071067811865476
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-2--1,-2",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          4
+        ],
+        "point": [
+          -1,
+          -2
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          0
+        ],
+        "distance": 2.23606797749979
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-2-5,5",
+      "input": {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          4,
+          4
+        ],
+        "point": [
+          5,
+          5
+        ]
+      },
+      "expected": {
+        "closest": [
+          4,
+          4
+        ],
+        "distance": 1.4142135623730951
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-3-0,0",
+      "input": {
+        "start": [
+          2,
+          3
+        ],
+        "end": [
+          -2,
+          1
+        ],
+        "point": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "closest": [
+          -0.7999999999999998,
+          1.6
+        ],
+        "distance": 1.788854381999832
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-3-1,0",
+      "input": {
+        "start": [
+          2,
+          3
+        ],
+        "end": [
+          -2,
+          1
+        ],
+        "point": [
+          1,
+          0
+        ]
+      },
+      "expected": {
+        "closest": [
+          0,
+          2
+        ],
+        "distance": 2.23606797749979
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-3-0,1",
+      "input": {
+        "start": [
+          2,
+          3
+        ],
+        "end": [
+          -2,
+          1
+        ],
+        "point": [
+          0,
+          1
+        ]
+      },
+      "expected": {
+        "closest": [
+          -0.3999999999999999,
+          1.8
+        ],
+        "distance": 0.894427190999916
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-3-2,3",
+      "input": {
+        "start": [
+          2,
+          3
+        ],
+        "end": [
+          -2,
+          1
+        ],
+        "point": [
+          2,
+          3
+        ]
+      },
+      "expected": {
+        "closest": [
+          2,
+          3
+        ],
+        "distance": 0
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-3--1,-2",
+      "input": {
+        "start": [
+          2,
+          3
+        ],
+        "end": [
+          -2,
+          1
+        ],
+        "point": [
+          -1,
+          -2
+        ]
+      },
+      "expected": {
+        "closest": [
+          -2,
+          1
+        ],
+        "distance": 3.1622776601683795
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-3-5,5",
+      "input": {
+        "start": [
+          2,
+          3
+        ],
+        "end": [
+          -2,
+          1
+        ],
+        "point": [
+          5,
+          5
+        ]
+      },
+      "expected": {
+        "closest": [
+          2,
+          3
+        ],
+        "distance": 3.6055512754639896
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-4-0,0",
+      "input": {
+        "start": [
+          1,
+          1
+        ],
+        "end": [
+          1,
+          1
+        ],
+        "point": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "closest": [
+          1,
+          1
+        ],
+        "distance": 1.4142135623730951
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-4-1,0",
+      "input": {
+        "start": [
+          1,
+          1
+        ],
+        "end": [
+          1,
+          1
+        ],
+        "point": [
+          1,
+          0
+        ]
+      },
+      "expected": {
+        "closest": [
+          1,
+          1
+        ],
+        "distance": 1
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-4-0,1",
+      "input": {
+        "start": [
+          1,
+          1
+        ],
+        "end": [
+          1,
+          1
+        ],
+        "point": [
+          0,
+          1
+        ]
+      },
+      "expected": {
+        "closest": [
+          1,
+          1
+        ],
+        "distance": 1
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-4-2,3",
+      "input": {
+        "start": [
+          1,
+          1
+        ],
+        "end": [
+          1,
+          1
+        ],
+        "point": [
+          2,
+          3
+        ]
+      },
+      "expected": {
+        "closest": [
+          1,
+          1
+        ],
+        "distance": 2.23606797749979
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-4--1,-2",
+      "input": {
+        "start": [
+          1,
+          1
+        ],
+        "end": [
+          1,
+          1
+        ],
+        "point": [
+          -1,
+          -2
+        ]
+      },
+      "expected": {
+        "closest": [
+          1,
+          1
+        ],
+        "distance": 3.6055512754639896
+      }
+    },
+    {
+      "category": "line-distance",
+      "id": "line-distance-4-5,5",
+      "input": {
+        "start": [
+          1,
+          1
+        ],
+        "end": [
+          1,
+          1
+        ],
+        "point": [
+          5,
+          5
+        ]
+      },
+      "expected": {
+        "closest": [
+          1,
+          1
+        ],
+        "distance": 5.656854249492381
+      }
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-0,0-0",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        1,
+        0
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-0,0-30",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        0.8660254037844387,
+        0.49999999999999994
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-0,0-45",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        0.7071067811865476,
+        0.7071067811865475
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-0,0-90",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        6.123233995736766e-17,
+        1
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-0,0-135",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-0,0-180",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        -1,
+        1.2246467991473532e-16
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-0,0-270",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        -1.8369701987210297e-16,
+        -1
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-0,0-360",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 360
+      },
+      "expected": [
+        1,
+        -2.4492935982947064e-16
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-2,3-0",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        3,
+        3
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-2,3-30",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        2.866025403784439,
+        3.5
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-2,3-45",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        2.7071067811865475,
+        3.7071067811865475
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-2,3-90",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        2,
+        4
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-2,3-135",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        1.2928932188134525,
+        3.7071067811865475
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-2,3-180",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        1,
+        3
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-2,3-270",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        1.9999999999999998,
+        2
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-1-1-2,3-360",
+      "input": {
+        "radii": [
+          1,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 360
+      },
+      "expected": [
+        3,
+        2.9999999999999996
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-0,0-0",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        2,
+        0
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-0,0-30",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        1.7320508075688774,
+        0.49999999999999994
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-0,0-45",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        1.4142135623730951,
+        0.7071067811865475
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-0,0-90",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        1.2246467991473532e-16,
+        1
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-0,0-135",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        -1.414213562373095,
+        0.7071067811865476
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-0,0-180",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        -2,
+        1.2246467991473532e-16
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-0,0-270",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        -3.6739403974420594e-16,
+        -1
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-0,0-360",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 360
+      },
+      "expected": [
+        2,
+        -2.4492935982947064e-16
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-2,3-0",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        4,
+        3
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-2,3-30",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        3.7320508075688776,
+        3.5
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-2,3-45",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        3.414213562373095,
+        3.7071067811865475
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-2,3-90",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        2,
+        4
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-2,3-135",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        0.5857864376269051,
+        3.7071067811865475
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-2,3-180",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        0,
+        3
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-2,3-270",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        1.9999999999999996,
+        2
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-2-1-2,3-360",
+      "input": {
+        "radii": [
+          2,
+          1
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 360
+      },
+      "expected": [
+        4,
+        2.9999999999999996
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-0,0-0",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        3,
+        0
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-0,0-30",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        2.598076211353316,
+        2.4999999999999996
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-0,0-45",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        2.121320343559643,
+        3.5355339059327373
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-0,0-90",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        1.8369701987210297e-16,
+        5
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-0,0-135",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        -2.1213203435596424,
+        3.5355339059327378
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-0,0-180",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        -3,
+        6.123233995736766e-16
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-0,0-270",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        -5.51091059616309e-16,
+        -5
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-0,0-360",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 360
+      },
+      "expected": [
+        3,
+        -1.2246467991473533e-15
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-2,3-0",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        5,
+        3
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-2,3-30",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        4.598076211353316,
+        5.5
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-2,3-45",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        4.121320343559643,
+        6.535533905932738
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-2,3-90",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        2,
+        8
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-2,3-135",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        -0.12132034355964239,
+        6.535533905932738
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-2,3-180",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        -1,
+        3.0000000000000004
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-2,3-270",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        1.9999999999999996,
+        -2
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-3-5-2,3-360",
+      "input": {
+        "radii": [
+          3,
+          5
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 360
+      },
+      "expected": [
+        5,
+        2.9999999999999987
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-0,0-0",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        8,
+        0
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-0,0-30",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        6.92820323027551,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-0,0-45",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        5.656854249492381,
+        1.414213562373095
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-0,0-90",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        4.898587196589413e-16,
+        2
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-0,0-135",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        -5.65685424949238,
+        1.4142135623730951
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-0,0-180",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        -8,
+        2.4492935982947064e-16
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-0,0-270",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        -1.4695761589768238e-15,
+        -2
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-0,0-360",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "degrees": 360
+      },
+      "expected": [
+        8,
+        -4.898587196589413e-16
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-2,3-0",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        10,
+        3
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-2,3-30",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        8.92820323027551,
+        4
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-2,3-45",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        7.656854249492381,
+        4.414213562373095
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-2,3-90",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        2.0000000000000004,
+        5
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-2,3-135",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        -3.6568542494923797,
+        4.414213562373095
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-2,3-180",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        -6,
+        3.0000000000000004
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-2,3-270",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        1.9999999999999984,
+        1
+      ]
+    },
+    {
+      "category": "ellipse",
+      "id": "ellipse-8-2-2,3-360",
+      "input": {
+        "radii": [
+          8,
+          2
+        ],
+        "center": [
+          2,
+          3
+        ],
+        "degrees": 360
+      },
+      "expected": [
+        10,
+        2.9999999999999996
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-3-1-0",
+      "input": {
+        "sides": 3,
+        "radius": 1,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        [
+          -0.5000000000000004,
+          -0.8660254037844384
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-3-1-30",
+      "input": {
+        "sides": 3,
+        "radius": 1,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          -0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          -1.8369701987210297e-16,
+          -1
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-3-1-90",
+      "input": {
+        "sides": 3,
+        "radius": 1,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-17,
+          1
+        ],
+        [
+          -0.8660254037844386,
+          -0.5000000000000001
+        ],
+        [
+          0.8660254037844384,
+          -0.5000000000000004
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-3-10-0",
+      "input": {
+        "sides": 3,
+        "radius": 10,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          10,
+          0
+        ],
+        [
+          -4.999999999999998,
+          8.660254037844387
+        ],
+        [
+          -5.000000000000004,
+          -8.660254037844384
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-3-10-30",
+      "input": {
+        "sides": 3,
+        "radius": 10,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          -8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          -1.8369701987210296e-15,
+          -10
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-3-10-90",
+      "input": {
+        "sides": 3,
+        "radius": 10,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-16,
+          10
+        ],
+        [
+          -8.660254037844386,
+          -5.000000000000001
+        ],
+        [
+          8.660254037844384,
+          -5.000000000000004
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-3-100-0",
+      "input": {
+        "sides": 3,
+        "radius": 100,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          100,
+          0
+        ],
+        [
+          -49.99999999999998,
+          86.60254037844388
+        ],
+        [
+          -50.00000000000004,
+          -86.60254037844383
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-3-100-30",
+      "input": {
+        "sides": 3,
+        "radius": 100,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          -86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          -1.8369701987210297e-14,
+          -100
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-3-100-90",
+      "input": {
+        "sides": 3,
+        "radius": 100,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-15,
+          100
+        ],
+        [
+          -86.60254037844386,
+          -50.000000000000014
+        ],
+        [
+          86.60254037844383,
+          -50.00000000000004
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-4-1-0",
+      "input": {
+        "sides": 4,
+        "radius": 1,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          6.123233995736766e-17,
+          1
+        ],
+        [
+          -1,
+          1.2246467991473532e-16
+        ],
+        [
+          -1.8369701987210297e-16,
+          -1
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-4-1-30",
+      "input": {
+        "sides": 4,
+        "radius": 1,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        [
+          -0.8660254037844386,
+          -0.5000000000000001
+        ],
+        [
+          0.5000000000000001,
+          -0.8660254037844386
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-4-1-90",
+      "input": {
+        "sides": 4,
+        "radius": 1,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-17,
+          1
+        ],
+        [
+          -1,
+          1.2246467991473532e-16
+        ],
+        [
+          -1.8369701987210297e-16,
+          -1
+        ],
+        [
+          1,
+          -2.4492935982947064e-16
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-4-10-0",
+      "input": {
+        "sides": 4,
+        "radius": 10,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          10,
+          0
+        ],
+        [
+          6.123233995736766e-16,
+          10
+        ],
+        [
+          -10,
+          1.2246467991473533e-15
+        ],
+        [
+          -1.8369701987210296e-15,
+          -10
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-4-10-30",
+      "input": {
+        "sides": 4,
+        "radius": 10,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          -4.999999999999998,
+          8.660254037844387
+        ],
+        [
+          -8.660254037844386,
+          -5.000000000000001
+        ],
+        [
+          5.000000000000001,
+          -8.660254037844386
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-4-10-90",
+      "input": {
+        "sides": 4,
+        "radius": 10,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-16,
+          10
+        ],
+        [
+          -10,
+          1.2246467991473533e-15
+        ],
+        [
+          -1.8369701987210296e-15,
+          -10
+        ],
+        [
+          10,
+          -2.4492935982947065e-15
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-4-100-0",
+      "input": {
+        "sides": 4,
+        "radius": 100,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          100,
+          0
+        ],
+        [
+          6.123233995736766e-15,
+          100
+        ],
+        [
+          -100,
+          1.2246467991473532e-14
+        ],
+        [
+          -1.8369701987210297e-14,
+          -100
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-4-100-30",
+      "input": {
+        "sides": 4,
+        "radius": 100,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          -49.99999999999998,
+          86.60254037844388
+        ],
+        [
+          -86.60254037844386,
+          -50.000000000000014
+        ],
+        [
+          50.000000000000014,
+          -86.60254037844386
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-4-100-90",
+      "input": {
+        "sides": 4,
+        "radius": 100,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-15,
+          100
+        ],
+        [
+          -100,
+          1.2246467991473532e-14
+        ],
+        [
+          -1.8369701987210297e-14,
+          -100
+        ],
+        [
+          100,
+          -2.4492935982947064e-14
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-5-1-0",
+      "input": {
+        "sides": 5,
+        "radius": 1,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0.30901699437494745,
+          0.9510565162951535
+        ],
+        [
+          -0.8090169943749473,
+          0.5877852522924732
+        ],
+        [
+          -0.8090169943749476,
+          -0.587785252292473
+        ],
+        [
+          0.30901699437494723,
+          -0.9510565162951536
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-5-1-30",
+      "input": {
+        "sides": 5,
+        "radius": 1,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          -0.20791169081775912,
+          0.9781476007338057
+        ],
+        [
+          -0.9945218953682733,
+          0.10452846326765373
+        ],
+        [
+          -0.4067366430758001,
+          -0.913545457642601
+        ],
+        [
+          0.7431448254773942,
+          -0.6691306063588581
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-5-1-90",
+      "input": {
+        "sides": 5,
+        "radius": 1,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-17,
+          1
+        ],
+        [
+          -0.9510565162951535,
+          0.3090169943749475
+        ],
+        [
+          -0.5877852522924732,
+          -0.8090169943749473
+        ],
+        [
+          0.5877852522924729,
+          -0.8090169943749476
+        ],
+        [
+          0.9510565162951536,
+          0.3090169943749472
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-5-10-0",
+      "input": {
+        "sides": 5,
+        "radius": 10,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          10,
+          0
+        ],
+        [
+          3.0901699437494745,
+          9.510565162951535
+        ],
+        [
+          -8.090169943749473,
+          5.877852522924733
+        ],
+        [
+          -8.090169943749476,
+          -5.87785252292473
+        ],
+        [
+          3.0901699437494723,
+          -9.510565162951536
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-5-10-30",
+      "input": {
+        "sides": 5,
+        "radius": 10,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          -2.0791169081775913,
+          9.781476007338057
+        ],
+        [
+          -9.945218953682733,
+          1.0452846326765373
+        ],
+        [
+          -4.067366430758001,
+          -9.13545457642601
+        ],
+        [
+          7.431448254773942,
+          -6.6913060635885815
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-5-10-90",
+      "input": {
+        "sides": 5,
+        "radius": 10,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-16,
+          10
+        ],
+        [
+          -9.510565162951535,
+          3.090169943749475
+        ],
+        [
+          -5.877852522924733,
+          -8.090169943749473
+        ],
+        [
+          5.877852522924729,
+          -8.090169943749476
+        ],
+        [
+          9.510565162951536,
+          3.090169943749472
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-5-100-0",
+      "input": {
+        "sides": 5,
+        "radius": 100,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          100,
+          0
+        ],
+        [
+          30.901699437494745,
+          95.10565162951535
+        ],
+        [
+          -80.90169943749473,
+          58.77852522924732
+        ],
+        [
+          -80.90169943749476,
+          -58.7785252292473
+        ],
+        [
+          30.901699437494724,
+          -95.10565162951536
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-5-100-30",
+      "input": {
+        "sides": 5,
+        "radius": 100,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          -20.791169081775912,
+          97.81476007338057
+        ],
+        [
+          -99.45218953682733,
+          10.452846326765373
+        ],
+        [
+          -40.67366430758001,
+          -91.3545457642601
+        ],
+        [
+          74.31448254773943,
+          -66.91306063588581
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-5-100-90",
+      "input": {
+        "sides": 5,
+        "radius": 100,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-15,
+          100
+        ],
+        [
+          -95.10565162951535,
+          30.901699437494752
+        ],
+        [
+          -58.77852522924732,
+          -80.90169943749473
+        ],
+        [
+          58.77852522924729,
+          -80.90169943749476
+        ],
+        [
+          95.10565162951536,
+          30.901699437494717
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-6-1-0",
+      "input": {
+        "sides": 6,
+        "radius": 1,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0.5000000000000001,
+          0.8660254037844386
+        ],
+        [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        [
+          -1,
+          1.2246467991473532e-16
+        ],
+        [
+          -0.5000000000000004,
+          -0.8660254037844384
+        ],
+        [
+          0.5000000000000001,
+          -0.8660254037844386
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-6-1-30",
+      "input": {
+        "sides": 6,
+        "radius": 1,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          6.123233995736766e-17,
+          1
+        ],
+        [
+          -0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          -0.8660254037844386,
+          -0.5000000000000001
+        ],
+        [
+          -1.8369701987210297e-16,
+          -1
+        ],
+        [
+          0.8660254037844384,
+          -0.5000000000000004
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-6-1-90",
+      "input": {
+        "sides": 6,
+        "radius": 1,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-17,
+          1
+        ],
+        [
+          -0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          -0.8660254037844386,
+          -0.5000000000000001
+        ],
+        [
+          -1.8369701987210297e-16,
+          -1
+        ],
+        [
+          0.8660254037844384,
+          -0.5000000000000004
+        ],
+        [
+          0.866025403784439,
+          0.4999999999999993
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-6-10-0",
+      "input": {
+        "sides": 6,
+        "radius": 10,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          10,
+          0
+        ],
+        [
+          5.000000000000001,
+          8.660254037844386
+        ],
+        [
+          -4.999999999999998,
+          8.660254037844387
+        ],
+        [
+          -10,
+          1.2246467991473533e-15
+        ],
+        [
+          -5.000000000000004,
+          -8.660254037844384
+        ],
+        [
+          5.000000000000001,
+          -8.660254037844386
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-6-10-30",
+      "input": {
+        "sides": 6,
+        "radius": 10,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          6.123233995736766e-16,
+          10
+        ],
+        [
+          -8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          -8.660254037844386,
+          -5.000000000000001
+        ],
+        [
+          -1.8369701987210296e-15,
+          -10
+        ],
+        [
+          8.660254037844384,
+          -5.000000000000004
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-6-10-90",
+      "input": {
+        "sides": 6,
+        "radius": 10,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-16,
+          10
+        ],
+        [
+          -8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          -8.660254037844386,
+          -5.000000000000001
+        ],
+        [
+          -1.8369701987210296e-15,
+          -10
+        ],
+        [
+          8.660254037844384,
+          -5.000000000000004
+        ],
+        [
+          8.66025403784439,
+          4.999999999999993
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-6-100-0",
+      "input": {
+        "sides": 6,
+        "radius": 100,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          100,
+          0
+        ],
+        [
+          50.000000000000014,
+          86.60254037844386
+        ],
+        [
+          -49.99999999999998,
+          86.60254037844388
+        ],
+        [
+          -100,
+          1.2246467991473532e-14
+        ],
+        [
+          -50.00000000000004,
+          -86.60254037844383
+        ],
+        [
+          50.000000000000014,
+          -86.60254037844386
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-6-100-30",
+      "input": {
+        "sides": 6,
+        "radius": 100,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          6.123233995736766e-15,
+          100
+        ],
+        [
+          -86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          -86.60254037844386,
+          -50.000000000000014
+        ],
+        [
+          -1.8369701987210297e-14,
+          -100
+        ],
+        [
+          86.60254037844383,
+          -50.00000000000004
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-6-100-90",
+      "input": {
+        "sides": 6,
+        "radius": 100,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-15,
+          100
+        ],
+        [
+          -86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          -86.60254037844386,
+          -50.000000000000014
+        ],
+        [
+          -1.8369701987210297e-14,
+          -100
+        ],
+        [
+          86.60254037844383,
+          -50.00000000000004
+        ],
+        [
+          86.6025403784439,
+          49.99999999999993
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-8-1-0",
+      "input": {
+        "sides": 8,
+        "radius": 1,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0.7071067811865476,
+          0.7071067811865475
+        ],
+        [
+          6.123233995736766e-17,
+          1
+        ],
+        [
+          -0.7071067811865475,
+          0.7071067811865476
+        ],
+        [
+          -1,
+          1.2246467991473532e-16
+        ],
+        [
+          -0.7071067811865477,
+          -0.7071067811865475
+        ],
+        [
+          -1.8369701987210297e-16,
+          -1
+        ],
+        [
+          0.7071067811865474,
+          -0.7071067811865477
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-8-1-30",
+      "input": {
+        "sides": 8,
+        "radius": 1,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          0.25881904510252074,
+          0.9659258262890683
+        ],
+        [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        [
+          -0.9659258262890682,
+          0.258819045102521
+        ],
+        [
+          -0.8660254037844386,
+          -0.5000000000000001
+        ],
+        [
+          -0.25881904510252063,
+          -0.9659258262890683
+        ],
+        [
+          0.5000000000000001,
+          -0.8660254037844386
+        ],
+        [
+          0.9659258262890683,
+          -0.2588190451025207
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-8-1-90",
+      "input": {
+        "sides": 8,
+        "radius": 1,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-17,
+          1
+        ],
+        [
+          -0.7071067811865475,
+          0.7071067811865476
+        ],
+        [
+          -1,
+          1.2246467991473532e-16
+        ],
+        [
+          -0.7071067811865477,
+          -0.7071067811865475
+        ],
+        [
+          -1.8369701987210297e-16,
+          -1
+        ],
+        [
+          0.7071067811865474,
+          -0.7071067811865477
+        ],
+        [
+          1,
+          -2.4492935982947064e-16
+        ],
+        [
+          0.7071067811865483,
+          0.7071067811865467
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-8-10-0",
+      "input": {
+        "sides": 8,
+        "radius": 10,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          10,
+          0
+        ],
+        [
+          7.0710678118654755,
+          7.071067811865475
+        ],
+        [
+          6.123233995736766e-16,
+          10
+        ],
+        [
+          -7.071067811865475,
+          7.0710678118654755
+        ],
+        [
+          -10,
+          1.2246467991473533e-15
+        ],
+        [
+          -7.071067811865477,
+          -7.071067811865475
+        ],
+        [
+          -1.8369701987210296e-15,
+          -10
+        ],
+        [
+          7.071067811865474,
+          -7.071067811865477
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-8-10-30",
+      "input": {
+        "sides": 8,
+        "radius": 10,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          2.5881904510252074,
+          9.659258262890683
+        ],
+        [
+          -4.999999999999998,
+          8.660254037844387
+        ],
+        [
+          -9.659258262890681,
+          2.58819045102521
+        ],
+        [
+          -8.660254037844386,
+          -5.000000000000001
+        ],
+        [
+          -2.5881904510252065,
+          -9.659258262890683
+        ],
+        [
+          5.000000000000001,
+          -8.660254037844386
+        ],
+        [
+          9.659258262890683,
+          -2.588190451025207
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-8-10-90",
+      "input": {
+        "sides": 8,
+        "radius": 10,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-16,
+          10
+        ],
+        [
+          -7.071067811865475,
+          7.0710678118654755
+        ],
+        [
+          -10,
+          1.2246467991473533e-15
+        ],
+        [
+          -7.071067811865477,
+          -7.071067811865475
+        ],
+        [
+          -1.8369701987210296e-15,
+          -10
+        ],
+        [
+          7.071067811865474,
+          -7.071067811865477
+        ],
+        [
+          10,
+          -2.4492935982947065e-15
+        ],
+        [
+          7.0710678118654835,
+          7.071067811865467
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-8-100-0",
+      "input": {
+        "sides": 8,
+        "radius": 100,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          100,
+          0
+        ],
+        [
+          70.71067811865476,
+          70.71067811865474
+        ],
+        [
+          6.123233995736766e-15,
+          100
+        ],
+        [
+          -70.71067811865474,
+          70.71067811865476
+        ],
+        [
+          -100,
+          1.2246467991473532e-14
+        ],
+        [
+          -70.71067811865477,
+          -70.71067811865474
+        ],
+        [
+          -1.8369701987210297e-14,
+          -100
+        ],
+        [
+          70.71067811865474,
+          -70.71067811865477
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-8-100-30",
+      "input": {
+        "sides": 8,
+        "radius": 100,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          25.881904510252074,
+          96.59258262890683
+        ],
+        [
+          -49.99999999999998,
+          86.60254037844388
+        ],
+        [
+          -96.59258262890683,
+          25.881904510252102
+        ],
+        [
+          -86.60254037844386,
+          -50.000000000000014
+        ],
+        [
+          -25.881904510252063,
+          -96.59258262890683
+        ],
+        [
+          50.000000000000014,
+          -86.60254037844386
+        ],
+        [
+          96.59258262890683,
+          -25.881904510252067
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-8-100-90",
+      "input": {
+        "sides": 8,
+        "radius": 100,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-15,
+          100
+        ],
+        [
+          -70.71067811865474,
+          70.71067811865476
+        ],
+        [
+          -100,
+          1.2246467991473532e-14
+        ],
+        [
+          -70.71067811865477,
+          -70.71067811865474
+        ],
+        [
+          -1.8369701987210297e-14,
+          -100
+        ],
+        [
+          70.71067811865474,
+          -70.71067811865477
+        ],
+        [
+          100,
+          -2.4492935982947064e-14
+        ],
+        [
+          70.71067811865484,
+          70.71067811865467
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-12-1-0",
+      "input": {
+        "sides": 12,
+        "radius": 1,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          0.5000000000000001,
+          0.8660254037844386
+        ],
+        [
+          6.123233995736766e-17,
+          1
+        ],
+        [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        [
+          -0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          -1,
+          1.2246467991473532e-16
+        ],
+        [
+          -0.8660254037844386,
+          -0.5000000000000001
+        ],
+        [
+          -0.5000000000000004,
+          -0.8660254037844384
+        ],
+        [
+          -1.8369701987210297e-16,
+          -1
+        ],
+        [
+          0.5000000000000001,
+          -0.8660254037844386
+        ],
+        [
+          0.8660254037844384,
+          -0.5000000000000004
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-12-1-30",
+      "input": {
+        "sides": 12,
+        "radius": 1,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          0.5000000000000001,
+          0.8660254037844386
+        ],
+        [
+          6.123233995736766e-17,
+          1
+        ],
+        [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        [
+          -0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          -1,
+          1.2246467991473532e-16
+        ],
+        [
+          -0.8660254037844386,
+          -0.5000000000000001
+        ],
+        [
+          -0.5000000000000004,
+          -0.8660254037844384
+        ],
+        [
+          -1.8369701987210297e-16,
+          -1
+        ],
+        [
+          0.5000000000000001,
+          -0.8660254037844386
+        ],
+        [
+          0.8660254037844384,
+          -0.5000000000000004
+        ],
+        [
+          1,
+          -2.4492935982947064e-16
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-12-1-90",
+      "input": {
+        "sides": 12,
+        "radius": 1,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-17,
+          1
+        ],
+        [
+          -0.4999999999999998,
+          0.8660254037844387
+        ],
+        [
+          -0.8660254037844387,
+          0.49999999999999994
+        ],
+        [
+          -1,
+          1.2246467991473532e-16
+        ],
+        [
+          -0.8660254037844386,
+          -0.5000000000000001
+        ],
+        [
+          -0.5000000000000004,
+          -0.8660254037844384
+        ],
+        [
+          -1.8369701987210297e-16,
+          -1
+        ],
+        [
+          0.5000000000000001,
+          -0.8660254037844386
+        ],
+        [
+          0.8660254037844384,
+          -0.5000000000000004
+        ],
+        [
+          1,
+          -2.4492935982947064e-16
+        ],
+        [
+          0.866025403784439,
+          0.4999999999999993
+        ],
+        [
+          0.4999999999999997,
+          0.8660254037844388
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-12-10-0",
+      "input": {
+        "sides": 12,
+        "radius": 10,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          10,
+          0
+        ],
+        [
+          8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          5.000000000000001,
+          8.660254037844386
+        ],
+        [
+          6.123233995736766e-16,
+          10
+        ],
+        [
+          -4.999999999999998,
+          8.660254037844387
+        ],
+        [
+          -8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          -10,
+          1.2246467991473533e-15
+        ],
+        [
+          -8.660254037844386,
+          -5.000000000000001
+        ],
+        [
+          -5.000000000000004,
+          -8.660254037844384
+        ],
+        [
+          -1.8369701987210296e-15,
+          -10
+        ],
+        [
+          5.000000000000001,
+          -8.660254037844386
+        ],
+        [
+          8.660254037844384,
+          -5.000000000000004
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-12-10-30",
+      "input": {
+        "sides": 12,
+        "radius": 10,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          5.000000000000001,
+          8.660254037844386
+        ],
+        [
+          6.123233995736766e-16,
+          10
+        ],
+        [
+          -4.999999999999998,
+          8.660254037844387
+        ],
+        [
+          -8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          -10,
+          1.2246467991473533e-15
+        ],
+        [
+          -8.660254037844386,
+          -5.000000000000001
+        ],
+        [
+          -5.000000000000004,
+          -8.660254037844384
+        ],
+        [
+          -1.8369701987210296e-15,
+          -10
+        ],
+        [
+          5.000000000000001,
+          -8.660254037844386
+        ],
+        [
+          8.660254037844384,
+          -5.000000000000004
+        ],
+        [
+          10,
+          -2.4492935982947065e-15
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-12-10-90",
+      "input": {
+        "sides": 12,
+        "radius": 10,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-16,
+          10
+        ],
+        [
+          -4.999999999999998,
+          8.660254037844387
+        ],
+        [
+          -8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          -10,
+          1.2246467991473533e-15
+        ],
+        [
+          -8.660254037844386,
+          -5.000000000000001
+        ],
+        [
+          -5.000000000000004,
+          -8.660254037844384
+        ],
+        [
+          -1.8369701987210296e-15,
+          -10
+        ],
+        [
+          5.000000000000001,
+          -8.660254037844386
+        ],
+        [
+          8.660254037844384,
+          -5.000000000000004
+        ],
+        [
+          10,
+          -2.4492935982947065e-15
+        ],
+        [
+          8.66025403784439,
+          4.999999999999993
+        ],
+        [
+          4.999999999999997,
+          8.660254037844389
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-12-100-0",
+      "input": {
+        "sides": 12,
+        "radius": 100,
+        "startDegrees": 0
+      },
+      "expected": [
+        [
+          100,
+          0
+        ],
+        [
+          86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          50.000000000000014,
+          86.60254037844386
+        ],
+        [
+          6.123233995736766e-15,
+          100
+        ],
+        [
+          -49.99999999999998,
+          86.60254037844388
+        ],
+        [
+          -86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          -100,
+          1.2246467991473532e-14
+        ],
+        [
+          -86.60254037844386,
+          -50.000000000000014
+        ],
+        [
+          -50.00000000000004,
+          -86.60254037844383
+        ],
+        [
+          -1.8369701987210297e-14,
+          -100
+        ],
+        [
+          50.000000000000014,
+          -86.60254037844386
+        ],
+        [
+          86.60254037844383,
+          -50.00000000000004
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-12-100-30",
+      "input": {
+        "sides": 12,
+        "radius": 100,
+        "startDegrees": 30
+      },
+      "expected": [
+        [
+          86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          50.000000000000014,
+          86.60254037844386
+        ],
+        [
+          6.123233995736766e-15,
+          100
+        ],
+        [
+          -49.99999999999998,
+          86.60254037844388
+        ],
+        [
+          -86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          -100,
+          1.2246467991473532e-14
+        ],
+        [
+          -86.60254037844386,
+          -50.000000000000014
+        ],
+        [
+          -50.00000000000004,
+          -86.60254037844383
+        ],
+        [
+          -1.8369701987210297e-14,
+          -100
+        ],
+        [
+          50.000000000000014,
+          -86.60254037844386
+        ],
+        [
+          86.60254037844383,
+          -50.00000000000004
+        ],
+        [
+          100,
+          -2.4492935982947064e-14
+        ]
+      ]
+    },
+    {
+      "category": "regular-polygon",
+      "id": "regular-polygon-12-100-90",
+      "input": {
+        "sides": 12,
+        "radius": 100,
+        "startDegrees": 90
+      },
+      "expected": [
+        [
+          6.123233995736766e-15,
+          100
+        ],
+        [
+          -49.99999999999998,
+          86.60254037844388
+        ],
+        [
+          -86.60254037844388,
+          49.99999999999999
+        ],
+        [
+          -100,
+          1.2246467991473532e-14
+        ],
+        [
+          -86.60254037844386,
+          -50.000000000000014
+        ],
+        [
+          -50.00000000000004,
+          -86.60254037844383
+        ],
+        [
+          -1.8369701987210297e-14,
+          -100
+        ],
+        [
+          50.000000000000014,
+          -86.60254037844386
+        ],
+        [
+          86.60254037844383,
+          -50.00000000000004
+        ],
+        [
+          100,
+          -2.4492935982947064e-14
+        ],
+        [
+          86.6025403784439,
+          49.99999999999993
+        ],
+        [
+          49.99999999999997,
+          86.60254037844388
+        ]
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-0-0",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-0-0.125",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0.125
+      },
+      "expected": [
+        0.5,
+        0.875
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-0-0.25",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0.25
+      },
+      "expected": [
+        1,
+        1.5
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-0-0.5",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0.5
+      },
+      "expected": [
+        2,
+        2
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-0-0.75",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0.75
+      },
+      "expected": [
+        3,
+        1.5
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-0-0.875",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0.875
+      },
+      "expected": [
+        3.5,
+        0.875
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-0-1",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 1
+      },
+      "expected": [
+        4,
+        0
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-1-0",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            -2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-1-0.125",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            -2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0.125
+      },
+      "expected": [
+        0.41796875,
+        1.353515625
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-1-0.25",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            -2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0.25
+      },
+      "expected": [
+        0.90625,
+        1.828125
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-1-0.5",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            -2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0.5
+      },
+      "expected": [
+        2,
+        1.125
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-1-0.75",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            -2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0.75
+      },
+      "expected": [
+        3.09375,
+        -0.140625
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-1-0.875",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            -2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 0.875
+      },
+      "expected": [
+        3.58203125,
+        -0.369140625
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-1-1",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            -2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "t": 1
+      },
+      "expected": [
+        4,
+        0
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-2-0",
+      "input": {
+        "controlPoints": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "t": 0
+      },
+      "expected": [
+        2,
+        2
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-2-0.125",
+      "input": {
+        "controlPoints": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "t": 0.125
+      },
+      "expected": [
+        2,
+        2
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-2-0.25",
+      "input": {
+        "controlPoints": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "t": 0.25
+      },
+      "expected": [
+        2,
+        2
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-2-0.5",
+      "input": {
+        "controlPoints": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "t": 0.5
+      },
+      "expected": [
+        2,
+        2
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-2-0.75",
+      "input": {
+        "controlPoints": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "t": 0.75
+      },
+      "expected": [
+        2,
+        2
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-2-0.875",
+      "input": {
+        "controlPoints": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "t": 0.875
+      },
+      "expected": [
+        2,
+        2
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-2-1",
+      "input": {
+        "controlPoints": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "t": 1
+      },
+      "expected": [
+        2,
+        2
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-3-0",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "t": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-3-0.125",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "t": 0.125
+      },
+      "expected": [
+        0.375,
+        0.375
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-3-0.25",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "t": 0.25
+      },
+      "expected": [
+        0.75,
+        0.75
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-3-0.5",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "t": 0.5
+      },
+      "expected": [
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-3-0.75",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "t": 0.75
+      },
+      "expected": [
+        2.25,
+        2.25
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-3-0.875",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "t": 0.875
+      },
+      "expected": [
+        2.625,
+        2.625
+      ]
+    },
+    {
+      "category": "bezier",
+      "id": "bezier-3-1",
+      "input": {
+        "controlPoints": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "t": 1
+      },
+      "expected": [
+        3,
+        3
+      ]
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-1-1-0",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "radius": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-1-1-0.5",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "radius": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-1-1-1",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "radius": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-1-1-2",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "radius": 2
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-1-1-5",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "radius": 5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-1-1-10",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "radius": 10
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-4-8-0",
+      "input": {
+        "width": 4,
+        "height": 8,
+        "radius": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-4-8-0.5",
+      "input": {
+        "width": 4,
+        "height": 8,
+        "radius": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-4-8-1",
+      "input": {
+        "width": 4,
+        "height": 8,
+        "radius": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-4-8-2",
+      "input": {
+        "width": 4,
+        "height": 8,
+        "radius": 2
+      },
+      "expected": 2
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-4-8-5",
+      "input": {
+        "width": 4,
+        "height": 8,
+        "radius": 5
+      },
+      "expected": 2
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-4-8-10",
+      "input": {
+        "width": 4,
+        "height": 8,
+        "radius": 10
+      },
+      "expected": 2
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-8-4-0",
+      "input": {
+        "width": 8,
+        "height": 4,
+        "radius": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-8-4-0.5",
+      "input": {
+        "width": 8,
+        "height": 4,
+        "radius": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-8-4-1",
+      "input": {
+        "width": 8,
+        "height": 4,
+        "radius": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-8-4-2",
+      "input": {
+        "width": 8,
+        "height": 4,
+        "radius": 2
+      },
+      "expected": 2
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-8-4-5",
+      "input": {
+        "width": 8,
+        "height": 4,
+        "radius": 5
+      },
+      "expected": 2
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-8-4-10",
+      "input": {
+        "width": 8,
+        "height": 4,
+        "radius": 10
+      },
+      "expected": 2
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-10-10-0",
+      "input": {
+        "width": 10,
+        "height": 10,
+        "radius": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-10-10-0.5",
+      "input": {
+        "width": 10,
+        "height": 10,
+        "radius": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-10-10-1",
+      "input": {
+        "width": 10,
+        "height": 10,
+        "radius": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-10-10-2",
+      "input": {
+        "width": 10,
+        "height": 10,
+        "radius": 2
+      },
+      "expected": 2
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-10-10-5",
+      "input": {
+        "width": 10,
+        "height": 10,
+        "radius": 5
+      },
+      "expected": 5
+    },
+    {
+      "category": "rounded-radius",
+      "id": "rounded-radius-10-10-10",
+      "input": {
+        "width": 10,
+        "height": 10,
+        "radius": 10
+      },
+      "expected": 5
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-1-0.5-butt",
+      "input": {
+        "length": 1,
+        "width": 0.5,
+        "cap": "butt"
+      },
+      "expected": [
+        0,
+        -0.25,
+        1,
+        0.5
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-1-0.5-square",
+      "input": {
+        "length": 1,
+        "width": 0.5,
+        "cap": "square"
+      },
+      "expected": [
+        -0.25,
+        -0.25,
+        1.5,
+        0.5
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-1-0.5-round",
+      "input": {
+        "length": 1,
+        "width": 0.5,
+        "cap": "round"
+      },
+      "expected": [
+        -0.25,
+        -0.25,
+        1.5,
+        0.5
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-1-1-butt",
+      "input": {
+        "length": 1,
+        "width": 1,
+        "cap": "butt"
+      },
+      "expected": [
+        0,
+        -0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-1-1-square",
+      "input": {
+        "length": 1,
+        "width": 1,
+        "cap": "square"
+      },
+      "expected": [
+        -0.5,
+        -0.5,
+        2,
+        1
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-1-1-round",
+      "input": {
+        "length": 1,
+        "width": 1,
+        "cap": "round"
+      },
+      "expected": [
+        -0.5,
+        -0.5,
+        2,
+        1
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-1-4-butt",
+      "input": {
+        "length": 1,
+        "width": 4,
+        "cap": "butt"
+      },
+      "expected": [
+        0,
+        -2,
+        1,
+        4
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-1-4-square",
+      "input": {
+        "length": 1,
+        "width": 4,
+        "cap": "square"
+      },
+      "expected": [
+        -2,
+        -2,
+        5,
+        4
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-1-4-round",
+      "input": {
+        "length": 1,
+        "width": 4,
+        "cap": "round"
+      },
+      "expected": [
+        -2,
+        -2,
+        5,
+        4
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-4-0.5-butt",
+      "input": {
+        "length": 4,
+        "width": 0.5,
+        "cap": "butt"
+      },
+      "expected": [
+        0,
+        -0.25,
+        4,
+        0.5
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-4-0.5-square",
+      "input": {
+        "length": 4,
+        "width": 0.5,
+        "cap": "square"
+      },
+      "expected": [
+        -0.25,
+        -0.25,
+        4.5,
+        0.5
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-4-0.5-round",
+      "input": {
+        "length": 4,
+        "width": 0.5,
+        "cap": "round"
+      },
+      "expected": [
+        -0.25,
+        -0.25,
+        4.5,
+        0.5
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-4-1-butt",
+      "input": {
+        "length": 4,
+        "width": 1,
+        "cap": "butt"
+      },
+      "expected": [
+        0,
+        -0.5,
+        4,
+        1
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-4-1-square",
+      "input": {
+        "length": 4,
+        "width": 1,
+        "cap": "square"
+      },
+      "expected": [
+        -0.5,
+        -0.5,
+        5,
+        1
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-4-1-round",
+      "input": {
+        "length": 4,
+        "width": 1,
+        "cap": "round"
+      },
+      "expected": [
+        -0.5,
+        -0.5,
+        5,
+        1
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-4-4-butt",
+      "input": {
+        "length": 4,
+        "width": 4,
+        "cap": "butt"
+      },
+      "expected": [
+        0,
+        -2,
+        4,
+        4
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-4-4-square",
+      "input": {
+        "length": 4,
+        "width": 4,
+        "cap": "square"
+      },
+      "expected": [
+        -2,
+        -2,
+        8,
+        4
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-4-4-round",
+      "input": {
+        "length": 4,
+        "width": 4,
+        "cap": "round"
+      },
+      "expected": [
+        -2,
+        -2,
+        8,
+        4
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-10-0.5-butt",
+      "input": {
+        "length": 10,
+        "width": 0.5,
+        "cap": "butt"
+      },
+      "expected": [
+        0,
+        -0.25,
+        10,
+        0.5
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-10-0.5-square",
+      "input": {
+        "length": 10,
+        "width": 0.5,
+        "cap": "square"
+      },
+      "expected": [
+        -0.25,
+        -0.25,
+        10.5,
+        0.5
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-10-0.5-round",
+      "input": {
+        "length": 10,
+        "width": 0.5,
+        "cap": "round"
+      },
+      "expected": [
+        -0.25,
+        -0.25,
+        10.5,
+        0.5
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-10-1-butt",
+      "input": {
+        "length": 10,
+        "width": 1,
+        "cap": "butt"
+      },
+      "expected": [
+        0,
+        -0.5,
+        10,
+        1
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-10-1-square",
+      "input": {
+        "length": 10,
+        "width": 1,
+        "cap": "square"
+      },
+      "expected": [
+        -0.5,
+        -0.5,
+        11,
+        1
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-10-1-round",
+      "input": {
+        "length": 10,
+        "width": 1,
+        "cap": "round"
+      },
+      "expected": [
+        -0.5,
+        -0.5,
+        11,
+        1
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-10-4-butt",
+      "input": {
+        "length": 10,
+        "width": 4,
+        "cap": "butt"
+      },
+      "expected": [
+        0,
+        -2,
+        10,
+        4
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-10-4-square",
+      "input": {
+        "length": 10,
+        "width": 4,
+        "cap": "square"
+      },
+      "expected": [
+        -2,
+        -2,
+        14,
+        4
+      ]
+    },
+    {
+      "category": "stroke-cap-bounds",
+      "id": "stroke-cap-bounds-10-4-round",
+      "input": {
+        "length": 10,
+        "width": 4,
+        "cap": "round"
+      },
+      "expected": [
+        -2,
+        -2,
+        14,
+        4
+      ]
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-15-1-2",
+      "input": {
+        "interiorDegrees": 15,
+        "width": 1,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 7.66129757554039,
+        "tipDistance": 3.830648787770195,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-15-1-4",
+      "input": {
+        "interiorDegrees": 15,
+        "width": 1,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 7.66129757554039,
+        "tipDistance": 3.830648787770195,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-15-1-10",
+      "input": {
+        "interiorDegrees": 15,
+        "width": 1,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 7.66129757554039,
+        "tipDistance": 3.830648787770195,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-15-2-2",
+      "input": {
+        "interiorDegrees": 15,
+        "width": 2,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 7.66129757554039,
+        "tipDistance": 7.66129757554039,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-15-2-4",
+      "input": {
+        "interiorDegrees": 15,
+        "width": 2,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 7.66129757554039,
+        "tipDistance": 7.66129757554039,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-15-2-10",
+      "input": {
+        "interiorDegrees": 15,
+        "width": 2,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 7.66129757554039,
+        "tipDistance": 7.66129757554039,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-15-8-2",
+      "input": {
+        "interiorDegrees": 15,
+        "width": 8,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 7.66129757554039,
+        "tipDistance": 30.64519030216156,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-15-8-4",
+      "input": {
+        "interiorDegrees": 15,
+        "width": 8,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 7.66129757554039,
+        "tipDistance": 30.64519030216156,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-15-8-10",
+      "input": {
+        "interiorDegrees": 15,
+        "width": 8,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 7.66129757554039,
+        "tipDistance": 30.64519030216156,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-30-1-2",
+      "input": {
+        "interiorDegrees": 30,
+        "width": 1,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 3.8637033051562737,
+        "tipDistance": 1.9318516525781368,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-30-1-4",
+      "input": {
+        "interiorDegrees": 30,
+        "width": 1,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 3.8637033051562737,
+        "tipDistance": 1.9318516525781368,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-30-1-10",
+      "input": {
+        "interiorDegrees": 30,
+        "width": 1,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 3.8637033051562737,
+        "tipDistance": 1.9318516525781368,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-30-2-2",
+      "input": {
+        "interiorDegrees": 30,
+        "width": 2,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 3.8637033051562737,
+        "tipDistance": 3.8637033051562737,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-30-2-4",
+      "input": {
+        "interiorDegrees": 30,
+        "width": 2,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 3.8637033051562737,
+        "tipDistance": 3.8637033051562737,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-30-2-10",
+      "input": {
+        "interiorDegrees": 30,
+        "width": 2,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 3.8637033051562737,
+        "tipDistance": 3.8637033051562737,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-30-8-2",
+      "input": {
+        "interiorDegrees": 30,
+        "width": 8,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 3.8637033051562737,
+        "tipDistance": 15.454813220625095,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-30-8-4",
+      "input": {
+        "interiorDegrees": 30,
+        "width": 8,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 3.8637033051562737,
+        "tipDistance": 15.454813220625095,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-30-8-10",
+      "input": {
+        "interiorDegrees": 30,
+        "width": 8,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 3.8637033051562737,
+        "tipDistance": 15.454813220625095,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-45-1-2",
+      "input": {
+        "interiorDegrees": 45,
+        "width": 1,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 2.613125929752753,
+        "tipDistance": 1.3065629648763766,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-45-1-4",
+      "input": {
+        "interiorDegrees": 45,
+        "width": 1,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 2.613125929752753,
+        "tipDistance": 1.3065629648763766,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-45-1-10",
+      "input": {
+        "interiorDegrees": 45,
+        "width": 1,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 2.613125929752753,
+        "tipDistance": 1.3065629648763766,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-45-2-2",
+      "input": {
+        "interiorDegrees": 45,
+        "width": 2,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 2.613125929752753,
+        "tipDistance": 2.613125929752753,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-45-2-4",
+      "input": {
+        "interiorDegrees": 45,
+        "width": 2,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 2.613125929752753,
+        "tipDistance": 2.613125929752753,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-45-2-10",
+      "input": {
+        "interiorDegrees": 45,
+        "width": 2,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 2.613125929752753,
+        "tipDistance": 2.613125929752753,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-45-8-2",
+      "input": {
+        "interiorDegrees": 45,
+        "width": 8,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 2.613125929752753,
+        "tipDistance": 10.452503719011013,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-45-8-4",
+      "input": {
+        "interiorDegrees": 45,
+        "width": 8,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 2.613125929752753,
+        "tipDistance": 10.452503719011013,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-45-8-10",
+      "input": {
+        "interiorDegrees": 45,
+        "width": 8,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 2.613125929752753,
+        "tipDistance": 10.452503719011013,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-60-1-2",
+      "input": {
+        "interiorDegrees": 60,
+        "width": 1,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 2.0000000000000004,
+        "tipDistance": 1.0000000000000002,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-60-1-4",
+      "input": {
+        "interiorDegrees": 60,
+        "width": 1,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 2.0000000000000004,
+        "tipDistance": 1.0000000000000002,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-60-1-10",
+      "input": {
+        "interiorDegrees": 60,
+        "width": 1,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 2.0000000000000004,
+        "tipDistance": 1.0000000000000002,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-60-2-2",
+      "input": {
+        "interiorDegrees": 60,
+        "width": 2,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 2.0000000000000004,
+        "tipDistance": 2.0000000000000004,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-60-2-4",
+      "input": {
+        "interiorDegrees": 60,
+        "width": 2,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 2.0000000000000004,
+        "tipDistance": 2.0000000000000004,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-60-2-10",
+      "input": {
+        "interiorDegrees": 60,
+        "width": 2,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 2.0000000000000004,
+        "tipDistance": 2.0000000000000004,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-60-8-2",
+      "input": {
+        "interiorDegrees": 60,
+        "width": 8,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 2.0000000000000004,
+        "tipDistance": 8.000000000000002,
+        "join": "bevel"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-60-8-4",
+      "input": {
+        "interiorDegrees": 60,
+        "width": 8,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 2.0000000000000004,
+        "tipDistance": 8.000000000000002,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-60-8-10",
+      "input": {
+        "interiorDegrees": 60,
+        "width": 8,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 2.0000000000000004,
+        "tipDistance": 8.000000000000002,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-90-1-2",
+      "input": {
+        "interiorDegrees": 90,
+        "width": 1,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1.4142135623730951,
+        "tipDistance": 0.7071067811865476,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-90-1-4",
+      "input": {
+        "interiorDegrees": 90,
+        "width": 1,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1.4142135623730951,
+        "tipDistance": 0.7071067811865476,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-90-1-10",
+      "input": {
+        "interiorDegrees": 90,
+        "width": 1,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1.4142135623730951,
+        "tipDistance": 0.7071067811865476,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-90-2-2",
+      "input": {
+        "interiorDegrees": 90,
+        "width": 2,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1.4142135623730951,
+        "tipDistance": 1.4142135623730951,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-90-2-4",
+      "input": {
+        "interiorDegrees": 90,
+        "width": 2,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1.4142135623730951,
+        "tipDistance": 1.4142135623730951,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-90-2-10",
+      "input": {
+        "interiorDegrees": 90,
+        "width": 2,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1.4142135623730951,
+        "tipDistance": 1.4142135623730951,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-90-8-2",
+      "input": {
+        "interiorDegrees": 90,
+        "width": 8,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1.4142135623730951,
+        "tipDistance": 5.656854249492381,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-90-8-4",
+      "input": {
+        "interiorDegrees": 90,
+        "width": 8,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1.4142135623730951,
+        "tipDistance": 5.656854249492381,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-90-8-10",
+      "input": {
+        "interiorDegrees": 90,
+        "width": 8,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1.4142135623730951,
+        "tipDistance": 5.656854249492381,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-120-1-2",
+      "input": {
+        "interiorDegrees": 120,
+        "width": 1,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1.1547005383792517,
+        "tipDistance": 0.5773502691896258,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-120-1-4",
+      "input": {
+        "interiorDegrees": 120,
+        "width": 1,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1.1547005383792517,
+        "tipDistance": 0.5773502691896258,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-120-1-10",
+      "input": {
+        "interiorDegrees": 120,
+        "width": 1,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1.1547005383792517,
+        "tipDistance": 0.5773502691896258,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-120-2-2",
+      "input": {
+        "interiorDegrees": 120,
+        "width": 2,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1.1547005383792517,
+        "tipDistance": 1.1547005383792517,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-120-2-4",
+      "input": {
+        "interiorDegrees": 120,
+        "width": 2,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1.1547005383792517,
+        "tipDistance": 1.1547005383792517,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-120-2-10",
+      "input": {
+        "interiorDegrees": 120,
+        "width": 2,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1.1547005383792517,
+        "tipDistance": 1.1547005383792517,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-120-8-2",
+      "input": {
+        "interiorDegrees": 120,
+        "width": 8,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1.1547005383792517,
+        "tipDistance": 4.618802153517007,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-120-8-4",
+      "input": {
+        "interiorDegrees": 120,
+        "width": 8,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1.1547005383792517,
+        "tipDistance": 4.618802153517007,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-120-8-10",
+      "input": {
+        "interiorDegrees": 120,
+        "width": 8,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1.1547005383792517,
+        "tipDistance": 4.618802153517007,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-150-1-2",
+      "input": {
+        "interiorDegrees": 150,
+        "width": 1,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1.035276180410083,
+        "tipDistance": 0.5176380902050415,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-150-1-4",
+      "input": {
+        "interiorDegrees": 150,
+        "width": 1,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1.035276180410083,
+        "tipDistance": 0.5176380902050415,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-150-1-10",
+      "input": {
+        "interiorDegrees": 150,
+        "width": 1,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1.035276180410083,
+        "tipDistance": 0.5176380902050415,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-150-2-2",
+      "input": {
+        "interiorDegrees": 150,
+        "width": 2,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1.035276180410083,
+        "tipDistance": 1.035276180410083,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-150-2-4",
+      "input": {
+        "interiorDegrees": 150,
+        "width": 2,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1.035276180410083,
+        "tipDistance": 1.035276180410083,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-150-2-10",
+      "input": {
+        "interiorDegrees": 150,
+        "width": 2,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1.035276180410083,
+        "tipDistance": 1.035276180410083,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-150-8-2",
+      "input": {
+        "interiorDegrees": 150,
+        "width": 8,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1.035276180410083,
+        "tipDistance": 4.141104721640332,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-150-8-4",
+      "input": {
+        "interiorDegrees": 150,
+        "width": 8,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1.035276180410083,
+        "tipDistance": 4.141104721640332,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-150-8-10",
+      "input": {
+        "interiorDegrees": 150,
+        "width": 8,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1.035276180410083,
+        "tipDistance": 4.141104721640332,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-180-1-2",
+      "input": {
+        "interiorDegrees": 180,
+        "width": 1,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1,
+        "tipDistance": 0.5,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-180-1-4",
+      "input": {
+        "interiorDegrees": 180,
+        "width": 1,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1,
+        "tipDistance": 0.5,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-180-1-10",
+      "input": {
+        "interiorDegrees": 180,
+        "width": 1,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1,
+        "tipDistance": 0.5,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-180-2-2",
+      "input": {
+        "interiorDegrees": 180,
+        "width": 2,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1,
+        "tipDistance": 1,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-180-2-4",
+      "input": {
+        "interiorDegrees": 180,
+        "width": 2,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1,
+        "tipDistance": 1,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-180-2-10",
+      "input": {
+        "interiorDegrees": 180,
+        "width": 2,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1,
+        "tipDistance": 1,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-180-8-2",
+      "input": {
+        "interiorDegrees": 180,
+        "width": 8,
+        "miterLimit": 2
+      },
+      "expected": {
+        "ratio": 1,
+        "tipDistance": 4,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-180-8-4",
+      "input": {
+        "interiorDegrees": 180,
+        "width": 8,
+        "miterLimit": 4
+      },
+      "expected": {
+        "ratio": 1,
+        "tipDistance": 4,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "miter-join",
+      "id": "miter-join-180-8-10",
+      "input": {
+        "interiorDegrees": 180,
+        "width": 8,
+        "miterLimit": 10
+      },
+      "expected": {
+        "ratio": 1,
+        "tipDistance": 4,
+        "join": "miter"
+      }
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5--0.5-0.5-0.5",
+      "input": {
+        "left": -0.5,
+        "top": -0.5,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5--0.5-1-1",
+      "input": {
+        "left": -0.5,
+        "top": -0.5,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5--0.5-2-3",
+      "input": {
+        "left": -0.5,
+        "top": -0.5,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 1
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0-0.5-0.5",
+      "input": {
+        "left": -0.5,
+        "top": 0,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0-1-1",
+      "input": {
+        "left": -0.5,
+        "top": 0,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0-2-3",
+      "input": {
+        "left": -0.5,
+        "top": 0,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 1
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0.25-0.5-0.5",
+      "input": {
+        "left": -0.5,
+        "top": 0.25,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0.25-1-1",
+      "input": {
+        "left": -0.5,
+        "top": 0.25,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0.25-2-3",
+      "input": {
+        "left": -0.5,
+        "top": 0.25,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0.5-0.5-0.5",
+      "input": {
+        "left": -0.5,
+        "top": 0.5,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0.5-1-1",
+      "input": {
+        "left": -0.5,
+        "top": 0.5,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0.5-2-3",
+      "input": {
+        "left": -0.5,
+        "top": 0.5,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0--0.5-0.5-0.5",
+      "input": {
+        "left": 0,
+        "top": -0.5,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0--0.5-1-1",
+      "input": {
+        "left": 0,
+        "top": -0.5,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0--0.5-2-3",
+      "input": {
+        "left": 0,
+        "top": -0.5,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 1
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0-0.5-0.5",
+      "input": {
+        "left": 0,
+        "top": 0,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0-1-1",
+      "input": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 1
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0-2-3",
+      "input": {
+        "left": 0,
+        "top": 0,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 1
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0.25-0.5-0.5",
+      "input": {
+        "left": 0,
+        "top": 0.25,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0.25-1-1",
+      "input": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0.25-2-3",
+      "input": {
+        "left": 0,
+        "top": 0.25,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0.5-0.5-0.5",
+      "input": {
+        "left": 0,
+        "top": 0.5,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0.5-1-1",
+      "input": {
+        "left": 0,
+        "top": 0.5,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0.5-2-3",
+      "input": {
+        "left": 0,
+        "top": 0.5,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25--0.5-0.5-0.5",
+      "input": {
+        "left": 0.25,
+        "top": -0.5,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25--0.5-1-1",
+      "input": {
+        "left": 0.25,
+        "top": -0.5,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25--0.5-2-3",
+      "input": {
+        "left": 0.25,
+        "top": -0.5,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0-0.5-0.5",
+      "input": {
+        "left": 0.25,
+        "top": 0,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0-1-1",
+      "input": {
+        "left": 0.25,
+        "top": 0,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0-2-3",
+      "input": {
+        "left": 0.25,
+        "top": 0,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0.25-0.5-0.5",
+      "input": {
+        "left": 0.25,
+        "top": 0.25,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0.25-1-1",
+      "input": {
+        "left": 0.25,
+        "top": 0.25,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.5625
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0.25-2-3",
+      "input": {
+        "left": 0.25,
+        "top": 0.25,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.5625
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0.5-0.5-0.5",
+      "input": {
+        "left": 0.25,
+        "top": 0.5,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0.5-1-1",
+      "input": {
+        "left": 0.25,
+        "top": 0.5,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0.5-2-3",
+      "input": {
+        "left": 0.25,
+        "top": 0.5,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5--0.5-0.5-0.5",
+      "input": {
+        "left": 0.5,
+        "top": -0.5,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5--0.5-1-1",
+      "input": {
+        "left": 0.5,
+        "top": -0.5,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5--0.5-2-3",
+      "input": {
+        "left": 0.5,
+        "top": -0.5,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0-0.5-0.5",
+      "input": {
+        "left": 0.5,
+        "top": 0,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0-1-1",
+      "input": {
+        "left": 0.5,
+        "top": 0,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0-2-3",
+      "input": {
+        "left": 0.5,
+        "top": 0,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0.25-0.5-0.5",
+      "input": {
+        "left": 0.5,
+        "top": 0.25,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0.25-1-1",
+      "input": {
+        "left": 0.5,
+        "top": 0.25,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0.25-2-3",
+      "input": {
+        "left": 0.5,
+        "top": 0.25,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0.5-0.5-0.5",
+      "input": {
+        "left": 0.5,
+        "top": 0.5,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0.5-1-1",
+      "input": {
+        "left": 0.5,
+        "top": 0.5,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0.5-2-3",
+      "input": {
+        "left": 0.5,
+        "top": 0.5,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25--0.5-0.5-0.5",
+      "input": {
+        "left": 1.25,
+        "top": -0.5,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25--0.5-1-1",
+      "input": {
+        "left": 1.25,
+        "top": -0.5,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25--0.5-2-3",
+      "input": {
+        "left": 1.25,
+        "top": -0.5,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0-0.5-0.5",
+      "input": {
+        "left": 1.25,
+        "top": 0,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0-1-1",
+      "input": {
+        "left": 1.25,
+        "top": 0,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0-2-3",
+      "input": {
+        "left": 1.25,
+        "top": 0,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0.25-0.5-0.5",
+      "input": {
+        "left": 1.25,
+        "top": 0.25,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0.25-1-1",
+      "input": {
+        "left": 1.25,
+        "top": 0.25,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0.25-2-3",
+      "input": {
+        "left": 1.25,
+        "top": 0.25,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0.5-0.5-0.5",
+      "input": {
+        "left": 1.25,
+        "top": 0.5,
+        "width": 0.5,
+        "height": 0.5,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0.5-1-1",
+      "input": {
+        "left": 1.25,
+        "top": 0.5,
+        "width": 1,
+        "height": 1,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0.5-2-3",
+      "input": {
+        "left": 1.25,
+        "top": 0.5,
+        "width": 2,
+        "height": 3,
+        "pixel": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": 0
+    }
+  ]
+}
