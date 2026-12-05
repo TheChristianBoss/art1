@@ -1,0 +1,4176 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results.",
+  "interpretation": {
+    "blend": "Separable normalized scalar blend functions in a fixed working color space, following standard compositing blend definitions. Backdrop first, source second. No color transfer or quantization.",
+    "layer-composite": "Source-over with separable blend function, straight scalar color and alpha; layer opacity scales source alpha before compositing. Output zero alpha canonicalizes color to zero. No isolated group behavior."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "blend": 200,
+    "layer-composite": 108
+  },
+  "cases": [
+    {
+      "category": "blend",
+      "id": "multiply-0-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0-0.25",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0,
+        "source": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0,
+        "source": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0-0.75",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0,
+        "source": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0,
+        "source": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.25-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.25,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.25-0.25",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.25,
+        "source": 0.25
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.25-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.25,
+        "source": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.25-0.75",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.25,
+        "source": 0.75
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.25-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.25,
+        "source": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.5-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.5,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.5-0.25",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.5,
+        "source": 0.25
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.5-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.5,
+        "source": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.5-0.75",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.5,
+        "source": 0.75
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.5-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.5,
+        "source": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.75-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.75,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.75-0.25",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.75,
+        "source": 0.25
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.75-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.75,
+        "source": 0.5
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.75-0.75",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.75,
+        "source": 0.75
+      },
+      "expected": 0.5625
+    },
+    {
+      "category": "blend",
+      "id": "multiply-0.75-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 0.75,
+        "source": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "multiply-1-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 1,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "multiply-1-0.25",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 1,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "multiply-1-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 1,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "multiply-1-0.75",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 1,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "multiply-1-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": 1,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "screen-0-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "screen-0-0.25",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "screen-0-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "screen-0-0.75",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "screen-0-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.25-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.25,
+        "source": 0
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.25-0.25",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.25,
+        "source": 0.25
+      },
+      "expected": 0.4375
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.25-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.25,
+        "source": 0.5
+      },
+      "expected": 0.625
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.25-0.75",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.25,
+        "source": 0.75
+      },
+      "expected": 0.8125
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.25-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.25,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.5-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.5,
+        "source": 0
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.5-0.25",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.5,
+        "source": 0.25
+      },
+      "expected": 0.625
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.5-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.5,
+        "source": 0.5
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.5-0.75",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.5,
+        "source": 0.75
+      },
+      "expected": 0.875
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.5-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.5,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.75-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.75,
+        "source": 0
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.75-0.25",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.75,
+        "source": 0.25
+      },
+      "expected": 0.8125
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.75-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.75,
+        "source": 0.5
+      },
+      "expected": 0.875
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.75-0.75",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.75,
+        "source": 0.75
+      },
+      "expected": 0.9375
+    },
+    {
+      "category": "blend",
+      "id": "screen-0.75-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": 0.75,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "screen-1-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": 1,
+        "source": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "screen-1-0.25",
+      "input": {
+        "mode": "screen",
+        "backdrop": 1,
+        "source": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "screen-1-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": 1,
+        "source": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "screen-1-0.75",
+      "input": {
+        "mode": "screen",
+        "backdrop": 1,
+        "source": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "screen-1-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": 1,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0-0.25",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0,
+        "source": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0,
+        "source": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0-0.75",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0,
+        "source": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0,
+        "source": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.25-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.25,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.25-0.25",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.25,
+        "source": 0.25
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.25-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.25,
+        "source": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.25-0.75",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.25,
+        "source": 0.75
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.25-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.25,
+        "source": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.5-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.5,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.5-0.25",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.5,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.5-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.5,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.5-0.75",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.5,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.5-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.5,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.75-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.75,
+        "source": 0
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.75-0.25",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.75,
+        "source": 0.25
+      },
+      "expected": 0.625
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.75-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.75,
+        "source": 0.5
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.75-0.75",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.75,
+        "source": 0.75
+      },
+      "expected": 0.875
+    },
+    {
+      "category": "blend",
+      "id": "overlay-0.75-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 0.75,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "overlay-1-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 1,
+        "source": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "overlay-1-0.25",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 1,
+        "source": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "overlay-1-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 1,
+        "source": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "overlay-1-0.75",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 1,
+        "source": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "overlay-1-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": 1,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0-0.25",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0,
+        "source": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0,
+        "source": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0-0.75",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0,
+        "source": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0,
+        "source": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.25-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.25,
+        "source": 0
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.25-0.25",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.25,
+        "source": 0.25
+      },
+      "expected": 0.15625
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.25-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.25,
+        "source": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.25-0.75",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.25,
+        "source": 0.75
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.25-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.25,
+        "source": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.5-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.5,
+        "source": 0
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.5-0.25",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.5,
+        "source": 0.25
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.5-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.5,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.5-0.75",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.5,
+        "source": 0.75
+      },
+      "expected": 0.6035533905932737
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.5-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.5,
+        "source": 1
+      },
+      "expected": 0.7071067811865476
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.75-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.75,
+        "source": 0
+      },
+      "expected": 0.5625
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.75-0.25",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.75,
+        "source": 0.25
+      },
+      "expected": 0.65625
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.75-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.75,
+        "source": 0.5
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.75-0.75",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.75,
+        "source": 0.75
+      },
+      "expected": 0.8080127018922193
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-0.75-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 0.75,
+        "source": 1
+      },
+      "expected": 0.8660254037844386
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-1-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 1,
+        "source": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-1-0.25",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 1,
+        "source": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-1-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 1,
+        "source": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-1-0.75",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 1,
+        "source": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "soft-light-1-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": 1,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "darken-0-0",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "darken-0-0.25",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0,
+        "source": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "darken-0-0.5",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0,
+        "source": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "darken-0-0.75",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0,
+        "source": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "darken-0-1",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0,
+        "source": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.25-0",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.25,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.25-0.25",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.25,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.25-0.5",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.25,
+        "source": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.25-0.75",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.25,
+        "source": 0.75
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.25-1",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.25,
+        "source": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.5-0",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.5,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.5-0.25",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.5,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.5-0.5",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.5,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.5-0.75",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.5,
+        "source": 0.75
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.5-1",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.5,
+        "source": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.75-0",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.75,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.75-0.25",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.75,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.75-0.5",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.75,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.75-0.75",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.75,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "darken-0.75-1",
+      "input": {
+        "mode": "darken",
+        "backdrop": 0.75,
+        "source": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "darken-1-0",
+      "input": {
+        "mode": "darken",
+        "backdrop": 1,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "darken-1-0.25",
+      "input": {
+        "mode": "darken",
+        "backdrop": 1,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "darken-1-0.5",
+      "input": {
+        "mode": "darken",
+        "backdrop": 1,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "darken-1-0.75",
+      "input": {
+        "mode": "darken",
+        "backdrop": 1,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "darken-1-1",
+      "input": {
+        "mode": "darken",
+        "backdrop": 1,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0-0",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0-0.25",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0-0.5",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0-0.75",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0-1",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.25-0",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.25,
+        "source": 0
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.25-0.25",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.25,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.25-0.5",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.25,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.25-0.75",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.25,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.25-1",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.25,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.5-0",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.5,
+        "source": 0
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.5-0.25",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.5,
+        "source": 0.25
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.5-0.5",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.5,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.5-0.75",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.5,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.5-1",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.5,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.75-0",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.75,
+        "source": 0
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.75-0.25",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.75,
+        "source": 0.25
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.75-0.5",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.75,
+        "source": 0.5
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.75-0.75",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.75,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "lighten-0.75-1",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 0.75,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "lighten-1-0",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 1,
+        "source": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "lighten-1-0.25",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 1,
+        "source": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "lighten-1-0.5",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 1,
+        "source": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "lighten-1-0.75",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 1,
+        "source": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "lighten-1-1",
+      "input": {
+        "mode": "lighten",
+        "backdrop": 1,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0-0",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0-0.25",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0,
+        "source": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0-0.5",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0,
+        "source": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0-0.75",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0,
+        "source": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0-1",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0,
+        "source": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.25-0",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.25,
+        "source": 0
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.25-0.25",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.25,
+        "source": 0.25
+      },
+      "expected": 0.3333333333333333
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.25-0.5",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.25,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.25-0.75",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.25,
+        "source": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.25-1",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.25,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.5-0",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.5,
+        "source": 0
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.5-0.25",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.5,
+        "source": 0.25
+      },
+      "expected": 0.6666666666666666
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.5-0.5",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.5,
+        "source": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.5-0.75",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.5,
+        "source": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.5-1",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.5,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.75-0",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.75,
+        "source": 0
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.75-0.25",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.75,
+        "source": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.75-0.5",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.75,
+        "source": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.75-0.75",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.75,
+        "source": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-0.75-1",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 0.75,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-1-0",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 1,
+        "source": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-1-0.25",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 1,
+        "source": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-1-0.5",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 1,
+        "source": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-1-0.75",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 1,
+        "source": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-dodge-1-1",
+      "input": {
+        "mode": "color-dodge",
+        "backdrop": 1,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0-0",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0-0.25",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0,
+        "source": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0-0.5",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0,
+        "source": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0-0.75",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0,
+        "source": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0-1",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0,
+        "source": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.25-0",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.25,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.25-0.25",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.25,
+        "source": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.25-0.5",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.25,
+        "source": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.25-0.75",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.25,
+        "source": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.25-1",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.25,
+        "source": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.5-0",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.5,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.5-0.25",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.5,
+        "source": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.5-0.5",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.5,
+        "source": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.5-0.75",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.5,
+        "source": 0.75
+      },
+      "expected": 0.33333333333333337
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.5-1",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.5,
+        "source": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.75-0",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.75,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.75-0.25",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.75,
+        "source": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.75-0.5",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.75,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.75-0.75",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.75,
+        "source": 0.75
+      },
+      "expected": 0.6666666666666667
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-0.75-1",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 0.75,
+        "source": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-1-0",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 1,
+        "source": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-1-0.25",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 1,
+        "source": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-1-0.5",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 1,
+        "source": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-1-0.75",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 1,
+        "source": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "color-burn-1-1",
+      "input": {
+        "mode": "color-burn",
+        "backdrop": 1,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0-0-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0-0-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0-0-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0-0.5-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0-0.5-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.75,
+        0.25
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0-0.5-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.75,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0-1-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0-1-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.75,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0-1-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.75,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0.5-0-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0.5-0-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0.5-0-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0.5-0.5-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0.5-0.5-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.3375,
+        0.625
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0.5-0.5-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.3958333333333333,
+        0.75
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0.5-1-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0.5-1-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.3958333333333333,
+        0.75
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-0.5-1-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.46875,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-1-0-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-1-0-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-1-0-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-1-0.5-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-1-0.5-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.234375,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-1-0.5-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.21875,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-1-1-0",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-1-1-0.5",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.21875,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-multiply-1-1-1",
+      "input": {
+        "mode": "multiply",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.1875,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0-0-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0-0-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0-0-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0-0.5-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0-0.5-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.75,
+        0.25
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0-0.5-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.75,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0-1-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0-1-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.75,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0-1-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.75,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0.5-0-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0.5-0-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0.5-0-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0.5-0.5-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0.5-0.5-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.4625,
+        0.625
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0.5-0.5-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.6041666666666666,
+        0.75
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0.5-1-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0.5-1-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.6041666666666666,
+        0.75
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-0.5-1-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.78125,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-1-0-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-1-0-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-1-0-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-1-0.5-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-1-0.5-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.390625,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-1-0.5-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.53125,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-1-1-0",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-1-1-0.5",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.53125,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-screen-1-1-1",
+      "input": {
+        "mode": "screen",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.8125,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0-0-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0-0-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0-0-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0-0.5-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0-0.5-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.75,
+        0.25
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0-0.5-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.75,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0-1-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0-1-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.75,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0-1-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.75,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0.5-0-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0.5-0-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0.5-0-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0.5-0.5-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0.5-0.5-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.375,
+        0.625
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0.5-0.5-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.4583333333333333,
+        0.75
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0.5-1-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0.5-1-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.4583333333333333,
+        0.75
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-0.5-1-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.5625,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-1-0-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-1-0-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-1-0-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-1-0.5-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-1-0.5-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.28125,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-1-0.5-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.3125,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-1-1-0",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-1-1-0.5",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.3125,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-overlay-1-1-1",
+      "input": {
+        "mode": "overlay",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.375,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0-0-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0-0-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0-0-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0-0.5-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0-0.5-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.75,
+        0.25
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0-0.5-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.75,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0-1-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0-1-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.75,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0-1-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.75,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0.5-0-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0.5-0-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0.5-0-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0.5-0.5-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0.5-0.5-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.375,
+        0.625
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0.5-0.5-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.4583333333333333,
+        0.75
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0.5-1-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0.5-1-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.4583333333333333,
+        0.75
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-0.5-1-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          0.5
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.5625,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-1-0-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-1-0-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-1-0-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-1-0.5-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-1-0.5-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.28125,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-1-0.5-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          0.5
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.3125,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-1-1-0",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0
+      },
+      "expected": [
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-1-1-0.5",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 0.5
+      },
+      "expected": [
+        0.3125,
+        1
+      ]
+    },
+    {
+      "category": "layer-composite",
+      "id": "layer-soft-light-1-1-1",
+      "input": {
+        "mode": "soft-light",
+        "backdrop": [
+          0.25,
+          1
+        ],
+        "source": [
+          0.75,
+          1
+        ],
+        "opacity": 1
+      },
+      "expected": [
+        0.375,
+        1
+      ]
+    }
+  ]
+}
