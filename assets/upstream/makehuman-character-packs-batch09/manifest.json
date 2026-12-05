@@ -1,0 +1,1532 @@
+{
+  "provider": "MakeHuman Community",
+  "license": "CC0-1.0",
+  "licenseSource": "https://static.makehumancommunity.org/assets/assetpacks.html",
+  "note": "Only asset data and license/metadata documents extracted; archives CRC checked and file hashes recorded. Not yet converted or tested. Original archives not committed to avoid GitHub file limits.",
+  "packs": [
+    {
+      "id": "visemes01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/visemes01.html",
+      "download": "https://files.makehumancommunity.org/functional/visemes01.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 179683,
+      "archiveSha256": "f61f4f36bb4fe43486efa2a644eea9d6760e510bde10eecc97a4ddf28424e4d3",
+      "files": [
+        {
+          "path": "packs/visemes01.json",
+          "bytes": 7879,
+          "sha256": "15da18aacf946203e1d90b8fc33ddf95f24db25790d82f29cbf4f933ecff3185"
+        },
+        {
+          "path": "targets/visemes/aa_ah_ax_01.target",
+          "bytes": 41307,
+          "sha256": "e61efb4e433b31b4fb8dfe6b596e9f71a7aba37ffbdb9e3c1ffa6d0138e1fd3a"
+        },
+        {
+          "path": "targets/visemes/sil_00.target",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "targets/visemes/s_z_15.target",
+          "bytes": 7380,
+          "sha256": "96c01740f78ed26e739a106c675c96476db18934c1c62dc6bb43a17176b56b33"
+        },
+        {
+          "path": "targets/visemes/sh_ch_jh_zh_16.target",
+          "bytes": 27120,
+          "sha256": "19e6835373be219dd7108c5134f75f2153f6c8ef111ab2f7357cb25d68462960"
+        },
+        {
+          "path": "targets/visemes/ay_11.target",
+          "bytes": 40909,
+          "sha256": "1a4a322efbb1eb8a7c4b43ea1ac5208b69a86ce7c1c80d8d7ca2ff12f2504cd3"
+        },
+        {
+          "path": "targets/visemes/f_v_18.target",
+          "bytes": 28868,
+          "sha256": "157131360dab494c4caf4f51422b11dfee003391f2c64a0ee4c074cbd6e4269f"
+        },
+        {
+          "path": "targets/visemes/y_iy_ih_ix_06.target",
+          "bytes": 31315,
+          "sha256": "1bde425e1ff8b294a38a120a4b1b011814e2b0b582c9f9262b700960b07c06ea"
+        },
+        {
+          "path": "targets/visemes/er_05.target",
+          "bytes": 42093,
+          "sha256": "20dde8531b8ba5bf3976c14a9bd1774b841abd6a3c289b31ab589d6449422bb7"
+        },
+        {
+          "path": "targets/visemes/d_t_n_19.target",
+          "bytes": 30399,
+          "sha256": "4c603e04938b429c5fc8e5905439076aa4decb22cb90b32dd88f6817f58e22fd"
+        },
+        {
+          "path": "targets/visemes/ow_08.target",
+          "bytes": 42423,
+          "sha256": "48995d334dbbcff51873df1d1ff3d2e015ad0ff2d8a9f251ae6af927c1b13966"
+        },
+        {
+          "path": "targets/visemes/p_b_m_21.target",
+          "bytes": 35051,
+          "sha256": "a78d73a9f572ce5d158d3d91e75813c632f9778c0eba264e074e7e071f6d8ed1"
+        },
+        {
+          "path": "targets/visemes/oy_10.target",
+          "bytes": 43008,
+          "sha256": "1ae8273b24c32ba5e12186d246ec85261e4659a87558b154e6979e091f7b8474"
+        },
+        {
+          "path": "targets/visemes/l_14.target",
+          "bytes": 35006,
+          "sha256": "2b90f65517d5608b7ef6a412bdc158bc9e5d256811d04a1acd97bad6d933f027"
+        },
+        {
+          "path": "targets/visemes/ey_eh_uh_04.target",
+          "bytes": 36965,
+          "sha256": "70c9b73a70e2f4c510d6a307b069059a0a61e140a0effb9757e97fe7ca7e9a79"
+        },
+        {
+          "path": "targets/visemes/aa_02.target",
+          "bytes": 48442,
+          "sha256": "5c9bd15687115e959ece750e4fad48201f2392742a3f6804e5953c2070eaf186"
+        },
+        {
+          "path": "targets/visemes/aw_09.target",
+          "bytes": 42391,
+          "sha256": "70ea698823a2306c6f635931c7de83ce700a4b456a9bb741c3014952dd5a7b4c"
+        },
+        {
+          "path": "targets/visemes/k_g_ng_20.target",
+          "bytes": 39553,
+          "sha256": "b9bacabbd4ee822c7ab337367408ad4b7fe220cecb29e37cf0c9abc57c07bc41"
+        },
+        {
+          "path": "targets/visemes/r_13.target",
+          "bytes": 28928,
+          "sha256": "7592fbd6bf14aac3a46c31183c78eaab2e8335888a049ddb99a3cb7b569c7885"
+        },
+        {
+          "path": "targets/visemes/w_uw_07.target",
+          "bytes": 24469,
+          "sha256": "13ff40c2b86830567544d7ff4e3f81345eb168821a43bc03d593b21f572ad2d3"
+        },
+        {
+          "path": "targets/visemes/h_12.target",
+          "bytes": 44539,
+          "sha256": "af1f15aeecf1388befb4fecd5f04b11a806993da11a78b09c794c99a0f2cb40d"
+        },
+        {
+          "path": "targets/visemes/th_dh_17.target",
+          "bytes": 30912,
+          "sha256": "6d2ad65d43f8a3ed83d76a0fb440641fc6a8d3078f3457a463486e47a38462a7"
+        },
+        {
+          "path": "targets/visemes/ao_03.target",
+          "bytes": 42999,
+          "sha256": "63e3ee6cd368b19cc76c84833d7d3b8087c8a920df953deffa77274e4832ab19"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "visemes02",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/visemes02.html",
+      "download": "https://files.makehumancommunity.org/functional/visemes02.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 130733,
+      "archiveSha256": "a69ab6fb95ddd5f56f70acc7e859f5f9c6ae613c527d577ea1571eff2183d29e",
+      "files": [
+        {
+          "path": "packs/visemes02.json",
+          "bytes": 5324,
+          "sha256": "61fdc22636c83ddb051b14c71d3b5cf834e256e98ef8dd86efd9014325ad6909"
+        },
+        {
+          "path": "targets/visemes/viseme_DD.target",
+          "bytes": 30399,
+          "sha256": "4c603e04938b429c5fc8e5905439076aa4decb22cb90b32dd88f6817f58e22fd"
+        },
+        {
+          "path": "targets/visemes/viseme_E.target",
+          "bytes": 52261,
+          "sha256": "e420f4a320d3aa89d8e7d0cb62207344c9c8c2120bbfb760902ce60f7bdebcb5"
+        },
+        {
+          "path": "targets/visemes/viseme_sil.target",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "targets/visemes/viseme_PP.target",
+          "bytes": 41071,
+          "sha256": "1e32c261d6133b08580c82d5af6fbff975a4ca3b9c9bca7569f7f65fe92e5c83"
+        },
+        {
+          "path": "targets/visemes/viseme_nn.target",
+          "bytes": 47566,
+          "sha256": "4c49aa3cc280dee27353361f2917e48ea8528b3a2cda5cf66603b1958ac6abd9"
+        },
+        {
+          "path": "targets/visemes/viseme_aa.target",
+          "bytes": 49470,
+          "sha256": "8e0889de627ea651a2dbb2f42287599431571b816ea8b610b4d76d925ced323f"
+        },
+        {
+          "path": "targets/visemes/viseme_TH.target",
+          "bytes": 30912,
+          "sha256": "6d2ad65d43f8a3ed83d76a0fb440641fc6a8d3078f3457a463486e47a38462a7"
+        },
+        {
+          "path": "targets/visemes/viseme_RR.target",
+          "bytes": 31579,
+          "sha256": "a4e6f2678574c5ab55d9f7e7251d6504e7cc68820a92d5b5a42c2db1f5ec6242"
+        },
+        {
+          "path": "targets/visemes/viseme_U.target",
+          "bytes": 30470,
+          "sha256": "06a6c07f7ccd3b2cff5ed97755bc8b0a8d6a688a69ccc0a7e486858cf33628eb"
+        },
+        {
+          "path": "targets/visemes/viseme_I.target",
+          "bytes": 31315,
+          "sha256": "1bde425e1ff8b294a38a120a4b1b011814e2b0b582c9f9262b700960b07c06ea"
+        },
+        {
+          "path": "targets/visemes/viseme_FF.target",
+          "bytes": 30401,
+          "sha256": "5ae0e3bddb3a7237b87db672efbe30813d582b75560878e6812b2db53cc19246"
+        },
+        {
+          "path": "targets/visemes/viseme_kk.target",
+          "bytes": 39553,
+          "sha256": "b9bacabbd4ee822c7ab337367408ad4b7fe220cecb29e37cf0c9abc57c07bc41"
+        },
+        {
+          "path": "targets/visemes/viseme_CH.target",
+          "bytes": 33032,
+          "sha256": "4ceb620a3b43a4742c7414234489a76a8e7f16e4e359b9d953c4469d768a9dd6"
+        },
+        {
+          "path": "targets/visemes/viseme_SS.target",
+          "bytes": 40906,
+          "sha256": "6ca1d8a6d10d3fd70639f8b225a2e2fc272d5b188fbfdd6afccc0dfff4e3de09"
+        },
+        {
+          "path": "targets/visemes/viseme_O.target",
+          "bytes": 43249,
+          "sha256": "1a42ced31204d96e83be1d0f9e6bc9490823bc2cd23293aad1c5f1742500c332"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "faceunits01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/faceunits01.html",
+      "download": "https://files.makehumancommunity.org/functional/faceunits01.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 257821,
+      "archiveSha256": "d113107bd7eb59f3af4df6fc0ec29bfcc593f496d0b336aec14f086a80ce7146",
+      "files": [
+        {
+          "path": "packs/faceunits01.json",
+          "bytes": 18636,
+          "sha256": "fd647a088691ddd9193ce9600df3377bb9ccf69c2904f0a7773a3c246d234c18"
+        },
+        {
+          "path": "targets/faceunits/cheekPuff.target",
+          "bytes": 40086,
+          "sha256": "fb99e2ab7e923be84cf2387a10d198d410b6b4135a14d58a1111b55edd624894"
+        },
+        {
+          "path": "targets/faceunits/mouthLeft.target",
+          "bytes": 36590,
+          "sha256": "0a90cd34d70f1b858d029189ed00a134566053a92d78e681b75c46027ed9deeb"
+        },
+        {
+          "path": "targets/faceunits/noseSneerLeft.target",
+          "bytes": 21184,
+          "sha256": "c205f9972e41f5147525b74d543b7617e51bba80dbfe601456711cb2f265b9c8"
+        },
+        {
+          "path": "targets/faceunits/eyeLookDownLeft.target",
+          "bytes": 12016,
+          "sha256": "df824a8a46447e95bc465b198ea9e49f10db8429c94531568dfbc512811f3f07"
+        },
+        {
+          "path": "targets/faceunits/cheekSquintLeft.target",
+          "bytes": 14657,
+          "sha256": "2ec68e1aca9ecd24019db58af53d7998f10e4964dda2729fd0f319597f734d75"
+        },
+        {
+          "path": "targets/faceunits/cheekSquintRight.target",
+          "bytes": 14359,
+          "sha256": "7daf855b7d23d2b95ae4e75ed0994b4951d8d9ec6d82a9a6aec8742df033bdbc"
+        },
+        {
+          "path": "targets/faceunits/mouthFrownRight.target",
+          "bytes": 16382,
+          "sha256": "a14b45427d3f78ddb8a05604b6c353bddcda49376588097809797c4a51714767"
+        },
+        {
+          "path": "targets/faceunits/tongueOut.target",
+          "bytes": 4924,
+          "sha256": "d153f31b458c309671cab9222652d60d238218561695dfc8b3678ab3e8482e19"
+        },
+        {
+          "path": "targets/faceunits/eyeLookInLeft.target",
+          "bytes": 9977,
+          "sha256": "d0774cb36def532a3be8576fc62cc23ad10bcc6f668365fcf387fe52a83155a0"
+        },
+        {
+          "path": "targets/faceunits/jawOpen.target",
+          "bytes": 51426,
+          "sha256": "2439e703e434f999b58a1d26cffdb6b2fd5f30941b8ff19cac70b75392d4de6f"
+        },
+        {
+          "path": "targets/faceunits/mouthSmileRight.target",
+          "bytes": 33258,
+          "sha256": "70578981892db13c02512455583c2f9743683d5c571c1e2624b09638cf37bedd"
+        },
+        {
+          "path": "targets/faceunits/mouthStretchRight.target",
+          "bytes": 25253,
+          "sha256": "b866286fc0b607b07c6191c36c458c6f197ad19ce26c66218b8df37c1a283b38"
+        },
+        {
+          "path": "targets/faceunits/mouthFrownLeft.target",
+          "bytes": 16454,
+          "sha256": "39d0c7cc1305ac62bdf989522f00f1b820ade8e1762a738f7398926bf6f91cd4"
+        },
+        {
+          "path": "targets/faceunits/eyeWideRight.target",
+          "bytes": 8880,
+          "sha256": "be06515fd73d078639871d33ae4770a61bee41ffacd06d619913319054832839"
+        },
+        {
+          "path": "targets/faceunits/mouthShrugLower.target",
+          "bytes": 6727,
+          "sha256": "0948e2b311179b563692c24d64435e1770bb9e6c60bd8df63ca284d349a57739"
+        },
+        {
+          "path": "targets/faceunits/eyeLookOutRight.target",
+          "bytes": 9949,
+          "sha256": "c25852238d3833d9f8977d7fac66942f810e4a24b0c90f584894d3c76c626ae7"
+        },
+        {
+          "path": "targets/faceunits/jawForward.target",
+          "bytes": 39389,
+          "sha256": "c87b4893f82e6908601cb766e5362d0534a73310f1c072ea4041ad2f1cc9d39e"
+        },
+        {
+          "path": "targets/faceunits/eyeSquintRight.target",
+          "bytes": 8360,
+          "sha256": "f8563d6a34269f97110b1b0513b79bf98153125a7d179135f1ef206d0b0f2504"
+        },
+        {
+          "path": "targets/faceunits/browOuterUpLeft.target",
+          "bytes": 6834,
+          "sha256": "9821d5a8279c0ba8751d4595e0333ef5d1a041fad6d85ffffdae7b5044908fa0"
+        },
+        {
+          "path": "targets/faceunits/eyeSquintLeft.target",
+          "bytes": 8918,
+          "sha256": "4f7298dec327d91f53fe9525bf07ef17cf02776c4228da8baaef4b19079fd311"
+        },
+        {
+          "path": "targets/faceunits/mouthDimpleRight.target",
+          "bytes": 19220,
+          "sha256": "3aa3934cc294b9c6666ab9f6034b569ea9cc111cf7342aa7442918f33fc82ab0"
+        },
+        {
+          "path": "targets/faceunits/mouthClose.target",
+          "bytes": 38826,
+          "sha256": "965135637c90019c9f91ddd7540405124da7274b3a5b6b6a2201fa97956773f5"
+        },
+        {
+          "path": "targets/faceunits/mouthSmileLeft.target",
+          "bytes": 32657,
+          "sha256": "11cabf2fa6f9664c4d0b9f8f0cadaf4b2a1a9625b72c7593262465ce8d4cb9a2"
+        },
+        {
+          "path": "targets/faceunits/jawRight.target",
+          "bytes": 42707,
+          "sha256": "8473c887d979b98b4d5f37f034028a246d03131d6350ce76a338951f99dd5794"
+        },
+        {
+          "path": "targets/faceunits/eyeWideLeft.target",
+          "bytes": 9345,
+          "sha256": "40c1f1ba32e511609828e1da2280158db4e515fa0294892c08b4a6a863f08fab"
+        },
+        {
+          "path": "targets/faceunits/eyeLookOutLeft.target",
+          "bytes": 9891,
+          "sha256": "9dd01ff6424676eb3abd4cfcd13ecfa3ffe87ea4feb8eeb252fd06aeb441be1e"
+        },
+        {
+          "path": "targets/faceunits/eyeLookInRight.target",
+          "bytes": 9181,
+          "sha256": "de9123797cbca735fa2d12853723dc1eb88d9ad435033465b713dc5e64511a28"
+        },
+        {
+          "path": "targets/faceunits/mouthPucker.target",
+          "bytes": 33524,
+          "sha256": "3d90b495088fac29e5db4022842860d0b0f10f875e201670d559e37db4da67ae"
+        },
+        {
+          "path": "targets/faceunits/eyeLookUpRight.target",
+          "bytes": 17011,
+          "sha256": "4b91cf96e42c527179e8b7f60f0c69ae9d3dec0abe4ce475ceca0c95f8cd9cc0"
+        },
+        {
+          "path": "targets/faceunits/mouthRollUpper.target",
+          "bytes": 18790,
+          "sha256": "c5965de076f01d5b227d28d233be58e40180ed63a302fb9869e74ab6f93d1fb7"
+        },
+        {
+          "path": "targets/faceunits/browDownRight.target",
+          "bytes": 11014,
+          "sha256": "f092d3c8446b9e1bdf523b039465796e629b6cf9e20ac3f8fb853f98e890f105"
+        },
+        {
+          "path": "targets/faceunits/mouthRight.target",
+          "bytes": 37328,
+          "sha256": "170b71c2fe038248e7edd50e417dda4096f3cf620fec75a0f5b66b4c04edd69f"
+        },
+        {
+          "path": "targets/faceunits/noseSneerRight.target",
+          "bytes": 20467,
+          "sha256": "51039beca77f3ccaf505645ec9db19438b96102ddd3fba6cbd72ec9280dee685"
+        },
+        {
+          "path": "targets/faceunits/mouthLowerDownLeft.target",
+          "bytes": 6563,
+          "sha256": "493600ee77f3c8f06113d49e7b6d9cda75fb1fe9dfd9df602e7f90f55b5477eb"
+        },
+        {
+          "path": "targets/faceunits/browInnerUp.target",
+          "bytes": 11346,
+          "sha256": "84c8be8c1cade46a51486786244c1a80dfbf6e1915bf1f5a72b74ef8eb951f6d"
+        },
+        {
+          "path": "targets/faceunits/eyeBlinkLeft.target",
+          "bytes": 16277,
+          "sha256": "53d35e0a8357140d4e37277a674f211bdaf97be011b61cfcdff618f0bfea0ec8"
+        },
+        {
+          "path": "targets/faceunits/mouthUpperUpRight.target",
+          "bytes": 15896,
+          "sha256": "5919a0772f665cb275097e0d291d3e7a9269ee2ffd3a4340e8f1c3093b78e6c4"
+        },
+        {
+          "path": "targets/faceunits/mouthFunnel.target",
+          "bytes": 34011,
+          "sha256": "b273e870938c798357b314dac22f388b4030d9f4b782fd2179991c9f7831d32a"
+        },
+        {
+          "path": "targets/faceunits/mouthLowerDownRight.target",
+          "bytes": 6801,
+          "sha256": "08be0c2158339981e6bf9533666c734cf030c08fa7bed2a931aa965d01aaff44"
+        },
+        {
+          "path": "targets/faceunits/mouthRollLower.target",
+          "bytes": 11003,
+          "sha256": "69cff9c045c3c461eee4be855883c2f1b79ddb645ca7bf499c35a95b3adbb055"
+        },
+        {
+          "path": "targets/faceunits/eyeLookUpLeft.target",
+          "bytes": 17382,
+          "sha256": "3c8b3e2ac2bb82561f72deb94bb3d58e3876675cd3b87262967df812bcd6acb9"
+        },
+        {
+          "path": "targets/faceunits/mouthPressLeft.target",
+          "bytes": 21555,
+          "sha256": "00613a25981f172decf2f95f0871dda1cb775bfcba65088e9e0978b441ca5b5a"
+        },
+        {
+          "path": "targets/faceunits/eyeLookDownRight.target",
+          "bytes": 11540,
+          "sha256": "568da82dd1a31eb5eb6a46025d56dbf13e6e9a9cb7950f0546111af0781d3f4c"
+        },
+        {
+          "path": "targets/faceunits/mouthPressRight.target",
+          "bytes": 21610,
+          "sha256": "27d1cf1610d2565be0fb99e1ff2e96dc8e58531e05309a69f961a638fa1a39a2"
+        },
+        {
+          "path": "targets/faceunits/mouthUpperUpLeft.target",
+          "bytes": 16255,
+          "sha256": "db4e4f0d22b5488c139a6a6434e0ba1599e30211fbd577796b071a409a19b075"
+        },
+        {
+          "path": "targets/faceunits/browOuterUpRight.target",
+          "bytes": 6775,
+          "sha256": "770fd5cb608adbeb778e17ab39e085f9472191d65056cebe0df5f3e4d6cab364"
+        },
+        {
+          "path": "targets/faceunits/mouthStretchLeft.target",
+          "bytes": 24684,
+          "sha256": "0b3622bfc1d922c9d686523800babd217e06d865338cb979485c2b22efd63c4d"
+        },
+        {
+          "path": "targets/faceunits/jawLeft.target",
+          "bytes": 40987,
+          "sha256": "21cf8350d2310e237ac0cf941a1928f67589c9166d71ae254d3a0d1079f25426"
+        },
+        {
+          "path": "targets/faceunits/mouthShrugUpper.target",
+          "bytes": 15600,
+          "sha256": "2991fcd27cf7ca215e222d30c31a23c79c6ee744a59501e336ea063a280b5b47"
+        },
+        {
+          "path": "targets/faceunits/browDownLeft.target",
+          "bytes": 11474,
+          "sha256": "095b8e45fc918aa17f845ea6490561644e10d83d3a5aa42790488a6806b2ccf1"
+        },
+        {
+          "path": "targets/faceunits/mouthDimpleLeft.target",
+          "bytes": 19204,
+          "sha256": "8d36c4877b39adffefd0f29ec19e9aae56ab3fe69733bf569b9c8c5c900062f7"
+        },
+        {
+          "path": "targets/faceunits/eyeBlinkRight.target",
+          "bytes": 16075,
+          "sha256": "00d159a70fad650b336eb6f739a1a6a47f916da4331ef9848fb0eef989ca5cc5"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "skins01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/skins01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/skins01/skins01_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 104227958,
+      "archiveSha256": "7495ab99287053bd19ff1636114e64b608994d9f7437fea6cc75ea387f96dba9",
+      "files": [
+        {
+          "path": "skins/toigo_light_skin_female_freckles/toigo_light_skin_female_freckles.thumb",
+          "bytes": 80123,
+          "sha256": "55370318f1afb64a744fcf669f94b18a076cc91ea8f631c101cc915a4e373867"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_freckles/toigo_light_skin_female_freckles.mhmat",
+          "bytes": 592,
+          "sha256": "5fa7b61141f0ab88a7e9368781ac5111403bd92dcf06e8fd08240930c6665f4a"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_freckles/young_lightskinned_female_diffuse_freckles.png",
+          "bytes": 5153644,
+          "sha256": "8d8b7dac34f97ebdd8605b51d527ac6863685054b33e1004b3e309599542beaf"
+        },
+        {
+          "path": "skins/darthfurby_caucasian_female/darthfurby_caucasian_female.mhmat",
+          "bytes": 944,
+          "sha256": "1fa139a87d9be34fdf34f28e24ba06084e13791bd3b599a596ae4fb6418b3d59"
+        },
+        {
+          "path": "skins/darthfurby_caucasian_female/darthfurby_caucasian_female.png",
+          "bytes": 3732939,
+          "sha256": "d706def48dc378a6696813bd188b8fa614e7dd1ea5c3cb734e623801fb8119ca"
+        },
+        {
+          "path": "skins/darthfurby_caucasian_female/darthfurby_caucasian_female.thumb",
+          "bytes": 79828,
+          "sha256": "da3524542115b89584236e55bf06d812d3fe525fec72ebe10ab3f601586c4bec"
+        },
+        {
+          "path": "skins/onlytheghosts_old_eurasian_female/onlytheghosts_old_eurasian_female.thumb",
+          "bytes": 79735,
+          "sha256": "2933f4f0a360095b12f18393a3f1f6494d0d3a531d3984a32337cd0273e8878c"
+        },
+        {
+          "path": "skins/onlytheghosts_old_eurasian_female/onlytheghosts_old_eurasian_female.mhmat",
+          "bytes": 956,
+          "sha256": "384870765440a9270d869441ab3d855d3bcdfe16ba7f59587950853b837b7434"
+        },
+        {
+          "path": "skins/onlytheghosts_old_eurasian_female/old_eurasian_female_diffuse.png",
+          "bytes": 4129568,
+          "sha256": "ff3e6ceba012b6be73f168b01145aeb4925f7db45b4790ab71b33a28e7ce644b"
+        },
+        {
+          "path": "skins/skalldyrssuppe_creamy_female/skalldyrssuppe_creamy_female.mhmat",
+          "bytes": 962,
+          "sha256": "0a993a28a05bb59aa120f992242cfb3a9b05f0b4f84344f016f48ed23f3d2af5"
+        },
+        {
+          "path": "skins/skalldyrssuppe_creamy_female/skalldyrssuppe_creamy_female.thumb",
+          "bytes": 80108,
+          "sha256": "f61f1313ba52e052a068bc077186b5a89e8b0391000c7049f50d4ab36738b2c2"
+        },
+        {
+          "path": "skins/skalldyrssuppe_creamy_female/creamy_female_diffuse.png",
+          "bytes": 3688955,
+          "sha256": "20d7fefd69a7ea913e4d32a4a4f4bfad6d1e7f97c8be9fa663c8ac1ff0ce1ef8"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_bronze/toigo_light_skin_female_bronze.thumb",
+          "bytes": 78771,
+          "sha256": "ec56d367d8ad0aa6f8c04e2bfa894e916e868ac87d782c172a4f674b6146faa2"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_bronze/young_lightskinned_female_diffuse_Bronze.png",
+          "bytes": 4172187,
+          "sha256": "535535f30bacd42111590df4b03cf3b6bcdb7db18f336ce670665ec332ab3e0b"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_bronze/toigo_light_skin_female_bronze.mhmat",
+          "bytes": 590,
+          "sha256": "9279383955cdc9fa11f179467ae07f7ad155a7ddd9bb31b50a59b01108343576"
+        },
+        {
+          "path": "skins/cutoff3d_indian_female_skin/indian_skin2e.png",
+          "bytes": 4894776,
+          "sha256": "09ec5071c5be9c3e1d36b52675eb053152796b3f75abc2e96853a277174856a8"
+        },
+        {
+          "path": "skins/cutoff3d_indian_female_skin/cutoff3d_indian_female_skin.mhmat",
+          "bytes": 903,
+          "sha256": "1f6be8ed6e4c64101f3c3dd82ff26e547946360def7d22ec49949716dcbcedb8"
+        },
+        {
+          "path": "skins/cutoff3d_indian_female_skin/cutoff3d_indian_female_skin.thumb",
+          "bytes": 79847,
+          "sha256": "b6334c0137571f18efac89d28ff763c6b2221f609750f568ab2f63f9eb8215ba"
+        },
+        {
+          "path": "skins/spreadcore_alana_caucasian_female_with_genitals_skin/Alana_Caucasian_Female_with_Genitals_skin.png",
+          "bytes": 3009080,
+          "sha256": "718d5fd6741627707af94023a3187b9f88dc1ca7bc869aa548cb0cd31279c295"
+        },
+        {
+          "path": "skins/spreadcore_alana_caucasian_female_with_genitals_skin/spreadcore_alana_caucasian_female_with_genitals_skin.mhmat",
+          "bytes": 981,
+          "sha256": "0a6b48eaedf13d989fdfbb7086c8d13e65108ad95c6817b351b0a343a02a7162"
+        },
+        {
+          "path": "skins/spreadcore_alana_caucasian_female_with_genitals_skin/spreadcore_alana_caucasian_female_with_genitals_skin.thumb",
+          "bytes": 78784,
+          "sha256": "17b1c7cd848cfe903f695e1a491856313bc965fa6cc7dec3f58bc4893e16cd8a"
+        },
+        {
+          "path": "skins/nyloseth_zoeyskin/nyloseth_zoeyskin.mhmat",
+          "bytes": 544,
+          "sha256": "22185c0f73113f03cf129afbfb8a0f88e84f0c797327d716ad054a5e526f01af"
+        },
+        {
+          "path": "skins/nyloseth_zoeyskin/nyloseth_zoeyskin.thumb",
+          "bytes": 80856,
+          "sha256": "6c9b07f7c56492ecd84b8987ba0b1b7f0e4b31cb1dd2cdb0bf19e7272b41712c"
+        },
+        {
+          "path": "skins/nyloseth_zoeyskin/zoeyskin.png",
+          "bytes": 5845895,
+          "sha256": "4c50d4efbb5b96e34ddd3b3d502f4f8b4e01a000261cafd6da80ab34b7e0ed11"
+        },
+        {
+          "path": "skins/bobby_03_young_female_hairless/bobby_03_young_female_hairless.mhmat",
+          "bytes": 1012,
+          "sha256": "bbe9c208a969ddd315c00ae295595c8d84290c6e53c9ee469cf1f395f0248763"
+        },
+        {
+          "path": "skins/bobby_03_young_female_hairless/bobby_03_young_female_hairless.thumb",
+          "bytes": 80823,
+          "sha256": "5abf4232a7711a685d5c061484043ce9c9ac05ea5b47e71af6e8d3b69842baba"
+        },
+        {
+          "path": "skins/bobby_03_young_female_hairless/Young_Female_Hairless.png",
+          "bytes": 4405289,
+          "sha256": "9e2fa4ab993dd938ba896bb98848bd65346500c4c0a07d8789d2f1e14bb3dd7f"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_bronze_with_makeup/young_lightskinned_female_diffuse6.png",
+          "bytes": 4320232,
+          "sha256": "8e238100ff8c05a12f4b4f612a7296cd2d10d0fbadf9fae84b5ea71f11884495"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_bronze_with_makeup/toigo_light_skin_female_bronze_with_makeup.thumb",
+          "bytes": 78113,
+          "sha256": "53b09127b5d832e9884acd158976b032637d44bb519e9c446345504a168713cf"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_bronze_with_makeup/toigo_light_skin_female_bronze_with_makeup.mhmat",
+          "bytes": 584,
+          "sha256": "b1142c21988bc4b5645e59a99f90abd0a89ed6ed4bbe68e7c2002df307101d21"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_with_violet_makeup/toigo_light_skin_female_with_violet_makeup.thumb",
+          "bytes": 81550,
+          "sha256": "a4bcd2acf09a642d7513ddf7c20ecf01bc773c0ff0e016ba7763c6777c48d36a"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_with_violet_makeup/young_lightskinned_female_diffuse5.png",
+          "bytes": 4250136,
+          "sha256": "edd64d688ea2052c3ec0edd60e6cf6f708368aa83a996393e17067ef0754a789"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_with_violet_makeup/toigo_light_skin_female_with_violet_makeup.mhmat",
+          "bytes": 584,
+          "sha256": "d186c16e661ca2c9e5342aec8b3d69155fcbf5cdfdc557ec428196d37704d02d"
+        },
+        {
+          "path": "skins/cutoff3d_indian_female_enhanced/cutoff3d_indian_female_enhanced.thumb",
+          "bytes": 79992,
+          "sha256": "b063b50220ef1efdbbfe4880253fd637639f0e02e07e44bbdea28126fc27016b"
+        },
+        {
+          "path": "skins/cutoff3d_indian_female_enhanced/cutoff3d_indian_female_enhanced.mhmat",
+          "bytes": 903,
+          "sha256": "5e87490319bc5e033aa3a80718d9c8e5493cc9991aa2d0248f807a61025b8df0"
+        },
+        {
+          "path": "skins/cutoff3d_indian_female_enhanced/indian_skin3e.png",
+          "bytes": 5319221,
+          "sha256": "087daf46924f3997f05a4ba66849409b564baf9c706f10879a40afe68899f5c4"
+        },
+        {
+          "path": "skins/flower-angel_red_head_skin/redhead.png",
+          "bytes": 4426704,
+          "sha256": "478a42938cdbbac878dfff8e5a21d5827ef2a6a26c6821ccbad61fea05e6554c"
+        },
+        {
+          "path": "skins/flower-angel_red_head_skin/flower-angel_red_head_skin.mhmat",
+          "bytes": 856,
+          "sha256": "59f2bbe5f780e81cdbfca4545c7cc35decb7aafb868436c1eb4919c8bdc2f5d5"
+        },
+        {
+          "path": "skins/flower-angel_red_head_skin/flower-angel_red_head_skin.thumb",
+          "bytes": 79792,
+          "sha256": "1a46e41f6545810e373a20b5c436efe358136a4c90c263eb3a35b550ab531ac8"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_ginger_with_makeup/young_lightskinned_female_diffuse_Ginger_Makeup.png",
+          "bytes": 5861392,
+          "sha256": "0bb9d8ed25fc0a7de5e06277e367e28747c428f145ad720922b6815b20c84943"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_ginger_with_makeup/toigo_light_skin_female_ginger_with_makeup.thumb",
+          "bytes": 80973,
+          "sha256": "800ca1a94f69860ed8595f1aa70763497548f5a988b0aa38b10e222aebbf05e9"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_ginger_with_makeup/toigo_light_skin_female_ginger_with_makeup.mhmat",
+          "bytes": 597,
+          "sha256": "97bffbb93330d7b1dc448ebc8e49a4c319f97f4fa57b8c3029a43fd4b66263b5"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_ginger_2/young_lightskinned_female_diffuse_Ginger2.png",
+          "bytes": 6655573,
+          "sha256": "6a644aa688dfe2451579533a578b63ee1d0785ab900b43d172d0f005f21d8a55"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_ginger_2/toigo_light_skin_female_ginger_2.thumb",
+          "bytes": 81636,
+          "sha256": "0344d7116589c019b323c9b1dfb78ccec281a3f2bc52d06d41aa2b1ee9f82b1b"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_ginger_2/toigo_light_skin_female_ginger_2.mhmat",
+          "bytes": 591,
+          "sha256": "ec0717f8df46260f3c76c7fd792bbd3cdde6065ab0d5f8463915c9d618e17938"
+        },
+        {
+          "path": "skins/callharvey3d_midtoned_female/callharvey3d_midtoned_female.mhmat",
+          "bytes": 1989,
+          "sha256": "806a323f06c50b687908ff29a82e82eb99442f7563f4b2806bd4c5e8665cc636"
+        },
+        {
+          "path": "skins/callharvey3d_midtoned_female/harvey_midtoned_female_diffuse.png",
+          "bytes": 4629462,
+          "sha256": "dd0e953bb1ec3eee3d4956853599372c8faf5ba69982f0b4c3cc220b70cb0be0"
+        },
+        {
+          "path": "skins/callharvey3d_midtoned_female/callharvey3d_midtoned_female.thumb",
+          "bytes": 79690,
+          "sha256": "3953d7e30487222980bc10554e964e149793ce9f316918c25584726d79eed2ce"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_ginger/young_lightskinned_female_diffuse_ginger.png",
+          "bytes": 5862054,
+          "sha256": "8b547a325983272838738b58a5992f032f3cb065ce137699f94211e96ead13b1"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_ginger/toigo_light_skin_female_ginger.thumb",
+          "bytes": 80846,
+          "sha256": "afee1ab9847fc04f99efeb67e78bc6f80f04a98d028be4f4f5ed704df36e510b"
+        },
+        {
+          "path": "skins/toigo_light_skin_female_ginger/toigo_light_skin_female_ginger.mhmat",
+          "bytes": 590,
+          "sha256": "784eeb2f5c245d1317405a8bd14a88bb96dbb52b4e857eeab479b7faeb5b05b9"
+        },
+        {
+          "path": "skins/toigo_light_skin_with_natural_makeup/young_lightskinned_female_diffuse4.png",
+          "bytes": 4316512,
+          "sha256": "53532399f5f74d560680313549cd72fde4fc81cbe747ee9c9ae90a554eda52e1"
+        },
+        {
+          "path": "skins/toigo_light_skin_with_natural_makeup/toigo_light_skin_with_natural_makeup.thumb",
+          "bytes": 80113,
+          "sha256": "da26203d41d71eba47f1ad6cd96d11ae038c1ad727ee64674c19d4379d766a89"
+        },
+        {
+          "path": "skins/toigo_light_skin_with_natural_makeup/toigo_light_skin_with_natural_makeup.mhmat",
+          "bytes": 584,
+          "sha256": "9e08039344a808d1cd1e4a037d34f73b8daa3f3d78c3d2adf47535cd0a8869d8"
+        },
+        {
+          "path": "skins/toigo_light_skin_with_makeup/young_lightskinned_female_diffuse3.png",
+          "bytes": 4275605,
+          "sha256": "caba79d3e38bc9c39ca8622078b8e0ba80c8d948d7af6d03e5a90ffa650a4223"
+        },
+        {
+          "path": "skins/toigo_light_skin_with_makeup/toigo_light_skin_with_makeup.mhmat",
+          "bytes": 586,
+          "sha256": "97dd1ea05c0cd59171eeff6f6ef4347b4ada1f2f2e2bd03168d4f17c0a216014"
+        },
+        {
+          "path": "skins/toigo_light_skin_with_makeup/toigo_light_skin_with_makeup.thumb",
+          "bytes": 82009,
+          "sha256": "1711d37d32c990e26aedcbc0b6b8607e58659d729cca837e9bfb676492e35f44"
+        },
+        {
+          "path": "skins/onlytheghosts_middle_aged_eurasian_female/onlytheghosts_middle_aged_eurasian_female.thumb",
+          "bytes": 79709,
+          "sha256": "f688e25562057517fb4571c06acb0eabc081670686940daf19f0a3df4a88954a"
+        },
+        {
+          "path": "skins/onlytheghosts_middle_aged_eurasian_female/onlytheghosts_middle_aged_eurasian_female.mhmat",
+          "bytes": 968,
+          "sha256": "00764fcd556a1cbaf5ca510f08ab978199dd5942896938342d2d1cc1695e5825"
+        },
+        {
+          "path": "skins/onlytheghosts_middle_aged_eurasian_female/middleage_eurasian_female_diffuse.png",
+          "bytes": 3645237,
+          "sha256": "621d572153231348c5ff1248a72721109f5b4855215c895cb15d2991a22fff84"
+        },
+        {
+          "path": "skins/blindsaypatten_uniform_skin_texture/blindsaypatten_uniform_skin_texture.mhmat",
+          "bytes": 2006,
+          "sha256": "efb9d157052b78abf5b7890637c1538f557cfc368cdf6d7875209f2e4269d93e"
+        },
+        {
+          "path": "skins/blindsaypatten_uniform_skin_texture/skin_texture.png",
+          "bytes": 1037180,
+          "sha256": "b30c832a5610e9e1e981f913d25e7d7055e4cb90cdb59c23acd04a168392506a"
+        },
+        {
+          "path": "skins/blindsaypatten_uniform_skin_texture/blindsaypatten_uniform_skin_texture.thumb",
+          "bytes": 81560,
+          "sha256": "be4d1e4e1498f3e33a2340947baed0f8b6e5e8f255036ee52e57f294aa04517c"
+        },
+        {
+          "path": "skins/onlytheghosts_young_eurasian_female/young_eurasian_female_diffuse.png",
+          "bytes": 3716441,
+          "sha256": "e4547a04bab2244d8ec6bcb1d239f4cddb83f145d4ce2a5c7734ec514c8bebcf"
+        },
+        {
+          "path": "skins/onlytheghosts_young_eurasian_female/onlytheghosts_young_eurasian_female.mhmat",
+          "bytes": 949,
+          "sha256": "90f77f4d2a62cd8faaec0df3370c73ebd3efe1fb9f07e9a6228613dcf505b8be"
+        },
+        {
+          "path": "skins/onlytheghosts_young_eurasian_female/onlytheghosts_young_eurasian_female.thumb",
+          "bytes": 80017,
+          "sha256": "3b564d6a4dbfc7c1b5dbe6b64cf919237e633d6650dcce86c20ab7a44eeaa61f"
+        },
+        {
+          "path": "skins/saltycowdawg_genuine_caucasian_female_with_genitals/young_lightskinned_female_genuine_genitals_blush_dark_diffuse.png",
+          "bytes": 5103539,
+          "sha256": "fbd16dfc379f0c01752694ccab03834415a5ffab318dbde7036256b33e0fd94e"
+        },
+        {
+          "path": "skins/saltycowdawg_genuine_caucasian_female_with_genitals/saltycowdawg_genuine_caucasian_female_with_genitals.thumb",
+          "bytes": 80731,
+          "sha256": "8d287849ea4aa6948dbe4ec75ebf0129240f3687df9176b3ae41d9e952ffd32e"
+        },
+        {
+          "path": "skins/saltycowdawg_genuine_caucasian_female_with_genitals/saltycowdawg_genuine_caucasian_female_with_genitals.mhmat",
+          "bytes": 1044,
+          "sha256": "d7eabb634604755817ae51be44faa60f86cd5005f54d1dd5ee07a48e0d090caf"
+        },
+        {
+          "path": "packs/skins01.json",
+          "bytes": 13348,
+          "sha256": "da310f988040625aa2bcc8d1b21ecbd227f19abc66156bc7f907e529af462b0c"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "skins02",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/skins02.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/skins02/skins02_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 76112708,
+      "archiveSha256": "1613f1ef3afca53094511d26620ed7cf1d2dedc29ed3d384d60bdebe250698ae",
+      "files": [
+        {
+          "path": "skins/jartur69_old_slavic_male_with_genitals_and_beard/jartur69_old_slavic_male_with_genitals_and_beard.thumb",
+          "bytes": 87944,
+          "sha256": "1659a3e1bd1ba0148b437393a1d4269f7536d5cdece34d4a95a50249443bae78"
+        },
+        {
+          "path": "skins/jartur69_old_slavic_male_with_genitals_and_beard/jartur69_old_slavic_male_with_genitals_and_beard.mhmat",
+          "bytes": 1057,
+          "sha256": "d6f5d36813d691da83b5ddcebe4b4c0c253409cf2c2bab9f6c1585ab40144162"
+        },
+        {
+          "path": "skins/jartur69_old_slavic_male_with_genitals_and_beard/Jartur_old_Slavic_Male_with_Genitals_and_beard_lsdif.png",
+          "bytes": 5693011,
+          "sha256": "0369208a031e92a5476e0a477a54ce1bd1d9066608708975a0ab862053592a42"
+        },
+        {
+          "path": "skins/ken1138_caucasian_male_tattooed_skin/ken1138_caucasian_male_tattooed_skin.thumb",
+          "bytes": 91328,
+          "sha256": "f4a2a65fce5ab05d0dde30e440565864863bdeae47175cb3430c27879490c6fd"
+        },
+        {
+          "path": "skins/ken1138_caucasian_male_tattooed_skin/Caucasion_TatooedMale_Skin_Difuse.png",
+          "bytes": 4448406,
+          "sha256": "0116beb3529d9594236eb7f1b20d58cc791a7ef4c432d594f74e2c9d6623a22e"
+        },
+        {
+          "path": "skins/ken1138_caucasian_male_tattooed_skin/ken1138_caucasian_male_tattooed_skin.mhmat",
+          "bytes": 527,
+          "sha256": "c38c136499eeadbebc5d0db9679e05f451c07be4e7977a671324fdcf599a8a0f"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_freckles/young_lightskinned_male_diffuse_Freckles.png",
+          "bytes": 5175767,
+          "sha256": "32d33fab52bda1b6bc8cd134bb34f2980a77d2b51c9f048e8ea00c861b4da604"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_freckles/toigo_light_skin_male_freckles.thumb",
+          "bytes": 83963,
+          "sha256": "c68c31e0470bd5d0ce1fe70927ab23cb1b5d8c544a15d2798442d917d367f7ce"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_freckles/toigo_light_skin_male_freckles.mhmat",
+          "bytes": 582,
+          "sha256": "a4b38e203fba3fc3cfcbf40fad2b25dcb59ba5d4bb8456949e39363b517b9529"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_with_eyeliner/young_lightskinned_male_diffuse_Eyeliner.png",
+          "bytes": 4275205,
+          "sha256": "77855dfdec14370d5cdd6c149bde748d56332d1c3b76cac97514e164d3168752"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_with_eyeliner/toigo_light_skin_male_with_eyeliner.mhmat",
+          "bytes": 582,
+          "sha256": "7a3a0ead5289768cd8a94ffe5c71bc81065603a7b35084b1763fe7b28364b81c"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_with_eyeliner/toigo_light_skin_male_with_eyeliner.thumb",
+          "bytes": 82907,
+          "sha256": "40e66b9580f34f32728ca977613c388003aeac0c6cb11f81b8cc82ebc40b09d8"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_ginger/toigo_light_skin_male_ginger.thumb",
+          "bytes": 86540,
+          "sha256": "4467e356a251d8065d5d0a60ce5426f4114b8933b83224412c5254992085172b"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_ginger/toigo_light_skin_male_ginger.mhmat",
+          "bytes": 580,
+          "sha256": "a776df8287b57eb74d9d0594033c5e8f49f31ae6a4234e6bc45dcea25d006f22"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_ginger/young_lightskinned_male_diffuse_Ginger.png",
+          "bytes": 6764307,
+          "sha256": "795eec22b27ba5a2527d99e60a31be61e06a45a39250c39b24b36438e963c4aa"
+        },
+        {
+          "path": "skins/mindfront_aksel_skin/mindfront_aksel_skin.mhmat",
+          "bytes": 982,
+          "sha256": "ed79cb17edbb5929dd83474a46f045df7d5f31d0b9c1156c87f563bd2bbbfab6"
+        },
+        {
+          "path": "skins/mindfront_aksel_skin/Aksel_Skin_diffuse.png",
+          "bytes": 4247107,
+          "sha256": "268ee6d1ea9665f8050d040c7b47971884428628021418ae52f68912859f5e60"
+        },
+        {
+          "path": "skins/mindfront_aksel_skin/Aksel_Skin_NRM.png",
+          "bytes": 4706189,
+          "sha256": "2bf3632a4bfb1631d9ae15568c7de5c7254c780e5168f1546827f32d50f5212d"
+        },
+        {
+          "path": "skins/mindfront_aksel_skin/Aksel_Skin_SPEC.png",
+          "bytes": 2074438,
+          "sha256": "d34638826d48d6fdb632f3a18296999630edf2879e7301356dfa60e6d61808f7"
+        },
+        {
+          "path": "skins/mindfront_aksel_skin/mindfront_aksel_skin.thumb",
+          "bytes": 85599,
+          "sha256": "52c48a768ecef782641285b8ef2e59828f09d441d42ed8593dceb350204b3b5d"
+        },
+        {
+          "path": "skins/mindfront_skin_male_african_middleage/skin_male_african_middleage_SPEC.png",
+          "bytes": 2585972,
+          "sha256": "98b8f5dc6f7e3edbc43501f394f4e84c717d32a70e569a4417a076c2b84fc72a"
+        },
+        {
+          "path": "skins/mindfront_skin_male_african_middleage/skin_male_african_middleage_NRM.png",
+          "bytes": 4129336,
+          "sha256": "5b7e90353022b38cd8f59606f39ca4a5c2af51de3589240ad8592748b58bf102"
+        },
+        {
+          "path": "skins/mindfront_skin_male_african_middleage/skin_male_african_middleage.png",
+          "bytes": 4139484,
+          "sha256": "5130c59aa53fa92044030c6b1c94d8627cddc4fc2512608cbe0bc4380f5198b9"
+        },
+        {
+          "path": "skins/mindfront_skin_male_african_middleage/mindfront_skin_male_african_middleage.mhmat",
+          "bytes": 1076,
+          "sha256": "764938fd5178721aaee6d877e41be5171dd937e10e8267c48db03c9542c83447"
+        },
+        {
+          "path": "skins/mindfront_skin_male_african_middleage/mindfront_skin_male_african_middleage.thumb",
+          "bytes": 86008,
+          "sha256": "43b0bb07c54392fa6f928a49ec93824d3a64972b5ddce3dfcf1d207bd79f1e4f"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_bronze/toigo_light_skin_male_bronze.thumb",
+          "bytes": 81766,
+          "sha256": "0e106150237194cda718eef1df20d26080137476da198eddc570a46806ffe16b"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_bronze/young_lightskinned_male_diffuse_Bronze.png",
+          "bytes": 4339066,
+          "sha256": "5a53213f061bfa97ee0afd6b40650ffbc089a479c144e63f3c39acceca5853c0"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_bronze/toigo_light_skin_male_bronze.mhmat",
+          "bytes": 580,
+          "sha256": "4dbc8cd5a4c37b415556e76b6b7c5802e4d1432fffa3b0669646c5a92fb584b7"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_with_emo_eyes/toigo_light_skin_male_with_emo_eyes.thumb",
+          "bytes": 82962,
+          "sha256": "27b87060199900520bb527c0569045a25dc9d7321a158434833cd932632eb5a9"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_with_emo_eyes/young_lightskinned_male_diffuse_EmoEyes.png",
+          "bytes": 4277065,
+          "sha256": "bbef0c701d3c30204859ed14fc50c72e2b546909134a76242e2ddec6ff0ef625"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_with_emo_eyes/toigo_light_skin_male_with_emo_eyes.mhmat",
+          "bytes": 581,
+          "sha256": "576462273bbe567787da10332e4f95cae0867f67580452c582554271dd35aadc"
+        },
+        {
+          "path": "skins/jartur69_middleage_slavic_male_with_genitals_and_beard/jartur69_middleage_slavic_male_with_genitals_and_beard.thumb",
+          "bytes": 87335,
+          "sha256": "523068dc085dc952647dbe84c072319894a303063ebf8a61dd4a9cd5aae9d851"
+        },
+        {
+          "path": "skins/jartur69_middleage_slavic_male_with_genitals_and_beard/jartur69_middleage_slavic_male_with_genitals_and_beard.mhmat",
+          "bytes": 1093,
+          "sha256": "803a8be0a00ae27db9b9c94778b441e77de8ccacb808d48a3ea25877ae94b69a"
+        },
+        {
+          "path": "skins/jartur69_middleage_slavic_male_with_genitals_and_beard/Jartur_mid_old_Slavic_Male_with_Genitals_and_Beard_lsdif_lighter.png",
+          "bytes": 5615645,
+          "sha256": "0f1a86d78af8bc1e55ae21cfaca0e7308384f789796adc77a78e4d22ccaf419c"
+        },
+        {
+          "path": "skins/rehmanpolanski_skin_viking_tattoos/rehmanpolanski_skin_viking_tattoos.mhmat",
+          "bytes": 1967,
+          "sha256": "98999433ebe68b981b9c67385b06442657bd8e4e34de9bb43b2fe6f4a1aa8f9d"
+        },
+        {
+          "path": "skins/rehmanpolanski_skin_viking_tattoos/viking_male_diffuse.png",
+          "bytes": 4694530,
+          "sha256": "d83c147c112130dbb0f192cc29c969c82d76069f95e53348ac64c0cecf21cda1"
+        },
+        {
+          "path": "skins/rehmanpolanski_skin_viking_tattoos/rehmanpolanski_skin_viking_tattoos.thumb",
+          "bytes": 86281,
+          "sha256": "8e6541249fc202965e7a48fd2f5a9eaf955f811015beea717f9be95f90d77847"
+        },
+        {
+          "path": "skins/onlytheghosts_old_eurasian_male/onlytheghosts_old_eurasian_male.mhmat",
+          "bytes": 961,
+          "sha256": "74bac75fced47972c27c1ac2fb56e4e3770be957ff239c576888cd7e5a8f7969"
+        },
+        {
+          "path": "skins/onlytheghosts_old_eurasian_male/onlytheghosts_old_eurasian_male.thumb",
+          "bytes": 83482,
+          "sha256": "ba93f51d3d9c0a500fc730a18084521b914cae60e81297e78901898dd8376a1d"
+        },
+        {
+          "path": "skins/onlytheghosts_old_eurasian_male/old_eurasian_male_diffuse.png",
+          "bytes": 3955408,
+          "sha256": "923dee56ac9527886ab8b0498566bea15442a37ea4b4adaf88e40138ab38a0d4"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_with_goth_makeup/toigo_light_skin_male_with_goth_makeup.thumb",
+          "bytes": 86331,
+          "sha256": "d6ba5d323c0b472ae088aac649fb29c3d820154c70a15ab25ba7a5b3744abada"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_with_goth_makeup/toigo_light_skin_male_with_goth_makeup.mhmat",
+          "bytes": 584,
+          "sha256": "09fd687e5dbcccbf8bd567fbbc07e20ba15b1a4ce18cb0ef1ff4c04f2728f659"
+        },
+        {
+          "path": "skins/toigo_light_skin_male_with_goth_makeup/young_lightskinned_male_diffuse_GothMakeup.png",
+          "bytes": 3982781,
+          "sha256": "ce90647e92301b733da28b79d6a74368027ea3c42c39b28aabf295affd3b9ac3"
+        },
+        {
+          "path": "packs/skins02.json",
+          "bytes": 7907,
+          "sha256": "35c4e7d05d882537b6312cbbc95830347eb547941248dbdb5f5595e6d9e1e705"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "shirts01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/shirts01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/shirts01/shirts01_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 24479483,
+      "archiveSha256": "a5a723b0e84a109bb190fcfeac7f1de4138d875da3e30fe5b3340eac9f38bcd3",
+      "files": [
+        {
+          "path": "clothes/toigo_camisole_top/CamisoleTop.png",
+          "bytes": 4827382,
+          "sha256": "9277a2c8bbd15c379302b8f08f33420e87e8df4cfb234a83b698856c595a8385"
+        },
+        {
+          "path": "clothes/toigo_camisole_top/toigo_camisole_top.thumb",
+          "bytes": 70987,
+          "sha256": "b1f9b8b1859023189791d87de44eef4f1c176675a5568d435a5ee479076eaac7"
+        },
+        {
+          "path": "clothes/toigo_camisole_top/toigo_camisole_top.mhclo",
+          "bytes": 287125,
+          "sha256": "2954430d051b9707acdb9fee2aebdc8a250aab473f32452ef6b86684e8c26ffc"
+        },
+        {
+          "path": "clothes/toigo_camisole_top/camisole_top.obj",
+          "bytes": 352621,
+          "sha256": "2f4377c34c55608299ebae72717073b258b12f0ba1783d10db1fc037601be377"
+        },
+        {
+          "path": "clothes/toigo_camisole_top/camisole_top.mhmat",
+          "bytes": 502,
+          "sha256": "c12632e85622cc6b64a6e8f81fbbfc6862d6a56c1df332fb3c8644dbccba4bdc"
+        },
+        {
+          "path": "clothes/toigo_basic_tucked_t-shirt/t_shirt_basic_tucked.obj",
+          "bytes": 109974,
+          "sha256": "22159cf14d1f6831f931b49625f8f7692910bac22499c43466c0b5a2159b4d03"
+        },
+        {
+          "path": "clothes/toigo_basic_tucked_t-shirt/T-shirt_basic-bump.png",
+          "bytes": 181491,
+          "sha256": "dfe923b14a9188857d12eb227ceb6365dcf1ec3cd97e42f30c6fe3ae2c474578"
+        },
+        {
+          "path": "clothes/toigo_basic_tucked_t-shirt/T-shirt_basic.png",
+          "bytes": 861166,
+          "sha256": "c1992ad975e14aa2cef891ff9632d28283607b2de6160d72e350f059043a063b"
+        },
+        {
+          "path": "clothes/toigo_basic_tucked_t-shirt/toigo_basic_tucked_t-shirt.thumb",
+          "bytes": 62324,
+          "sha256": "2826621aa9c17847e95506e8615db52ad45675914e5e3798f65cbf92c5b3811d"
+        },
+        {
+          "path": "clothes/toigo_basic_tucked_t-shirt/toigo_basic_tucked_t-shirt.mhclo",
+          "bytes": 94278,
+          "sha256": "c34bd03895c5ad9ec46965ef7d5f3e5e8c567630797ab312f8762c1d9fde8f71"
+        },
+        {
+          "path": "clothes/toigo_basic_tucked_t-shirt/t_shirt_basic_tucked.mhmat",
+          "bytes": 509,
+          "sha256": "44098003a7ed47cd4c613d04adcdccaae47fe0d2b380bf3c25f105a739814f94"
+        },
+        {
+          "path": "clothes/namuhekam_male_polo_shirt/Polo_Base_Color.png",
+          "bytes": 1255797,
+          "sha256": "d8e74dbcc3e79227dd7f6d8b1e0ed6c614eb11d4dc3cfeb935222783c23ae64b"
+        },
+        {
+          "path": "clothes/namuhekam_male_polo_shirt/Polo_t-shirt.obj",
+          "bytes": 181381,
+          "sha256": "aaee5f49077a8bacb8b1077910e4b9cc7946d587c75e367273f4ecaf94abd627"
+        },
+        {
+          "path": "clothes/namuhekam_male_polo_shirt/namuhekam_male_polo_shirt.thumb",
+          "bytes": 57437,
+          "sha256": "c5343f1f6282963d05d4f16ed2799b8441d75f676ad3045b5f329c21bf0fa8ed"
+        },
+        {
+          "path": "clothes/namuhekam_male_polo_shirt/Polo_Normal_OpenGL.png",
+          "bytes": 5311773,
+          "sha256": "1428ecac615cf45d409f42167b3d4cba70ea77a14a0c4f06ff5d01b75e7a8b5c"
+        },
+        {
+          "path": "clothes/namuhekam_male_polo_shirt/Polo_t-shirt.mhmat",
+          "bytes": 427,
+          "sha256": "fb47735dab1f3aacf39b9aea7e9c8343ea47c39f8a13fab559ba505b7c28356c"
+        },
+        {
+          "path": "clothes/namuhekam_male_polo_shirt/Polo_Roughness.png",
+          "bytes": 562396,
+          "sha256": "b7205361068df100f8f63256a265d052dfa4bbec96d826e7999b23fcf17c95c2"
+        },
+        {
+          "path": "clothes/namuhekam_male_polo_shirt/Polo_Height.png",
+          "bytes": 1036116,
+          "sha256": "f69d99fab6b30ad1972ac27e260f6e59129f7e3dcb988ed4c75d64cca29c386e"
+        },
+        {
+          "path": "clothes/namuhekam_male_polo_shirt/namuhekam_male_polo_shirt.mhclo",
+          "bytes": 135942,
+          "sha256": "1639239b0d6d16ef2ca98f1f5af1af447d1e9e6950cd0fad9ecf774fa597434b"
+        },
+        {
+          "path": "clothes/elvs_crude_t-shirt_male/crude_male_tex.png",
+          "bytes": 9204,
+          "sha256": "0704c69ec9ebaf4a9ab0ba04a103a9350939971ca8222f130f4e3defecdc2231"
+        },
+        {
+          "path": "clothes/elvs_crude_t-shirt_male/elvs_crude_t-shirt_male.mhclo",
+          "bytes": 75660,
+          "sha256": "64dd3e6e2fbba39cc792854e0ae3e2c4829a37fa4e4b690f463c2956476294da"
+        },
+        {
+          "path": "clothes/elvs_crude_t-shirt_male/crude_male_shirt.obj",
+          "bytes": 80940,
+          "sha256": "3389b981a826396213cce2e69f40b3d9eca6cdfadcfcbee2774acb1dfb322fa7"
+        },
+        {
+          "path": "clothes/elvs_crude_t-shirt_male/elvs_crude_t-shirt_male.thumb",
+          "bytes": 32748,
+          "sha256": "0507fb8a0c2aea8e5e3ce861334780a94eafe15550478df2df6d557fe494d692"
+        },
+        {
+          "path": "clothes/elvs_crude_t-shirt_male/crude_male_shirt.mhmat",
+          "bytes": 794,
+          "sha256": "4e456f7b85ff3023b2ec3b4ed58b0ccceac621f3a02f4887d04eaa2a781b229a"
+        },
+        {
+          "path": "clothes/toigo_fisherman_sweater/sweater_fisherman.obj",
+          "bytes": 172798,
+          "sha256": "2844465f4e798666a90f631ea4a89ae30d3e526ef045a978d338908750d21d09"
+        },
+        {
+          "path": "clothes/toigo_fisherman_sweater/shirt-knit-NORM.png",
+          "bytes": 598273,
+          "sha256": "c3458d9b5174d7c34beed74618828c26f479200512d691a6bada34e7ea5d9a62"
+        },
+        {
+          "path": "clothes/toigo_fisherman_sweater/toigo_fisherman_sweater.mhclo",
+          "bytes": 144016,
+          "sha256": "b454960bdd61985f246e88e547a127a75d590dc87d6c1a4062fb7c7c281d8999"
+        },
+        {
+          "path": "clothes/toigo_fisherman_sweater/toigo_fisherman_sweater.thumb",
+          "bytes": 75154,
+          "sha256": "a64cdf427b565eb72d69c4e3b93cd6021df66fe4a7e30c14c55fbced8c3df391"
+        },
+        {
+          "path": "clothes/toigo_fisherman_sweater/shirt-knit.png",
+          "bytes": 2316765,
+          "sha256": "a7d526797da4cdc1a79603a35abebf41e577277267f36db6641cdb6cebe6ffb1"
+        },
+        {
+          "path": "clothes/toigo_fisherman_sweater/sweater_fisherman.mhmat",
+          "bytes": 509,
+          "sha256": "254c011b3edae8cbab7adb2d082de670dd41b26324bf5772318b7557a127fd64"
+        },
+        {
+          "path": "clothes/toigo_keyhole_tank_top/tank_keyhole_neck.mhmat",
+          "bytes": 474,
+          "sha256": "6cdb64864b29896a03032d3aee32579c7242f5a538fd5eb68e49a2c6f1f96d78"
+        },
+        {
+          "path": "clothes/toigo_keyhole_tank_top/toigo_keyhole_tank_top.thumb",
+          "bytes": 79632,
+          "sha256": "f2a8af8612440f583179436e5a1eaab3fbbd5fe7b4d7c26cc369aa605976269b"
+        },
+        {
+          "path": "clothes/toigo_keyhole_tank_top/tank_keyhole_neck.obj",
+          "bytes": 53692,
+          "sha256": "ab1cf8d5ea20ea88fa2af49a8c82bb57b0875fd3245701abf2aee6ab8020c601"
+        },
+        {
+          "path": "clothes/toigo_keyhole_tank_top/Giraffe.png",
+          "bytes": 1335850,
+          "sha256": "d65c8852e82d9f5b44511f645bb3a53567fa33f749b4148824183cbe8c8dbe01"
+        },
+        {
+          "path": "clothes/toigo_keyhole_tank_top/toigo_keyhole_tank_top.mhclo",
+          "bytes": 49748,
+          "sha256": "3d806939bb7a31d7868800a90aeccbc2c327b64ba389965e0d575b9ff27a16d3"
+        },
+        {
+          "path": "clothes/toigo_turtleneck_halter_top/toigo_turtleneck_halter_top.mhclo",
+          "bytes": 195859,
+          "sha256": "f9768a84dabe755ef6b50ca2e1763f2cbedc7e09ce4133bd2520c2430832582e"
+        },
+        {
+          "path": "clothes/toigo_turtleneck_halter_top/turtleneck_halter.mhmat",
+          "bytes": 479,
+          "sha256": "faaf69214ad10fd23fe2ebbb07a886999f86a8fc6775ae00629ba5605307987c"
+        },
+        {
+          "path": "clothes/toigo_turtleneck_halter_top/toigo_turtleneck_halter_top.thumb",
+          "bytes": 42271,
+          "sha256": "ef374556db27bf8afaf22d4aa5f760d4c8cecab81ec9e21f297a93ad0544cf3b"
+        },
+        {
+          "path": "clothes/toigo_turtleneck_halter_top/turtleneck_halter.obj",
+          "bytes": 235957,
+          "sha256": "de2bb66a761c74b90f4f289d244b5c49a566c7755f8fb7281a3c5e2c1d0ad64c"
+        },
+        {
+          "path": "clothes/toigo_turtleneck_halter_top/ShadesTex-PINK.png",
+          "bytes": 1775694,
+          "sha256": "cd981ab28ff1916e168f64c7933a82a022fae670b6b301f0c307a1807f4a7b3a"
+        },
+        {
+          "path": "clothes/skalldyrssuppe_tube_top_funky_colors/skalldyrssuppe_tube_top_funky_colors.mhclo",
+          "bytes": 54893,
+          "sha256": "99f193451b32a6640b8114439fa6051a7e36832068d933f87156b215ea030a93"
+        },
+        {
+          "path": "clothes/skalldyrssuppe_tube_top_funky_colors/tube_top.obj",
+          "bytes": 116463,
+          "sha256": "d1e8a972011ce8f26a5897be48556f7affeb896fe5875b2658b0820db7701656"
+        },
+        {
+          "path": "clothes/skalldyrssuppe_tube_top_funky_colors/tube_top_diff.png",
+          "bytes": 318320,
+          "sha256": "aa964af2a43c0b9986978e601c23b4ec66f52601148ea75a6247e20e245e5dca"
+        },
+        {
+          "path": "clothes/skalldyrssuppe_tube_top_funky_colors/skalldyrssuppe_tube_top_funky_colors.thumb",
+          "bytes": 78508,
+          "sha256": "77912fac515bdcf44c9f784699bcf0709b2402607bc0e912e45f6f4f871c2d2c"
+        },
+        {
+          "path": "clothes/skalldyrssuppe_tube_top_funky_colors/tube_top.mhmat",
+          "bytes": 515,
+          "sha256": "ed5f6a50742abee855d457f7616f6b88f564180743860e8d1ddfffeb02112264"
+        },
+        {
+          "path": "clothes/skalldyrssuppe_tube_top_funky_colors/tube_top_uv.png",
+          "bytes": 549849,
+          "sha256": "21911c81024905ff36b124f74658c543ed83b034531c43ddd308a429866e1d4e"
+        },
+        {
+          "path": "clothes/joepal_crude_t-shirt_female/CrudeFemaleTshirtDiffuse.png",
+          "bytes": 244290,
+          "sha256": "a9783054a946e51f2fde74cda2e9dc313d04ad1ddde811fe67f7a1616da0fc94"
+        },
+        {
+          "path": "clothes/joepal_crude_t-shirt_female/crudefemaletshirt.mhmat",
+          "bytes": 494,
+          "sha256": "69749cb47afa4184ea3978153f34e1160a61675cf6ad7dce4f650a4bf1cacc1c"
+        },
+        {
+          "path": "clothes/joepal_crude_t-shirt_female/crudefemaletshirt.obj",
+          "bytes": 80936,
+          "sha256": "83d20bb41bd5335d020c7e8b6bf5f969dd6cd93a5d5e84bac63cb222a135e9b4"
+        },
+        {
+          "path": "clothes/joepal_crude_t-shirt_female/joepal_crude_t-shirt_female.mhclo",
+          "bytes": 74804,
+          "sha256": "4feb91f93f9228d0ba3c030cf325f5896143583d81025311ae37b1c9c2dc04a7"
+        },
+        {
+          "path": "clothes/joepal_crude_t-shirt_female/joepal_crude_t-shirt_female.thumb",
+          "bytes": 29174,
+          "sha256": "5176ce8eccb6539d531d77e2e2088ca1ba26142f63db3750c9b4c0bb7c2c28f1"
+        },
+        {
+          "path": "clothes/toigo_bodice-style_top/Bodice-spec.png",
+          "bytes": 24974,
+          "sha256": "915cd0dd9acf3caed0cee1b72df921693752e05ed58476247f137f36bb6839c8"
+        },
+        {
+          "path": "clothes/toigo_bodice-style_top/toigo_bodice-style_top.thumb",
+          "bytes": 47164,
+          "sha256": "b402a4d3817bbc81237f30d0775bb6c66f78fdffced990db258b141777b149be"
+        },
+        {
+          "path": "clothes/toigo_bodice-style_top/toigo_bodice-style_top.mhclo",
+          "bytes": 69391,
+          "sha256": "995f41209f5366483a94158d779e1dae2d8fd580914c1b15673c4b6722b81030"
+        },
+        {
+          "path": "clothes/toigo_bodice-style_top/Bodice.png",
+          "bytes": 898747,
+          "sha256": "291ca9c9bfdef0d1684f0c94e7fe1e1b4264ac5ecd3a08f89c243b2be49ecc6a"
+        },
+        {
+          "path": "clothes/toigo_bodice-style_top/Bodice-NORM.png",
+          "bytes": 1545349,
+          "sha256": "f0ee8ff32f153d1b7d691d72d901c9f47e4af1846c787cde8db7b59dcc9752fe"
+        },
+        {
+          "path": "clothes/toigo_bodice-style_top/bodice_style_top.mhmat",
+          "bytes": 528,
+          "sha256": "b67abab1e4ba409122b093bf773ee686d00fee19c77f34a1f7bbbcfc581b262a"
+        },
+        {
+          "path": "clothes/toigo_bodice-style_top/bodice_style_top.obj",
+          "bytes": 76496,
+          "sha256": "08be587b0a95de97e331a8432e9f33444783411f2060614a4f0776749fd70c25"
+        },
+        {
+          "path": "packs/shirts01.json",
+          "bytes": 8264,
+          "sha256": "fc1bdab84824c7f36e1482f8f40d381cdeda49315003caba50a40d06b8ed2998"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    },
+    {
+      "id": "pants01",
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/pants01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/pants01/pants01_cc0.zip",
+      "license": "CC0-1.0",
+      "archiveBytes": 21908723,
+      "archiveSha256": "e4e0ec60db34f279be291a83cfd7b342a7c5cf09bb7676682a5f39f4f6ac4ad9",
+      "files": [
+        {
+          "path": "clothes/toigo_wool_pants/Pants_wool.png",
+          "bytes": 1355120,
+          "sha256": "a820b0dc4f9f881956a068f26889ca677b696dbdccfdbf2a168e7b327b390ab6"
+        },
+        {
+          "path": "clothes/toigo_wool_pants/toigo_wool_pants.thumb",
+          "bytes": 36834,
+          "sha256": "23dfe8875ee2fbdaef1e705871d2054868198fc415188ec177bebf96a09b944c"
+        },
+        {
+          "path": "clothes/toigo_wool_pants/toigo_wool_pants.mhclo",
+          "bytes": 93219,
+          "sha256": "ac1a57a817976d80ece8a88698873d54de7f252d01ba3dca5e361693621fcf22"
+        },
+        {
+          "path": "clothes/toigo_wool_pants/pants_wool.obj",
+          "bytes": 108902,
+          "sha256": "e02cd1e417ca3365e4dafc033f415c5186739df535d98810075cface0ce59c96"
+        },
+        {
+          "path": "clothes/toigo_wool_pants/pants_wool.mhmat",
+          "bytes": 473,
+          "sha256": "fedf31e98ea92b57c8f45e10ec167d420f5eb11b9410feb075c321c3798fdb53"
+        },
+        {
+          "path": "clothes/toigo_harem_pants/toigo_harem_pants.mhclo",
+          "bytes": 375603,
+          "sha256": "9cdfb91852c9d3952ef621d58aeb0b73f1be98b5448c84bb621dc45f3b828287"
+        },
+        {
+          "path": "clothes/toigo_harem_pants/pants_harem.obj",
+          "bytes": 476836,
+          "sha256": "5b3ae43d2a2e52c9bf825e4c56f4aed69ef8221cfa3fa0d1c86e721cc6c7e57d"
+        },
+        {
+          "path": "clothes/toigo_harem_pants/HaremPants.png",
+          "bytes": 5787123,
+          "sha256": "75067b13c0d28293e99fda8b5156e80496622bf42c5abd32491a5456da4dd04c"
+        },
+        {
+          "path": "clothes/toigo_harem_pants/toigo_harem_pants.thumb",
+          "bytes": 63796,
+          "sha256": "db1852811099423cda26143a69fbd6b0864c5b1db6c1e48ecc32377419cd4df9"
+        },
+        {
+          "path": "clothes/toigo_harem_pants/pants_harem.mhmat",
+          "bytes": 500,
+          "sha256": "bda009f2d77cd3d0c3af6268026d08f1e294f0c0806b1679b4bdd3dc0c96de9c"
+        },
+        {
+          "path": "clothes/cortu_cargo_pants/cargo_pants_diff.png",
+          "bytes": 2570421,
+          "sha256": "b091229d558aed8ad41f31235265e98164a2f709158f4113d0ce0e072f680197"
+        },
+        {
+          "path": "clothes/cortu_cargo_pants/cargo_pants.obj",
+          "bytes": 15154,
+          "sha256": "705467843e1136ca9bc91736efe9601a9cd7243abdeaa9752d69ea53f0974089"
+        },
+        {
+          "path": "clothes/cortu_cargo_pants/cargo_pants_norm.png",
+          "bytes": 4344852,
+          "sha256": "0851011ad2fd36f6ad2bd1bdd6202bad32fb555b7d6cdb6b474811ba5a5fe7a6"
+        },
+        {
+          "path": "clothes/cortu_cargo_pants/cargo_pants.mhmat",
+          "bytes": 803,
+          "sha256": "f0718c17a792c56d947525d0fb49ad3b7f9bb33b27acb8353dd94827096f497e"
+        },
+        {
+          "path": "clothes/cortu_cargo_pants/cortu_cargo_pants.mhclo",
+          "bytes": 14553,
+          "sha256": "5bc0c7282a5a2694d55b6df2ed5642a382d89d0b77bd98703dac7e110e51fada"
+        },
+        {
+          "path": "clothes/cortu_cargo_pants/cortu_cargo_pants.thumb",
+          "bytes": 41389,
+          "sha256": "8974f0ee1b057c4bb11b44d98816aa0f3b9260c845ee27e79c40caee7ecaddde"
+        },
+        {
+          "path": "clothes/cortu_jeans_shorts/jean_shorts_norm.png",
+          "bytes": 5529014,
+          "sha256": "3fb964ed5ad1313a074650ce7957085a6fcde1d8339c86f21e2874c345356c13"
+        },
+        {
+          "path": "clothes/cortu_jeans_shorts/jean_shorts.mhmat",
+          "bytes": 803,
+          "sha256": "91234aad335549161f166b4c9fae8322d6896469efcbf8c64d84ffd56747675c"
+        },
+        {
+          "path": "clothes/cortu_jeans_shorts/cortu_jeans_shorts.thumb",
+          "bytes": 55415,
+          "sha256": "8eca7b7319a465fef774dc326e72f0e701149b14733c56521a0ea9dd9effbb06"
+        },
+        {
+          "path": "clothes/cortu_jeans_shorts/cortu_jeans_shorts.mhclo",
+          "bytes": 19794,
+          "sha256": "f26d763703d6730789df5b9818e4871665928d502b4f68762c8aa96fd3779fab"
+        },
+        {
+          "path": "clothes/cortu_jeans_shorts/jean_shorts.obj",
+          "bytes": 20424,
+          "sha256": "b541561dbe3eef586b643a1e38e15c5bbabce0f46ed7d1f75326b9cfcfd467a1"
+        },
+        {
+          "path": "clothes/cortu_jeans_shorts/jean_shorts_diff.png",
+          "bytes": 2134572,
+          "sha256": "36c3c78d65b2b044975bce458fdd93d203e5aaf8a48b890370c02ae8321051c7"
+        },
+        {
+          "path": "packs/pants01.json",
+          "bytes": 2435,
+          "sha256": "bdb03e12282c92d8dc66e34e5698b77340baef8eff212515640c1255d3ec7261"
+        }
+      ],
+      "skipped": [],
+      "status": "downloaded"
+    }
+  ]
+}
