@@ -8,44 +8,13 @@ permissions:
   contents: write
 concurrency:
   group: collect-licensed-assets
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Collect original Portnov brush assets
-        shell: bash
-        run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          import pathlib,hashlib,json,subprocess,tempfile
-          root=pathlib.Path('assets/upstream')
-          def collect(repo,sha,name,selector,license,note):
-              with tempfile.TemporaryDirectory() as d:
-                  src=pathlib.Path(d)/'src'
-                  subprocess.run(['git','init','-q',str(src)],check=True)
-                  subprocess.run(['git','-C',str(src),'fetch','--depth=1','https://github.com/'+repo+'.git',sha],check=True)
-                  subprocess.run(['git','-C',str(src),'checkout','-q','--detach','FETCH_HEAD'],check=True)
-                  assert subprocess.check_output(['git','-C',str(src),'rev-parse','HEAD'],text=True).strip()==sha
-                  dest=root/name;dest.mkdir(parents=True,exist_ok=True)
-                  records=[]
-                  for f in sorted(src.rglob('*')):
-                      if not f.is_file():continue
-                      p=f.relative_to(src)
-                      if not selector(p):continue
-                      assert not f.is_symlink()
-                      data=f.read_bytes()
-                      g=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
-                      assert g==subprocess.check_output(['git','-C',str(src),'rev-parse','HEAD:'+p.as_posix()],text=True).strip()
-                      out=dest/p;out.parent.mkdir(parents=True,exist_ok=True);out.write_bytes(data)
-                      records.append(dict(path=p.as_posix(),bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),gitBlobSha=g))
-                  assert records
-                  (dest/'manifest.json').write_text(json.dumps(dict(source='https://github.com/'+repo,commit=sha,license=license,note=note,files=records),indent=2)+'\n')
-                  print(name,len(records),'files')
-          collect('portnov/krita-brushes','2040a90ee190220a397047d0f913b92009c8bf0d','portnov-original-brushes',lambda p:p.as_posix()=='README' or (p.parts[0]=='mybrushes' and p.suffix.lower() in {'.kpp','.gbr','.gih','.pat','.png'}),'CC0-1.0','Only the mybrushes collection identified as the authors own work. Excludes mixed-author collections with ambiguous licenses.')
-          PY
       - name: Download licensed character reference and manga archives
         shell: bash
         run: |
