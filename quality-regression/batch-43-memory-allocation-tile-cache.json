@@ -1,0 +1,2795 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results or measured performance.",
+  "interpretation": {
+    "dense-memory": "Tightly packed full-canvas buffers, no allocator overhead, stride padding, undo, GPU copies or compression.",
+    "allocation-budget": "Exact arbitrary precision arithmetic for positive dimensions; accept only if raw byte size fits supplied budget. Required bytes represented as decimal string to avoid JSON precision loss. Not an actual allocation or process memory guarantee.",
+    "tile-grid": "Ceiling division with cropped final tile extents.",
+    "dirty-tiles": "Half-open integer dirty rectangle clipped to canvas; enumerate intersected tile coordinates in row-major order. No filter halo or dependency propagation.",
+    "resident-frame-memory": "Hypothetical bounded resident decoded frame count; raw pixel storage only. No claim that current engine implements streaming or eviction."
+  },
+  "counts": {
+    "dense-memory": 48,
+    "allocation-budget": 28,
+    "tile-grid": 24,
+    "dirty-tiles": 36,
+    "resident-frame-memory": 36
+  },
+  "cases": [
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1-1-1-4",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "layers": 1,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 4
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1-1-1-8",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "layers": 1,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 8
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1-1-4-4",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "layers": 4,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 16
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1-1-4-8",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "layers": 4,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 32
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1-1-16-4",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "layers": 16,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 64
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1-1-16-8",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "layers": 16,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 128
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1-1-64-4",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "layers": 64,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 256
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1-1-64-8",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "layers": 64,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 512
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1920-1080-1-4",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "layers": 1,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 8294400
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1920-1080-1-8",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "layers": 1,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 16588800
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1920-1080-4-4",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "layers": 4,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 33177600
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1920-1080-4-8",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "layers": 4,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 66355200
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1920-1080-16-4",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "layers": 16,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 132710400
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1920-1080-16-8",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "layers": 16,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 265420800
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1920-1080-64-4",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "layers": 64,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 530841600
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-1920-1080-64-8",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "layers": 64,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 1061683200
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-3840-2160-1-4",
+      "input": {
+        "width": 3840,
+        "height": 2160,
+        "layers": 1,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 33177600
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-3840-2160-1-8",
+      "input": {
+        "width": 3840,
+        "height": 2160,
+        "layers": 1,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 66355200
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-3840-2160-4-4",
+      "input": {
+        "width": 3840,
+        "height": 2160,
+        "layers": 4,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 132710400
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-3840-2160-4-8",
+      "input": {
+        "width": 3840,
+        "height": 2160,
+        "layers": 4,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 265420800
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-3840-2160-16-4",
+      "input": {
+        "width": 3840,
+        "height": 2160,
+        "layers": 16,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 530841600
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-3840-2160-16-8",
+      "input": {
+        "width": 3840,
+        "height": 2160,
+        "layers": 16,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 1061683200
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-3840-2160-64-4",
+      "input": {
+        "width": 3840,
+        "height": 2160,
+        "layers": 64,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 2123366400
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-3840-2160-64-8",
+      "input": {
+        "width": 3840,
+        "height": 2160,
+        "layers": 64,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 4246732800
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-4096-4096-1-4",
+      "input": {
+        "width": 4096,
+        "height": 4096,
+        "layers": 1,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 67108864
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-4096-4096-1-8",
+      "input": {
+        "width": 4096,
+        "height": 4096,
+        "layers": 1,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 134217728
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-4096-4096-4-4",
+      "input": {
+        "width": 4096,
+        "height": 4096,
+        "layers": 4,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 268435456
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-4096-4096-4-8",
+      "input": {
+        "width": 4096,
+        "height": 4096,
+        "layers": 4,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 536870912
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-4096-4096-16-4",
+      "input": {
+        "width": 4096,
+        "height": 4096,
+        "layers": 16,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 1073741824
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-4096-4096-16-8",
+      "input": {
+        "width": 4096,
+        "height": 4096,
+        "layers": 16,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 2147483648
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-4096-4096-64-4",
+      "input": {
+        "width": 4096,
+        "height": 4096,
+        "layers": 64,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 4294967296
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-4096-4096-64-8",
+      "input": {
+        "width": 4096,
+        "height": 4096,
+        "layers": 64,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 8589934592
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-8192-8192-1-4",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "layers": 1,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 268435456
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-8192-8192-1-8",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "layers": 1,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 536870912
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-8192-8192-4-4",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "layers": 4,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 1073741824
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-8192-8192-4-8",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "layers": 4,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 2147483648
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-8192-8192-16-4",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "layers": 16,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 4294967296
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-8192-8192-16-8",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "layers": 16,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 8589934592
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-8192-8192-64-4",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "layers": 64,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 17179869184
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-8192-8192-64-8",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "layers": 64,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 34359738368
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-16384-16384-1-4",
+      "input": {
+        "width": 16384,
+        "height": 16384,
+        "layers": 1,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 1073741824
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-16384-16384-1-8",
+      "input": {
+        "width": 16384,
+        "height": 16384,
+        "layers": 1,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 2147483648
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-16384-16384-4-4",
+      "input": {
+        "width": 16384,
+        "height": 16384,
+        "layers": 4,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 4294967296
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-16384-16384-4-8",
+      "input": {
+        "width": 16384,
+        "height": 16384,
+        "layers": 4,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 8589934592
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-16384-16384-16-4",
+      "input": {
+        "width": 16384,
+        "height": 16384,
+        "layers": 16,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 17179869184
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-16384-16384-16-8",
+      "input": {
+        "width": 16384,
+        "height": 16384,
+        "layers": 16,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 34359738368
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-16384-16384-64-4",
+      "input": {
+        "width": 16384,
+        "height": 16384,
+        "layers": 64,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "bytes": 68719476736
+      }
+    },
+    {
+      "category": "dense-memory",
+      "id": "dense-memory-16384-16384-64-8",
+      "input": {
+        "width": 16384,
+        "height": 16384,
+        "layers": 64,
+        "bytesPerPixel": 8
+      },
+      "expected": {
+        "bytes": 137438953472
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-0-1-16777216",
+      "input": {
+        "width": 0,
+        "height": 1,
+        "bytesPerPixel": 4,
+        "budget": 16777216
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": null
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-0-1-268435456",
+      "input": {
+        "width": 0,
+        "height": 1,
+        "bytesPerPixel": 4,
+        "budget": 268435456
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": null
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-0-1-1073741824",
+      "input": {
+        "width": 0,
+        "height": 1,
+        "bytesPerPixel": 4,
+        "budget": 1073741824
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": null
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-0-1-2147483647",
+      "input": {
+        "width": 0,
+        "height": 1,
+        "bytesPerPixel": 4,
+        "budget": 2147483647
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": null
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget--1-4-16777216",
+      "input": {
+        "width": -1,
+        "height": 4,
+        "bytesPerPixel": 4,
+        "budget": 16777216
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": null
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget--1-4-268435456",
+      "input": {
+        "width": -1,
+        "height": 4,
+        "bytesPerPixel": 4,
+        "budget": 268435456
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": null
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget--1-4-1073741824",
+      "input": {
+        "width": -1,
+        "height": 4,
+        "bytesPerPixel": 4,
+        "budget": 1073741824
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": null
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget--1-4-2147483647",
+      "input": {
+        "width": -1,
+        "height": 4,
+        "bytesPerPixel": 4,
+        "budget": 2147483647
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": null
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-1-1-16777216",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "bytesPerPixel": 4,
+        "budget": 16777216
+      },
+      "expected": {
+        "allowed": true,
+        "requiredBytes": "4"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-1-1-268435456",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "bytesPerPixel": 4,
+        "budget": 268435456
+      },
+      "expected": {
+        "allowed": true,
+        "requiredBytes": "4"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-1-1-1073741824",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "bytesPerPixel": 4,
+        "budget": 1073741824
+      },
+      "expected": {
+        "allowed": true,
+        "requiredBytes": "4"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-1-1-2147483647",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "bytesPerPixel": 4,
+        "budget": 2147483647
+      },
+      "expected": {
+        "allowed": true,
+        "requiredBytes": "4"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-1024-1024-16777216",
+      "input": {
+        "width": 1024,
+        "height": 1024,
+        "bytesPerPixel": 4,
+        "budget": 16777216
+      },
+      "expected": {
+        "allowed": true,
+        "requiredBytes": "4194304"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-1024-1024-268435456",
+      "input": {
+        "width": 1024,
+        "height": 1024,
+        "bytesPerPixel": 4,
+        "budget": 268435456
+      },
+      "expected": {
+        "allowed": true,
+        "requiredBytes": "4194304"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-1024-1024-1073741824",
+      "input": {
+        "width": 1024,
+        "height": 1024,
+        "bytesPerPixel": 4,
+        "budget": 1073741824
+      },
+      "expected": {
+        "allowed": true,
+        "requiredBytes": "4194304"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-1024-1024-2147483647",
+      "input": {
+        "width": 1024,
+        "height": 1024,
+        "bytesPerPixel": 4,
+        "budget": 2147483647
+      },
+      "expected": {
+        "allowed": true,
+        "requiredBytes": "4194304"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-8192-8192-16777216",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "bytesPerPixel": 4,
+        "budget": 16777216
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": "268435456"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-8192-8192-268435456",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "bytesPerPixel": 4,
+        "budget": 268435456
+      },
+      "expected": {
+        "allowed": true,
+        "requiredBytes": "268435456"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-8192-8192-1073741824",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "bytesPerPixel": 4,
+        "budget": 1073741824
+      },
+      "expected": {
+        "allowed": true,
+        "requiredBytes": "268435456"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-8192-8192-2147483647",
+      "input": {
+        "width": 8192,
+        "height": 8192,
+        "bytesPerPixel": 4,
+        "budget": 2147483647
+      },
+      "expected": {
+        "allowed": true,
+        "requiredBytes": "268435456"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-65536-65536-16777216",
+      "input": {
+        "width": 65536,
+        "height": 65536,
+        "bytesPerPixel": 4,
+        "budget": 16777216
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": "17179869184"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-65536-65536-268435456",
+      "input": {
+        "width": 65536,
+        "height": 65536,
+        "bytesPerPixel": 4,
+        "budget": 268435456
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": "17179869184"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-65536-65536-1073741824",
+      "input": {
+        "width": 65536,
+        "height": 65536,
+        "bytesPerPixel": 4,
+        "budget": 1073741824
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": "17179869184"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-65536-65536-2147483647",
+      "input": {
+        "width": 65536,
+        "height": 65536,
+        "bytesPerPixel": 4,
+        "budget": 2147483647
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": "17179869184"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-2147483647-2147483647-16777216",
+      "input": {
+        "width": 2147483647,
+        "height": 2147483647,
+        "bytesPerPixel": 4,
+        "budget": 16777216
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": "18446744056529682436"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-2147483647-2147483647-268435456",
+      "input": {
+        "width": 2147483647,
+        "height": 2147483647,
+        "bytesPerPixel": 4,
+        "budget": 268435456
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": "18446744056529682436"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-2147483647-2147483647-1073741824",
+      "input": {
+        "width": 2147483647,
+        "height": 2147483647,
+        "bytesPerPixel": 4,
+        "budget": 1073741824
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": "18446744056529682436"
+      }
+    },
+    {
+      "category": "allocation-budget",
+      "id": "allocation-budget-2147483647-2147483647-2147483647",
+      "input": {
+        "width": 2147483647,
+        "height": 2147483647,
+        "bytesPerPixel": 4,
+        "budget": 2147483647
+      },
+      "expected": {
+        "allowed": false,
+        "requiredBytes": "18446744056529682436"
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-1-1-64",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "tileSize": 64
+      },
+      "expected": {
+        "columns": 1,
+        "rows": 1,
+        "count": 1,
+        "lastWidth": 1,
+        "lastHeight": 1
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-1-1-128",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "tileSize": 128
+      },
+      "expected": {
+        "columns": 1,
+        "rows": 1,
+        "count": 1,
+        "lastWidth": 1,
+        "lastHeight": 1
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-1-1-256",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "tileSize": 256
+      },
+      "expected": {
+        "columns": 1,
+        "rows": 1,
+        "count": 1,
+        "lastWidth": 1,
+        "lastHeight": 1
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-1-1-512",
+      "input": {
+        "width": 1,
+        "height": 1,
+        "tileSize": 512
+      },
+      "expected": {
+        "columns": 1,
+        "rows": 1,
+        "count": 1,
+        "lastWidth": 1,
+        "lastHeight": 1
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-255-256-64",
+      "input": {
+        "width": 255,
+        "height": 256,
+        "tileSize": 64
+      },
+      "expected": {
+        "columns": 4,
+        "rows": 4,
+        "count": 16,
+        "lastWidth": 63,
+        "lastHeight": 64
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-255-256-128",
+      "input": {
+        "width": 255,
+        "height": 256,
+        "tileSize": 128
+      },
+      "expected": {
+        "columns": 2,
+        "rows": 2,
+        "count": 4,
+        "lastWidth": 127,
+        "lastHeight": 128
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-255-256-256",
+      "input": {
+        "width": 255,
+        "height": 256,
+        "tileSize": 256
+      },
+      "expected": {
+        "columns": 1,
+        "rows": 1,
+        "count": 1,
+        "lastWidth": 255,
+        "lastHeight": 256
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-255-256-512",
+      "input": {
+        "width": 255,
+        "height": 256,
+        "tileSize": 512
+      },
+      "expected": {
+        "columns": 1,
+        "rows": 1,
+        "count": 1,
+        "lastWidth": 255,
+        "lastHeight": 256
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-256-256-64",
+      "input": {
+        "width": 256,
+        "height": 256,
+        "tileSize": 64
+      },
+      "expected": {
+        "columns": 4,
+        "rows": 4,
+        "count": 16,
+        "lastWidth": 64,
+        "lastHeight": 64
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-256-256-128",
+      "input": {
+        "width": 256,
+        "height": 256,
+        "tileSize": 128
+      },
+      "expected": {
+        "columns": 2,
+        "rows": 2,
+        "count": 4,
+        "lastWidth": 128,
+        "lastHeight": 128
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-256-256-256",
+      "input": {
+        "width": 256,
+        "height": 256,
+        "tileSize": 256
+      },
+      "expected": {
+        "columns": 1,
+        "rows": 1,
+        "count": 1,
+        "lastWidth": 256,
+        "lastHeight": 256
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-256-256-512",
+      "input": {
+        "width": 256,
+        "height": 256,
+        "tileSize": 512
+      },
+      "expected": {
+        "columns": 1,
+        "rows": 1,
+        "count": 1,
+        "lastWidth": 256,
+        "lastHeight": 256
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-257-257-64",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 64
+      },
+      "expected": {
+        "columns": 5,
+        "rows": 5,
+        "count": 25,
+        "lastWidth": 1,
+        "lastHeight": 1
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-257-257-128",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 128
+      },
+      "expected": {
+        "columns": 3,
+        "rows": 3,
+        "count": 9,
+        "lastWidth": 1,
+        "lastHeight": 1
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-257-257-256",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 256
+      },
+      "expected": {
+        "columns": 2,
+        "rows": 2,
+        "count": 4,
+        "lastWidth": 1,
+        "lastHeight": 1
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-257-257-512",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 512
+      },
+      "expected": {
+        "columns": 1,
+        "rows": 1,
+        "count": 1,
+        "lastWidth": 257,
+        "lastHeight": 257
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-1920-1080-64",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 64
+      },
+      "expected": {
+        "columns": 30,
+        "rows": 17,
+        "count": 510,
+        "lastWidth": 64,
+        "lastHeight": 56
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-1920-1080-128",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 128
+      },
+      "expected": {
+        "columns": 15,
+        "rows": 9,
+        "count": 135,
+        "lastWidth": 128,
+        "lastHeight": 56
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-1920-1080-256",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 256
+      },
+      "expected": {
+        "columns": 8,
+        "rows": 5,
+        "count": 40,
+        "lastWidth": 128,
+        "lastHeight": 56
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-1920-1080-512",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 512
+      },
+      "expected": {
+        "columns": 4,
+        "rows": 3,
+        "count": 12,
+        "lastWidth": 384,
+        "lastHeight": 56
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-4096-4097-64",
+      "input": {
+        "width": 4096,
+        "height": 4097,
+        "tileSize": 64
+      },
+      "expected": {
+        "columns": 64,
+        "rows": 65,
+        "count": 4160,
+        "lastWidth": 64,
+        "lastHeight": 1
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-4096-4097-128",
+      "input": {
+        "width": 4096,
+        "height": 4097,
+        "tileSize": 128
+      },
+      "expected": {
+        "columns": 32,
+        "rows": 33,
+        "count": 1056,
+        "lastWidth": 128,
+        "lastHeight": 1
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-4096-4097-256",
+      "input": {
+        "width": 4096,
+        "height": 4097,
+        "tileSize": 256
+      },
+      "expected": {
+        "columns": 16,
+        "rows": 17,
+        "count": 272,
+        "lastWidth": 256,
+        "lastHeight": 1
+      }
+    },
+    {
+      "category": "tile-grid",
+      "id": "tile-grid-4096-4097-512",
+      "input": {
+        "width": 4096,
+        "height": 4097,
+        "tileSize": 512
+      },
+      "expected": {
+        "columns": 8,
+        "rows": 9,
+        "count": 72,
+        "lastWidth": 512,
+        "lastHeight": 1
+      }
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-64-0,0,1,1",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 64,
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-64-63,63,2,2",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 64,
+        "rect": [
+          63,
+          63,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-64-255,255,2,2",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 64,
+        "rect": [
+          255,
+          255,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-64--5,-5,10,10",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 64,
+        "rect": [
+          -5,
+          -5,
+          10,
+          10
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-64-256,256,5,5",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 64,
+        "rect": [
+          256,
+          256,
+          5,
+          5
+        ]
+      },
+      "expected": [
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-64-257,257,1,1",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 64,
+        "rect": [
+          257,
+          257,
+          1,
+          1
+        ]
+      },
+      "expected": []
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-256-0,0,1,1",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 256,
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-256-63,63,2,2",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 256,
+        "rect": [
+          63,
+          63,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-256-255,255,2,2",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 256,
+        "rect": [
+          255,
+          255,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-256--5,-5,10,10",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 256,
+        "rect": [
+          -5,
+          -5,
+          10,
+          10
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-256-256,256,5,5",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 256,
+        "rect": [
+          256,
+          256,
+          5,
+          5
+        ]
+      },
+      "expected": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-257-257-256-257,257,1,1",
+      "input": {
+        "width": 257,
+        "height": 257,
+        "tileSize": 256,
+        "rect": [
+          257,
+          257,
+          1,
+          1
+        ]
+      },
+      "expected": []
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-64-0,0,1,1",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 64,
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-64-63,63,2,2",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 64,
+        "rect": [
+          63,
+          63,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-64-255,255,2,2",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 64,
+        "rect": [
+          255,
+          255,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-64--5,-5,10,10",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 64,
+        "rect": [
+          -5,
+          -5,
+          10,
+          10
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-64-1023,767,5,5",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 64,
+        "rect": [
+          1023,
+          767,
+          5,
+          5
+        ]
+      },
+      "expected": [
+        [
+          15,
+          11
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-64-1024,768,1,1",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 64,
+        "rect": [
+          1024,
+          768,
+          1,
+          1
+        ]
+      },
+      "expected": []
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-256-0,0,1,1",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 256,
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-256-63,63,2,2",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 256,
+        "rect": [
+          63,
+          63,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-256-255,255,2,2",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 256,
+        "rect": [
+          255,
+          255,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-256--5,-5,10,10",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 256,
+        "rect": [
+          -5,
+          -5,
+          10,
+          10
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-256-1023,767,5,5",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 256,
+        "rect": [
+          1023,
+          767,
+          5,
+          5
+        ]
+      },
+      "expected": [
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1024-768-256-1024,768,1,1",
+      "input": {
+        "width": 1024,
+        "height": 768,
+        "tileSize": 256,
+        "rect": [
+          1024,
+          768,
+          1,
+          1
+        ]
+      },
+      "expected": []
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-64-0,0,1,1",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 64,
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-64-63,63,2,2",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 64,
+        "rect": [
+          63,
+          63,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-64-255,255,2,2",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 64,
+        "rect": [
+          255,
+          255,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-64--5,-5,10,10",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 64,
+        "rect": [
+          -5,
+          -5,
+          10,
+          10
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-64-1919,1079,5,5",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 64,
+        "rect": [
+          1919,
+          1079,
+          5,
+          5
+        ]
+      },
+      "expected": [
+        [
+          29,
+          16
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-64-1920,1080,1,1",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 64,
+        "rect": [
+          1920,
+          1080,
+          1,
+          1
+        ]
+      },
+      "expected": []
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-256-0,0,1,1",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 256,
+        "rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-256-63,63,2,2",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 256,
+        "rect": [
+          63,
+          63,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-256-255,255,2,2",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 256,
+        "rect": [
+          255,
+          255,
+          2,
+          2
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-256--5,-5,10,10",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 256,
+        "rect": [
+          -5,
+          -5,
+          10,
+          10
+        ]
+      },
+      "expected": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-256-1919,1079,5,5",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 256,
+        "rect": [
+          1919,
+          1079,
+          5,
+          5
+        ]
+      },
+      "expected": [
+        [
+          7,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "dirty-tiles",
+      "id": "dirty-tiles-1920-1080-256-1920,1080,1,1",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "tileSize": 256,
+        "rect": [
+          1920,
+          1080,
+          1,
+          1
+        ]
+      },
+      "expected": []
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1-1-1280-720",
+      "input": {
+        "frames": 1,
+        "residentLimit": 1,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 3686400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1-1-1920-1080",
+      "input": {
+        "frames": 1,
+        "residentLimit": 1,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 8294400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1-1-3840-2160",
+      "input": {
+        "frames": 1,
+        "residentLimit": 1,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 33177600
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1-3-1280-720",
+      "input": {
+        "frames": 1,
+        "residentLimit": 3,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 3686400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1-3-1920-1080",
+      "input": {
+        "frames": 1,
+        "residentLimit": 3,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 8294400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1-3-3840-2160",
+      "input": {
+        "frames": 1,
+        "residentLimit": 3,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 33177600
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1-8-1280-720",
+      "input": {
+        "frames": 1,
+        "residentLimit": 8,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 3686400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1-8-1920-1080",
+      "input": {
+        "frames": 1,
+        "residentLimit": 8,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 8294400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1-8-3840-2160",
+      "input": {
+        "frames": 1,
+        "residentLimit": 8,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 33177600
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-12-1-1280-720",
+      "input": {
+        "frames": 12,
+        "residentLimit": 1,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 3686400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-12-1-1920-1080",
+      "input": {
+        "frames": 12,
+        "residentLimit": 1,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 8294400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-12-1-3840-2160",
+      "input": {
+        "frames": 12,
+        "residentLimit": 1,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 33177600
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-12-3-1280-720",
+      "input": {
+        "frames": 12,
+        "residentLimit": 3,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 3,
+        "pixelBytes": 11059200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-12-3-1920-1080",
+      "input": {
+        "frames": 12,
+        "residentLimit": 3,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 3,
+        "pixelBytes": 24883200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-12-3-3840-2160",
+      "input": {
+        "frames": 12,
+        "residentLimit": 3,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 3,
+        "pixelBytes": 99532800
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-12-8-1280-720",
+      "input": {
+        "frames": 12,
+        "residentLimit": 8,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 8,
+        "pixelBytes": 29491200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-12-8-1920-1080",
+      "input": {
+        "frames": 12,
+        "residentLimit": 8,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 8,
+        "pixelBytes": 66355200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-12-8-3840-2160",
+      "input": {
+        "frames": 12,
+        "residentLimit": 8,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 8,
+        "pixelBytes": 265420800
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-120-1-1280-720",
+      "input": {
+        "frames": 120,
+        "residentLimit": 1,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 3686400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-120-1-1920-1080",
+      "input": {
+        "frames": 120,
+        "residentLimit": 1,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 8294400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-120-1-3840-2160",
+      "input": {
+        "frames": 120,
+        "residentLimit": 1,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 33177600
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-120-3-1280-720",
+      "input": {
+        "frames": 120,
+        "residentLimit": 3,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 3,
+        "pixelBytes": 11059200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-120-3-1920-1080",
+      "input": {
+        "frames": 120,
+        "residentLimit": 3,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 3,
+        "pixelBytes": 24883200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-120-3-3840-2160",
+      "input": {
+        "frames": 120,
+        "residentLimit": 3,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 3,
+        "pixelBytes": 99532800
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-120-8-1280-720",
+      "input": {
+        "frames": 120,
+        "residentLimit": 8,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 8,
+        "pixelBytes": 29491200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-120-8-1920-1080",
+      "input": {
+        "frames": 120,
+        "residentLimit": 8,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 8,
+        "pixelBytes": 66355200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-120-8-3840-2160",
+      "input": {
+        "frames": 120,
+        "residentLimit": 8,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 8,
+        "pixelBytes": 265420800
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1200-1-1280-720",
+      "input": {
+        "frames": 1200,
+        "residentLimit": 1,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 3686400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1200-1-1920-1080",
+      "input": {
+        "frames": 1200,
+        "residentLimit": 1,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 8294400
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1200-1-3840-2160",
+      "input": {
+        "frames": 1200,
+        "residentLimit": 1,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 1,
+        "pixelBytes": 33177600
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1200-3-1280-720",
+      "input": {
+        "frames": 1200,
+        "residentLimit": 3,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 3,
+        "pixelBytes": 11059200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1200-3-1920-1080",
+      "input": {
+        "frames": 1200,
+        "residentLimit": 3,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 3,
+        "pixelBytes": 24883200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1200-3-3840-2160",
+      "input": {
+        "frames": 1200,
+        "residentLimit": 3,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 3,
+        "pixelBytes": 99532800
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1200-8-1280-720",
+      "input": {
+        "frames": 1200,
+        "residentLimit": 8,
+        "width": 1280,
+        "height": 720,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 8,
+        "pixelBytes": 29491200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1200-8-1920-1080",
+      "input": {
+        "frames": 1200,
+        "residentLimit": 8,
+        "width": 1920,
+        "height": 1080,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 8,
+        "pixelBytes": 66355200
+      }
+    },
+    {
+      "category": "resident-frame-memory",
+      "id": "resident-frame-memory-1200-8-3840-2160",
+      "input": {
+        "frames": 1200,
+        "residentLimit": 8,
+        "width": 3840,
+        "height": 2160,
+        "bytesPerPixel": 4
+      },
+      "expected": {
+        "residentFrames": 8,
+        "pixelBytes": 265420800
+      }
+    }
+  ]
+}
