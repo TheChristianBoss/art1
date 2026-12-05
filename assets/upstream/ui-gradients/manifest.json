@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/Ghosh/uiGradients",
+  "commit": "afb018418e92c3fa4048daa88eb6525a78f5486e",
+  "license": "MIT",
+  "note": "Indrashish Ghosh and contributors. Original named gradient data; preserve MIT notice.",
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "bytes": 1073,
+      "sha256": "dbea8f3f615dceaaf0bdc386990302144d56f8e49164ca0e11fb475804aae2f2",
+      "gitBlobSha": "7fab99d7c306e823778e9b154b39101be31b136e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3350,
+      "sha256": "c4021f3ab81729000512fe89447194f14d652da4d5c6de02695916d1b41c310f",
+      "gitBlobSha": "2453653d6af2b3da4606878bbba47d37da10d451"
+    },
+    {
+      "path": "gradients.json",
+      "bytes": 32495,
+      "sha256": "56e1cf9e9c213aece92be9e1abe32aed958bf10c77031f2504431964b1cb7030",
+      "gitBlobSha": "7b8b9a91702f928ae9af4b6da76ef5128794e3b7"
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "source": "https://github.com/saucecontrol/Compact-ICC-Profiles",
+  "commit": "bdd84663061bc4ae95ca70decff54f581e27f702",
+  "license": "CC0-1.0",
+  "note": "Clinton Ingram (saucecontrol). Original compact profiles for color management tests; see README for compatibility caveats. No claim that all profiles are suitable for every workflow.",
+  "files": [
+    {
+      "path": "license",
+      "bytes": 6552,
+      "sha256": "469d87b5fa48f8aaf69e25f4fcac3a309c97dbb7d561b917638abdb640e004d9",
+      "gitBlobSha": "550e190e5c9ddeff82695fd411ca16edc5e4980e"
+    },
+    {
+      "path": "profiles/AdobeCompat-v2.icc",
+      "bytes": 374,
+      "sha256": "60fb2adecacf82132db0b1c09b303316f3bbd9e2823e7ba096d01627d12d57c9",
+      "gitBlobSha": "47fb1b1e89b20e2accc57353c300ff2155215a95"
+    },
+    {
+      "path": "profiles/AdobeCompat-v4.icc",
+      "bytes": 480,
+      "sha256": "1e35b53d118eba6835a7bac06137ea87cd5ad6eee97b20a88b29ab6356b00e43",
+      "gitBlobSha": "4ac101af029e69d7be3a9c3b06dd40ac39166443"
+    },
+    {
+      "path": "profiles/AppleCompat-v2.icc",
+      "bytes": 374,
+      "sha256": "5109111a394a7c4dd6fde725718d88af47e8d7336ff3adda67307825c561cb7b",
+      "gitBlobSha": "dff36e0b5986084ab9abf3d2d3be17bfb40d1922"
+    },
+    {
+      "path": "profiles/AppleCompat-v4.icc",
+      "bytes": 480,
+      "sha256": "d7b8fa8fa9c1a804fdc62ff166adfa49fa714b219463f11b3486190a8ad7b137",
+      "gitBlobSha": "135e9261a3578f1dbe9e5d99ae477fdf3e3099db"
+    },
+    {
+      "path": "profiles/CGATS001Compat-v2-micro.icc",
+      "bytes": 8464,
+      "sha256": "73e1ba37d2bad5bab2a964f40a9eed96209666efc067c3322626214bbef234a0",
+      "gitBlobSha": "b5a73495bfc7509837b300800d8197d94e83fab7"
+    },
+    {
+      "path": "profiles/ColorMatchCompat-v2.icc",
+      "bytes": 374,
+      "sha256": "26281f1e1afca151a4fcd0731e83a9d139f8bf5ae17f5a34f0dab49daa6c8e35",
+      "gitBlobSha": "61d6211841e78fddc4188b329ed317e94ef43635"
+    },
+    {
+      "path": "profiles/ColorMatchCompat-v4.icc",
+      "bytes": 480,
+      "sha256": "f65c9a6e2ec5595f9961570b7f6f779e88150d3a308353fc04b2e3889a45b200",
+      "gitBlobSha": "5203b3b8d86531d9bcd22e8ffc39b4a4b41e2c18"
+    },
+    {
+      "path": "profiles/DCI-P3-v4.icc",
+      "bytes": 464,
+      "sha256": "58ac463ea778e9b70692971dd4ba9071363a03aba77043894162b1ad6c051da7",
+      "gitBlobSha": "a253b1b7eca48b479c7de6610b778a6540fafe49"
+    },
+    {
+      "path": "profiles/DisplayP3-v2-magic.icc",
+      "bytes": 736,
+      "sha256": "fa7905dea9d49e775f4e367966e6fc3411e843b44ea91fd7908104b7943a1446",
+      "gitBlobSha": "623c50386feece5951612e9dbd8f0e766b3153ca"
+    },
+    {
+      "path": "profiles/DisplayP3-v2-micro.icc",
+      "bytes": 456,
+      "sha256": "cdb9ed06df5cc3be0c24f097407a490daee8ffce764fa8ff1dd66c8b5a591eb7",
+      "gitBlobSha": "d7433bd1babf2de861f2b744c89a74e7daa8882f"
+    },
+    {
+      "path": "profiles/DisplayP3-v4.icc",
+      "bytes": 480,
+      "sha256": "cb51de38e482ee974c0c76b9689e16aad04bad16e226fed2f30c842d15ff3a3d",
+      "gitBlobSha": "4ee40fb5eeb6dfde851c989ecc7c3ebd496ba9fc"
+    },
+    {
+      "path": "profiles/DisplayP3Compat-v2-magic.icc",
+      "bytes": 736,
+      "sha256": "4564e3575b10133dfe34097696ce54eb0c4bb7ad5278d999f7ef68938ba8d372",
+      "gitBlobSha": "cfe315d39333cd92c907dafdeeb1350b780ac182"
+    },
+    {
+      "path": "profiles/DisplayP3Compat-v2-micro.icc",
+      "bytes": 456,
+      "sha256": "a917f04df365b7331e614a32ea309975006e851b5a39ecb9ace8f07172e9ef6e",
+      "gitBlobSha": "f201c4c2cf633ee4fb7a40f0e69a43ca0649c40b"
+    },
+    {
+      "path": "profiles/DisplayP3Compat-v4.icc",
+      "bytes": 480,
+      "sha256": "231752984cd4a5278e1b8d2390fe496767d4511fc81f54e1a5c69ae9ab4c42b5",
+      "gitBlobSha": "1820cc78a67b8d66d66744cfb61257862e760d92"
+    },
+    {
+      "path": "profiles/ProPhoto-v2-magic.icc",
+      "bytes": 756,
+      "sha256": "59d1ef4f6b882d0d923bdaed86268f55dd30a8d102f4882aad9c2bbe9fb340c9",
+      "gitBlobSha": "be3a8b2950557f31881fbe27f44e17e49cc39fdc"
+    },
+    {
+      "path": "profiles/ProPhoto-v2-micro.icc",
+      "bytes": 496,
+      "sha256": "00b0ac58f99189b071bfca63b5434fd9f48ad08c92b17e6ce525e54b9d1a8319",
+      "gitBlobSha": "1c92a174986b251a3e66e7bf3f3661d374a7d0db"
+    },
+    {
+      "path": "profiles/ProPhoto-v4.icc",
+      "bytes": 480,
+      "sha256": "090daf740c136b4a63bf979d64f034b4a65aa5abbb04a0917729222afe2bb5c2",
+      "gitBlobSha": "2b1209d662f13ad2a3c776e965f2149a30dae5ef"
+    },
+    {
+      "path": "profiles/Rec2020-g24-v4.icc",
+      "bytes": 464,
+      "sha256": "b03c9218e82ab12fc4fcac7f5a0fb10ff53ebc7ad8387ae68a6d8cf5d4dfbaa3",
+      "gitBlobSha": "ab13b96f60ae9579718e077a23537e6880f85396"
+    },
+    {
+      "path": "profiles/Rec2020-v2-magic.icc",
+      "bytes": 790,
+      "sha256": "aefd0745fc9267d7387e6f10c6e739a354664b179194b02effc880c63f74ec8c",
+      "gitBlobSha": "cd7074b554e699c22b2fa4fb05fd0200692fee1e"
+    },
+    {
+      "path": "profiles/Rec2020-v2-micro.icc",
+      "bytes": 460,
+      "sha256": "5fa064e6456b9b719e445f07038442fac6e9c5153e187f36e1ba4bcf23fb975b",
+      "gitBlobSha": "6213e0a242d2326d02dc0d6e2d9f2b5c338a1f48"
+    },
+    {
+      "path": "profiles/Rec2020-v4.icc",
+      "bytes": 480,
+      "sha256": "135ebd418b668c0ca56a8dea6d262c4deccae8166e0ca8264b7d7f35863ccb4b",
+      "gitBlobSha": "bdbb77e15336efa983793e3c9a5618d8de0ea687"
+    },
+    {
+      "path": "profiles/Rec2020Compat-v2-magic.icc",
+      "bytes": 790,
+      "sha256": "9b4e2cbd2bcd0b55b30cf660e6ee79775f714565bf055f1545081ce17a7d592a",
+      "gitBlobSha": "d07462778d14bf5f79f3ff6f0ec4749f72315eac"
+    },
+    {
+      "path": "profiles/Rec2020Compat-v2-micro.icc",
+      "bytes": 460,
+      "sha256": "9e8ca28a47dc1b00d0ce54ee603fe1972bdfdf1ca10a9a3a329cd2f69de52296",
+      "gitBlobSha": "f1e7a7b5a3b6607f6eed63c68067045aab3c76a5"
+    },
+    {
+      "path": "profiles/Rec2020Compat-v4.icc",
+      "bytes": 480,
+      "sha256": "a141684281e5c90a3d49e1eb415ae105b1f68144d32828281d77bf782a625600",
+      "gitBlobSha": "25f368fd6bffce7954a5b3a8c12e81bb8341d13a"
+    },
+    {
+      "path": "profiles/Rec601NTSC-v2-magic.icc",
+      "bytes": 738,
+      "sha256": "04a6d6e440afca339b07f3299e5bba5e287f5a50e86be8cc24913715d4482d5c",
+      "gitBlobSha": "778f2c1eef5ba855a45d82bcd4f1e947b2a38cbb"
+    },
+    {
+      "path": "profiles/Rec601NTSC-v2-micro.icc",
+      "bytes": 460,
+      "sha256": "ef7effc339d96ea821281d29e384eecf712228508d14181a91aedbcb6c811d79",
+      "gitBlobSha": "963b14932761980182fa5bb8c42437039cc3cb02"
+    },
+    {
+      "path": "profiles/Rec601NTSC-v4.icc",
+      "bytes": 480,
+      "sha256": "b6b9331eb72e6f4e4d0409b84097ffac73956e335ac204f9431e89e7b9f5a28a",
+      "gitBlobSha": "b68bfbc89778c7fe548764bc28ff10e58acd95ed"
+    },
+    {
+      "path": "profiles/Rec601PAL-v2-magic.icc",
+      "bytes": 738,
+      "sha256": "7d8958f9d5c20e6638f576e5e765bc6d84e50d74e0ad9e5a7df8ccef05b481db",
+      "gitBlobSha": "69e4c2ffc81a8858ec110cc2d89af7d99f76c2ac"
+    },
+    {
+      "path": "profiles/Rec601PAL-v2-micro.icc",
+      "bytes": 460,
+      "sha256": "b73d6b86c9eb2db0a7ae0c8610d2b7dedd7dea87a1ce416e31c5add1ac771aac",
+      "gitBlobSha": "af194eda132679c7e06e208f77cb9744d4c9fd04"
+    },
+    {
+      "path": "profiles/Rec601PAL-v4.icc",
+      "bytes": 480,
+      "sha256": "08b294eb3cac434e7bd2e5e36e5eca383674a29c096d0cbd85f849e127b0f2ce",
+      "gitBlobSha": "3374bdc11ab2ec84162d74f2e623474f9e186165"
+    },
+    {
+      "path": "profiles/Rec709-v2-magic.icc",
+      "bytes": 738,
+      "sha256": "e56de34050a2e31a76688a85381e834bfbdb486d2a972cbfd9eeee600f9a2e7b",
+      "gitBlobSha": "5a456237ed615115c148e2616aa351db5344600f"
+    },
+    {
+      "path": "profiles/Rec709-v2-micro.icc",
+      "bytes": 460,
+      "sha256": "c7e7388df3307495b97ba9985cd285b4c09426a0c365427176ae45e709ef49ec",
+      "gitBlobSha": "569cb4b67aec8aeaa005b5ea2c3ef18da068408f"
+    },
+    {
+      "path": "profiles/Rec709-v4.icc",
+      "bytes": 480,
+      "sha256": "cf2a17aedc5fab20b207ee7bc42cea1d0bbf6f9f089a93973e370b2d45f7e700",
+      "gitBlobSha": "4b4b60d1158be2ebb2837baa3bac58c70a917d11"
+    },
+    {
+      "path": "profiles/WideGamutCompat-v2.icc",
+      "bytes": 374,
+      "sha256": "61ab00ecf840cd97125df967d598b7870d1fe47ffcd4e9b90ba0d597df091e36",
+      "gitBlobSha": "557efde38a8831d7315358cf2449ea7afe8bd6e5"
+    },
+    {
+      "path": "profiles/WideGamutCompat-v4.icc",
+      "bytes": 480,
+      "sha256": "518f6ef4d919c6f812ab84738c59afa4edb3e96de7cabc40d02006fa83d33f92",
+      "gitBlobSha": "9e26b488bf48951898234eb487fe3cffaec3a480"
+    },
+    {
+      "path": "profiles/sGrey-v2-magic.icc",
+      "bytes": 616,
+      "sha256": "4110169287e5f1b5149ca9f1da1814d32943905bba8030e849d1a3b729a19481",
+      "gitBlobSha": "1ea54310ec58bfcf955e1a5f9fb701c49500979a"
+    },
+    {
+      "path": "profiles/sGrey-v2-micro.icc",
+      "bytes": 336,
+      "sha256": "010676406dbfc641776154fd3603adef7bace317a26027a33066891975621820",
+      "gitBlobSha": "313181de609cb229f37d1ceca800c4a5b2ea4be4"
+    },
+    {
+      "path": "profiles/sGrey-v2-nano.icc",
+      "bytes": 290,
+      "sha256": "ac2805b9e07b6fa3ba7406aa48e84d87041097da66220cc2a385e17bb2893cc1",
+      "gitBlobSha": "0e9edfd403182dd3ca815935cc85f33ec5dbd746"
+    },
+    {
+      "path": "profiles/sGrey-v4.icc",
+      "bytes": 360,
+      "sha256": "00c0f94e09127520a17dc0e1d9264b5702081d96dbdb1549ee88e3631ce42a9d",
+      "gitBlobSha": "2187b6786aa7c6a6744aad62599eb70b46118352"
+    },
+    {
+      "path": "profiles/sRGB-v2-magic.icc",
+      "bytes": 736,
+      "sha256": "af4efe28f6d311799865f325ba39184a2e978b113ca74124d60af7de22b105f4",
+      "gitBlobSha": "b29f729dbff1d6eae55aa62418f79b42b1fce9e8"
+    },
+    {
+      "path": "profiles/sRGB-v2-micro.icc",
+      "bytes": 456,
+      "sha256": "0a8a33aea66a6f154a5642ebe168ef287e73265d9f7b51c42a45e6eedbacda7a",
+      "gitBlobSha": "f4d01f3bd05c2fa08e55a0d3783fe938ea0edfca"
+    },
+    {
+      "path": "profiles/sRGB-v2-nano.icc",
+      "bytes": 410,
+      "sha256": "72c1355ac9fa7c7e626e1faa30bd4ef89e57a3d039df249f9ca3f0aed98b3c58",
+      "gitBlobSha": "37e13c71ea2ed3df5d01db9941bfa133eb91b809"
+    },
+    {
+      "path": "profiles/sRGB-v4.icc",
+      "bytes": 480,
+      "sha256": "c56e1685d888f5edb92fe07f2750f387f8fe8e91b32ff8fb0b56bfbbb9458353",
+      "gitBlobSha": "d9f3c055bd4d7573124090569e1b9533932214eb"
+    },
+    {
+      "path": "profiles/scRGB-v2.icc",
+      "bytes": 372,
+      "sha256": "8ae25bd986ea0dc396540762a6aa8c7fbeab7ac777cfdf242fa7c35874f4b383",
+      "gitBlobSha": "47b66d3d108abaacae94ce5d1f03518e72f7e273"
+    },
+    {
+      "path": "readme.md",
+      "bytes": 16066,
+      "sha256": "1a844dff76783493d3b1b81e4ec8b43b79a3f17ff52e162c393df17fda554949",
+      "gitBlobSha": "4a5f457019ee2cab243eacbc8e8012126dae51a5"
+    }
+  ]
+}
