@@ -1,0 +1,134 @@
+name: Collect art assets batch 03
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/collect-art-assets-03.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collect-licensed-assets
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect licensed brush tips and palette
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib, hashlib, json, subprocess, shutil, tempfile
+          root=pathlib.Path('assets/upstream')
+          def checkout(repo,sha,base):
+              subprocess.run(['git','init','-q',str(base)],check=True)
+              subprocess.run(['git','-C',str(base),'fetch','--depth=1','https://github.com/'+repo+'.git',sha],check=True)
+              subprocess.run(['git','-C',str(base),'checkout','-q','--detach','FETCH_HEAD'],check=True)
+              assert subprocess.check_output(['git','-C',str(base),'rev-parse','HEAD'],text=True).strip()==sha
+          def copy(src,dst,p):
+              f=src/p
+              assert f.is_file() and not f.is_symlink()
+              data=f.read_bytes()
+              gitsha=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+              assert gitsha==subprocess.check_output(['git','-C',str(src),'rev-parse','HEAD:'+p.as_posix()],text=True).strip()
+              out=dst/p; out.parent.mkdir(parents=True,exist_ok=True); out.write_bytes(data)
+              return dict(path=p.as_posix(),bytes=len(data),gitBlobSha=gitsha,sha256=hashlib.sha256(data).hexdigest())
+          with tempfile.TemporaryDirectory() as d:
+              src=pathlib.Path(d)/'brushes'; repo='vascoalexander/krita-modular-brushset'; sha='4c83242de7879d8b207e7c5874c20540cab97225'
+              checkout(repo,sha,src)
+              dst=root/'krita-modular-v4-tips'; dst.mkdir(parents=True,exist_ok=True)
+              excluded={'Grunge012.gbr','Grunge024.gbr','Illustration_004.gbr','Illustration_005.gbr','Illustration_018.gbr','Illustration_026.gbr','Illustration_028.gbr','Illustration_029.gbr','LJF_Foliage_Branches_Brush_01.gih','LJF_Foliage_Brush_02.gih'}
+              candidates=[p for p in sorted((src/'brushes').rglob('*')) if p.suffix.lower() in {'.gbr','.gih'} and p.is_file()]
+              files=[copy(src,dst,f.relative_to(src)) for f in candidates if f.name not in excluded]
+              assert files
+              copy(src,dst,pathlib.Path('License.txt'))
+              (dst/'manifest.json').write_text(json.dumps(dict(source='https://github.com/'+repo,commit=sha,author='Vasco Alexander Basqué',license='CC BY 3.0 (conservative application of collection license)',excluded=sorted(excluded),note='Original raw tips only. Exclude all named third-party brushes and all patterns, previews and KPP presets. Not yet tested.',files=files),indent=2)+'\n')
+              print('Collected',len(files),'brush tips')
+              src=pathlib.Path(d)/'colors'; repo='yeun/open-color'; sha='3a716ee1f5ff5456db33cb8a6e964afdca1e7bc3'
+              checkout(repo,sha,src)
+              dst=root/'open-color'; dst.mkdir(parents=True,exist_ok=True)
+              files=[copy(src,dst,pathlib.Path(p)) for p in ['open-color.json','LICENSE']]
+              (dst/'manifest.json').write_text(json.dumps(dict(source='https://github.com/'+repo,commit=sha,license='MIT',files=files),indent=2)+'\n')
+          PY
+      - name: Collect creator-published CC0 pattern packs
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib, json, hashlib, urllib.request, urllib.parse, zipfile, io
+          from html.parser import HTMLParser
+          class Links(HTMLParser):
+              def __init__(self): super().__init__(); self.urls=[]
+              def handle_starttag(self,tag,attrs):
+                  if tag=='a':
+                      self.urls.extend(v for k,v in attrs if k=='href' and v)
+          def get(url,cap):
+              req=urllib.request.Request(url,headers={'User-Agent':'CGArtStudio-AssetCollector/1.0'})
+              with urllib.request.urlopen(req,timeout=45) as r:
+                  data=r.read(cap+1)
+                  assert len(data)<=cap
+                  return data
+          packs=[('Kenney','pattern-pack','kenney_patternpack.zip'),('Kenney','pattern-pack-2','kenney_patternpack2.zip'),('Kenney','pattern-pixel-pack','kenney_pattern-pack-pixel.zip'),('n4','seamless-pattern-pack','seamless_pattern_pack.zip')]
+          dst=pathlib.Path('assets/upstream/pattern-packs'); dst.mkdir(parents=True,exist_ok=True)
+          results=[]
+          for author,slug,name in packs:
+              page='https://opengameart.org/content/'+slug
+              try:
+                  parser=Links(); parser.feed(get(page,4000000).decode('utf-8','replace'))
+                  candidates=[urllib.parse.urljoin(page,u) for u in parser.urls if urllib.parse.unquote(urllib.parse.urlparse(u).path).split('/')[-1]==name]
+                  url=next(u for u in candidates if urllib.parse.urlparse(u).hostname=='opengameart.org' and u.startswith('https://'))
+                  data=get(url,55000000)
+                  with zipfile.ZipFile(io.BytesIO(data)) as z:
+                      assert z.testzip() is None
+                      assert not any(n.startswith('/') or '..' in pathlib.PurePosixPath(n).parts for n in z.namelist())
+                      counts={e:sum(n.lower().endswith(e) for n in z.namelist()) for e in ['.png','.svg','.jpg','.pat']}
+                      assert sum(counts.values())>0
+                  (dst/name).write_bytes(data)
+                  results.append(dict(author=author,source=page,download=url,file=name,license='CC0-1.0',sha256=hashlib.sha256(data).hexdigest(),bytes=len(data),counts=counts,status='downloaded'))
+              except Exception as e:
+                  print('::warning::'+slug+' '+str(e));results.append(dict(source=page,status='failed',error=str(e)))
+          (dst/'manifest.json').write_text(json.dumps(dict(note='Licenses from creator upload pages. Original archives with locally recorded checksums; image counts include variants and sheets.',packs=results),indent=2)+'\n')
+          PY
+      - name: Collect selected open font families directly from upstream
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib,json,hashlib,urllib.request,urllib.parse
+          sha='4662aa00aa3cbe69de11428b65ead922c2ab9683'
+          families=['bangers','comicneue','patrickhand','kalam','shantellsans','caveat','permanentmarker','rampartone','delagothicone','reggaeone','notosans','notoserif']
+          root=pathlib.Path('assets/upstream/google-fonts');root.mkdir(parents=True,exist_ok=True)
+          def get(url,limit=25000000):
+              with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'CGArtStudio-AssetCollector/1.0','Accept':'application/vnd.github+json'}),timeout=45) as r:
+                  data=r.read(limit+1); assert len(data)<=limit; return data
+          result=[]
+          for family in families:
+              try:
+                  listing=json.loads(get('https://api.github.com/repos/google/fonts/contents/ofl/'+family+'?ref='+sha))
+                  keep=[f for f in listing if f['type']=='file' and (f['name'].endswith('.ttf') or f['name']=='OFL.txt')]
+                  assert any(f['name']=='OFL.txt' for f in keep) and any(f['name'].endswith('.ttf') for f in keep)
+                  files=[]
+                  for f in keep:
+                      url='https://raw.githubusercontent.com/google/fonts/'+sha+'/'+urllib.parse.quote(f['path'])
+                      data=get(url)
+                      g=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest();assert g==f['sha']
+                      if f['name']=='OFL.txt': assert b'SIL OPEN FONT LICENSE' in data.upper()
+                      files.append((f['name'],data,g))
+                  dst=root/family;dst.mkdir(exist_ok=True)
+                  for name,data,g in files: (dst/name).write_bytes(data)
+                  result.append(dict(family=family,license='OFL-1.1',source='https://github.com/google/fonts/tree/'+sha+'/ofl/'+family,files=[dict(path=name,bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),gitBlobSha=g) for name,data,g in files],status='downloaded'))
+              except Exception as e: print('::warning::'+family+' '+str(e));result.append(dict(family=family,status='failed',error=str(e)))
+          (root/'manifest.json').write_text(json.dumps(dict(commit=sha,note='Original unmodified fonts; each family retains its individual OFL. No previews or unrelated source code.',families=result),indent=2)+'\n')
+          PY
+      - name: Commit verified asset batch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/upstream
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Collect additional brush tips, palettes, CC0 patterns and OFL fonts'
+          git push origin HEAD:main
