@@ -1,0 +1,142 @@
+{
+  "commit": "4662aa00aa3cbe69de11428b65ead922c2ab9683",
+  "note": "Original unmodified fonts; each family retains its individual OFL. No previews or unrelated source code.",
+  "families": [
+    {
+      "family": "anton",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/anton",
+      "files": [
+        {
+          "path": "Anton-Regular.ttf",
+          "bytes": 170812,
+          "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+          "gitBlobSha": "4d65707db9d8663ccfa99cd28cd3a4e0025be178"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4484,
+          "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
+          "gitBlobSha": "93feddee37145696e123ea65a6772cab09663f9e"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "bebasneue",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/bebasneue",
+      "files": [
+        {
+          "path": "BebasNeue-Regular.ttf",
+          "bytes": 61400,
+          "sha256": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+          "gitBlobSha": "c328c6e08b20a20a1de47d823e007ee73812a438"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4337,
+          "sha256": "72082f6cb4d04be2ecf7cc7d9e1e7d73787f0af8a5a278a47cade70c16b78341",
+          "gitBlobSha": "da9571488f44176ef90d7f10c0f402c8be74db67"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "luckiestguy",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "chewy",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "boogaloo",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/boogaloo",
+      "files": [
+        {
+          "path": "Boogaloo-Regular.ttf",
+          "bytes": 33960,
+          "sha256": "c38febf770bec2b8e30ea6bc1ddb39c9b0ce0e8625d94ceeafbe3af1c7096d9d",
+          "gitBlobSha": "fafce2699f177e9edbbe417ea65b375c82c4d56a"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4440,
+          "sha256": "4653c63a4bab99aa50de5190853fa21ea6c0a25d69d49f5a42cd51f0f67665e0",
+          "gitBlobSha": "500f14bff3dd70fe137fd3e16ecd95e3a51b8f9e"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "fredoka",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/fredoka",
+      "files": [
+        {
+          "path": "Fredoka[wdth,wght].ttf",
+          "bytes": 159184,
+          "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8",
+          "gitBlobSha": "349b6ecef8a358ede29b7bf74a08196be5d71b25"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4388,
+          "sha256": "5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab",
+          "gitBlobSha": "791a98de7893b9bb62d06729745d00655e791a40"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "nunito",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/nunito",
+      "files": [
+        {
+          "path": "Nunito-Italic[wght].ttf",
+          "bytes": 281832,
+          "sha256": "b520cc871868b0acfca1beda875df7f4a44ebce914f8a89f83977fc9c09529c8",
+          "gitBlobSha": "e63b7a6b390495bfe2ec827b723b51679022b61e"
+        },
+        {
+          "path": "Nunito[wght].ttf",
+          "bytes": 276932,
+          "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207",
+          "gitBlobSha": "2ec1f4b0676c83ef33049db87b311171699e9192"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4385,
+          "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65",
+          "gitBlobSha": "c8210f08ca3cece05b4f7baa428afe8e1abe3293"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "architectsdaughter",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/architectsdaughter",
+      "files": [
+        {
+          "path": "ArchitectsDaughter-Regular.ttf",
+          "bytes": 43352,
+          "sha256": "6159718a08898e34bc1cb7354086141a5f9a70b73e54dbec27ead0d59a697359",
+          "gitBlobSha": "d0d88ba0cbf5dcceac4791721becd4d75e64c31f"
+        },
+        {
+          "path": "OFL.txt",
+          "bytes": 4362,
+          "sha256": "0e441ae9f18ad0c294cc5b6ae3974c2db1614cab220598578b1b58c4cc334485",
+          "gitBlobSha": "06117d9dfe08e8ac9818115cc1898c05a197c27f"
+        }
+      ],
+      "status": "downloaded"
+    }
+  ]
+}

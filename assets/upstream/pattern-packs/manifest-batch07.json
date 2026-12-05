@@ -1,0 +1,37 @@
+{
+  "note": "Licenses from creator upload pages. Original archives with locally recorded checksums; image counts include variants and sheets. See source pages for creator attribution.",
+  "packs": [
+    {
+      "author": "OpenGameArt contributor",
+      "source": "https://opengameart.org/content/200-procedurally-generated-grayscale-seamless-textures",
+      "download": "https://opengameart.org/sites/default/files/grayscale_gradients.zip",
+      "file": "grayscale_gradients.zip",
+      "license": "CC0-1.0",
+      "sha256": "e3127d01288413c8e9f30d35e5f4105ffb9edd47466069bb3017bd9844c7dc54",
+      "bytes": 56330476,
+      "counts": {
+        ".png": 240,
+        ".svg": 0,
+        ".jpg": 0,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "OpenGameArt contributor",
+      "source": "https://opengameart.org/content/paper-textures-seamless",
+      "download": "https://opengameart.org/sites/default/files/papertextures.zip",
+      "file": "papertextures.zip",
+      "license": "CC0-1.0",
+      "sha256": "b02deadc3c5fa6e124a35e5e4678fd9f763ae4a41bbfd654609d23b330e36c3b",
+      "bytes": 57857612,
+      "counts": {
+        ".png": 14,
+        ".svg": 0,
+        ".jpg": 0,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    }
+  ]
+}

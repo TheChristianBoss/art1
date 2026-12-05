@@ -1,0 +1,380 @@
+{
+  "source": "https://github.com/GDQuest/krita-free-brushes",
+  "commit": "c68b0cc9ea4f10c3ce239ac7329fc13461aec8ed",
+  "license": "CC BY 4.0",
+  "note": "GDQuest, https://www.gdquest.com/. Original free brush resources; attribution required on redistribution. No paid pack or demonstration art.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2373,
+      "sha256": "bcc9eed70c1f35ddeb2427e673109b7004f11d2d4a834025201e90b3a321f064",
+      "gitBlobSha": "9add7c3e5f3a62c94a5e0c514a1b8ea828b73792"
+    },
+    {
+      "path": "brushes/Block.gbr",
+      "bytes": 11480,
+      "sha256": "f9022591c4afad57b1d60926b883577700625df56347c86d604b0c5d76ed95c1",
+      "gitBlobSha": "ce591eb2ae81b2fe56b4a88841cd17a227e8f8d2"
+    },
+    {
+      "path": "brushes/GDquest_shadow_directional.gbr",
+      "bytes": 510067,
+      "sha256": "8e20489250978df3626ee4ad1460493ae497b5f7c343bc98f31af81878a43268",
+      "gitBlobSha": "eeef1b416fdd822feb9fd6c65bde8475832f26fe"
+    },
+    {
+      "path": "brushes/GDquest_shadow_directional_dark.gbr",
+      "bytes": 127563,
+      "sha256": "d95536933ace691f2461b31a66424cd77747673b18fe3834db953aa1ac30f8fb",
+      "gitBlobSha": "101b0438c02c331429090e8da2ae50bb34fc0d70"
+    },
+    {
+      "path": "brushes/chains_test_1.gbr",
+      "bytes": 1044922,
+      "sha256": "1fb3e10c589997dab93b09ea6ff41a784251949068aa70db204613ded8752560",
+      "gitBlobSha": "6e8c57ea17feed919f342c1be7c90ba977af5bfc"
+    },
+    {
+      "path": "brushes/chalk_1_anim.gih",
+      "bytes": 401489,
+      "sha256": "8e278695bd5274bd17a680a50d10ce49356bdba7b7cc29745a3e9be19cdce40d",
+      "gitBlobSha": "1f5089cc9a9190880a606c8636f23388b6832192"
+    },
+    {
+      "path": "brushes/chalk_4.gbr",
+      "bytes": 802788,
+      "sha256": "ef05d0f95af5cd69d32c8b59daa158a1d7fb282d3613a2e55a8a7eb29d892d96",
+      "gitBlobSha": "dc06e186cadd2540cee645fbe033a8ce7d0e9ee3"
+    },
+    {
+      "path": "brushes/gdquest_cloud_hard.gbr",
+      "bytes": 366707,
+      "sha256": "7bfaf13f0aeb23b8d7346938b1b11c307f7ce3c569b6ee944c7e7a62fab92af9",
+      "gitBlobSha": "76c5a8710c12f1ac346a6719e83dfcd21b8dc365"
+    },
+    {
+      "path": "brushes/gdquest_cloud_medium.gbr",
+      "bytes": 120463,
+      "sha256": "e6e15c9d15af07499e25eb6de7ea276624bc92c1739cb55cec53b71f48648237",
+      "gitBlobSha": "6ac92c3454a7ecca0bcb41254fa66e4016d9a57e"
+    },
+    {
+      "path": "brushes/gdquest_cloud_soft.gbr",
+      "bytes": 481703,
+      "sha256": "442ee594fc934caeba79b7aee868abd976294829875dba4bd4fd215012163119",
+      "gitBlobSha": "30821e2c5eeb5a21cb6a9d3314be1d0d160851d8"
+    },
+    {
+      "path": "brushes/gdquest_rock_builder_cartoon.gbr",
+      "bytes": 167097,
+      "sha256": "b7d2f4ffe7cebf4c10eede8f032f8ccd35f2e30a61789fb73073a9cad08550a3",
+      "gitBlobSha": "a11d421f495b0622adc5915705af45f6b94d146d"
+    },
+    {
+      "path": "brushes/gquest_old.gbr",
+      "bytes": 434567,
+      "sha256": "7cf470234b04528c459d0af50f1f8d19383541747b6b969446d224f93fd6d8cd",
+      "gitBlobSha": "309e3b8c888fc53db649aa60fbab50d38efa8cad"
+    },
+    {
+      "path": "brushes/gquest_old_2.gbr",
+      "bytes": 201157,
+      "sha256": "c115536918ee3d1cc8dbe170f2f167755334fac109ec046e18e215829e6d5a89",
+      "gitBlobSha": "f16960d6152e5082845fa1b5efe45d55b7d8ca77"
+    },
+    {
+      "path": "brushes/leaves_patch_1.gbr",
+      "bytes": 304955,
+      "sha256": "dca72c40609d41f05e29c8410cbd84e26386f0566b0c23993b3f1d6171d5bcf9",
+      "gitBlobSha": "113d53d2c36c8a66bd2672b8390b894a5e5a8cd9"
+    },
+    {
+      "path": "paintoppresets/GDquest_Airbrush.kpp",
+      "bytes": 50925,
+      "sha256": "29285039df725e7e3cf900fa749f90dd5b0dcd64439be2f73895e1e85e31d2e1",
+      "gitBlobSha": "3ad3f78b1eb21771ee7e6a1089703fcf18a9a4fc"
+    },
+    {
+      "path": "paintoppresets/GDquest_Airbrush_Softer.kpp",
+      "bytes": 42082,
+      "sha256": "1c380c333b924e3412fbc6f734ae62bdffefbf8855ccf2365f2505144006c74d",
+      "gitBlobSha": "68df036e82fe9e960585e41facf9e31a1ff19c91"
+    },
+    {
+      "path": "paintoppresets/GDquest_Blend_Round.kpp",
+      "bytes": 39745,
+      "sha256": "e4f3f0bdb2a62c5ee9423c4358243e96c952d65bcfda93d5559a5b111f2c11a2",
+      "gitBlobSha": "d0c48a967af5a2c2173acd1cc120d028f7028a25"
+    },
+    {
+      "path": "paintoppresets/GDquest_Blend_Smoky.kpp",
+      "bytes": 44685,
+      "sha256": "0f6ac7b74a1a21f510d009255b0150229a33f8a05cb3e9244e43f0019e6525df",
+      "gitBlobSha": "d84daec6844d5c155f2293795e0676b11c84b53a"
+    },
+    {
+      "path": "paintoppresets/GDquest_Cloud_Builder.kpp",
+      "bytes": 36899,
+      "sha256": "5afb1d75ad70b04080fd62ad285b9d9c35323f2098643f859f8cdf0043726dbf",
+      "gitBlobSha": "77fd0e710dd373f4a9c99bcb6cade6b296abb3ec"
+    },
+    {
+      "path": "paintoppresets/GDquest_Cross.kpp",
+      "bytes": 57045,
+      "sha256": "2c4c012c9d5b2a5f89f01f263e228b97cd916cb548254245bc279c0ea73d3d0e",
+      "gitBlobSha": "cacb60685dcfe4e957f1cb6d12556d8ba4355630"
+    },
+    {
+      "path": "paintoppresets/GDquest_Ink_Brush.kpp",
+      "bytes": 38558,
+      "sha256": "58078a7df1b35bf3bbcba167c2b93fea1cc4b5514d2c066542822cd10d2a6733",
+      "gitBlobSha": "441d96a229830278e08fb83c1a8b1359ea6b7c4e"
+    },
+    {
+      "path": "paintoppresets/GDquest_Ink_Rough.kpp",
+      "bytes": 39461,
+      "sha256": "f9c7b27699ce688e2789fde581067e0096e2b2ee8d8652e617a07786df630d60",
+      "gitBlobSha": "d929847dc9772a0df965ebfc948bab181c47aafb"
+    },
+    {
+      "path": "paintoppresets/GDquest_Ink_Sketch.kpp",
+      "bytes": 39345,
+      "sha256": "f4a7ff6f05ac206d2d34f388c4a527afc13e38dfe2f9213ddeb9a06a5a1345e9",
+      "gitBlobSha": "5aeeaca7812410a87a88096920ff1b484e7a1c1c"
+    },
+    {
+      "path": "paintoppresets/GDquest_Ink_speed.kpp",
+      "bytes": 376798,
+      "sha256": "a92c9c5d1d667c2a0ede4885f9ee8e8a43c185a370c543e52f5913a9acd92b59",
+      "gitBlobSha": "8ece76c607a4af7eb26bc9a4e99adfc8115e6a09"
+    },
+    {
+      "path": "paintoppresets/GDquest_OilPaint.kpp",
+      "bytes": 91667,
+      "sha256": "97a1b990b116b76c0b4522177ea1aad7aa54903cf9fc02814c6d7fa7c35c1e39",
+      "gitBlobSha": "8fd0a82234df05c0af6daa578d91cc00cc1ab5a4"
+    },
+    {
+      "path": "paintoppresets/GDquest_OilPaint_Impressionist.kpp",
+      "bytes": 384811,
+      "sha256": "eca0bc0978176affd75cb58b763c2512314a7e9d9de486aa130abf0151439d35",
+      "gitBlobSha": "ee925b359d15736b8c44864f89ec0a6d9424919f"
+    },
+    {
+      "path": "paintoppresets/GDquest_Paint_Flat.kpp",
+      "bytes": 36733,
+      "sha256": "00732c78b6bf43c1630cf1cf905c3735808035d77d435b284143b39f322597c2",
+      "gitBlobSha": "a0831b8efeeb487515b41410f4a80317daf18c27"
+    },
+    {
+      "path": "paintoppresets/GDquest_Paint_Old_2.kpp",
+      "bytes": 55316,
+      "sha256": "888180e635afc686ade378ff4c40a8720e526d7fef4a391f8a9b5ec0fe9121da",
+      "gitBlobSha": "8bd17917a9791bde9ca8848aaa441aebbf554c47"
+    },
+    {
+      "path": "paintoppresets/GDquest_Paint_Round_Dry.kpp",
+      "bytes": 37319,
+      "sha256": "7cac2a1fc212f12604008fcdf4850bc541829fcdb132b0f270b91eb535c928b6",
+      "gitBlobSha": "07f58b1af66871afba315be7a91cfe3a7e6056e4"
+    },
+    {
+      "path": "paintoppresets/GDquest_Paint_Shade_Directional.kpp",
+      "bytes": 50474,
+      "sha256": "b5e5034b195d5872e4a8b707a8079dc867d66b1c0fa437dea172214699f605c1",
+      "gitBlobSha": "50f8904575b27125c712f68b61f40848723ec6ac"
+    },
+    {
+      "path": "paintoppresets/GDquest_Paint_Soft.kpp",
+      "bytes": 41965,
+      "sha256": "8843fe11b6561746c8bff958ff5ac50c140d5dbc39cc284e580004ab547ac433",
+      "gitBlobSha": "dd027b59db4073966bc8dd630ca814cf8daa3e54"
+    },
+    {
+      "path": "paintoppresets/GDquest_PixelArt_Deform_Move.kpp",
+      "bytes": 51167,
+      "sha256": "f175d95c99fcf1ccf82519bb41746e9d931eecd05512895fa7b60d5b92dde3be",
+      "gitBlobSha": "89f8bd182f2ab5bda9a9b9899751971b90485a93"
+    },
+    {
+      "path": "paintoppresets/GDquest_PixelArt_Dither.kpp",
+      "bytes": 62020,
+      "sha256": "e35d7741ef7e4e0810a3ee28190cfe692ed677054afe91ce90044f49808fcbc9",
+      "gitBlobSha": "afc520af03491abc0481b4deb04bd8cc53ee0d31"
+    },
+    {
+      "path": "paintoppresets/GDquest_PixelArt_Shape.kpp",
+      "bytes": 42737,
+      "sha256": "de0ca3c92973f8caffc0de6191e23e3673b89a35535290910d4ed18fbf4b3374",
+      "gitBlobSha": "7e2247644688781769a2c1490add0bf699832f92"
+    },
+    {
+      "path": "paintoppresets/GDquest_Pixel_Grunge.kpp",
+      "bytes": 59672,
+      "sha256": "8a72f927f38f43143cfe2447b1bc7bdbb945c927b0b802f5ddf543e742351654",
+      "gitBlobSha": "9aea49e1e1e9d552242bfee49ab347defbf3c9a9"
+    },
+    {
+      "path": "paintoppresets/GDquest_Rock_Detail.kpp",
+      "bytes": 68351,
+      "sha256": "0b4c92afb184c4728a93c0f858088e6c7f7baf5f3eb06fed455ca557ac437883",
+      "gitBlobSha": "4447ef242bd297700885a72e14f121ef138f35f1"
+    },
+    {
+      "path": "paintoppresets/GDquest_Rock_Texture_Crevaces.kpp",
+      "bytes": 295321,
+      "sha256": "3af629b29adfee4fc7485fb07a7c5c21f4a8a33f11e14b7c2d35145ba456b1d0",
+      "gitBlobSha": "ff40fc8a37af1d5840da044e93fca4c918635b9e"
+    },
+    {
+      "path": "paintoppresets/GDquest_Rock_Texture_Details_Sharp.kpp",
+      "bytes": 340017,
+      "sha256": "43cabd3b230dfee64bdebb246ffcfcf1d7f0a3ac1bab5a2b602f0bf6aaeaf6cb",
+      "gitBlobSha": "e86c8d1489b4963aa212b0dee430db8126fd2bf2"
+    },
+    {
+      "path": "paintoppresets/GDquest_Shape.kpp",
+      "bytes": 34018,
+      "sha256": "d78483936589a6c6eba9caa506589e0c401dbe85b58b6c83649d98bf5d006907",
+      "gitBlobSha": "d3d77b23bd50cf12cb1c60f31e670e99a98e1470"
+    },
+    {
+      "path": "paintoppresets/GDquest_Smear_Cloud.kpp",
+      "bytes": 38454,
+      "sha256": "bd0afe2e2ba6d9916b2902c9e9b7ffbf0737bfd7980ada79e4997e1f4f961692",
+      "gitBlobSha": "15c200fb93633404a058d2db2da2864b681b277a"
+    },
+    {
+      "path": "paintoppresets/GDquest_Smear_Impasto.kpp",
+      "bytes": 38819,
+      "sha256": "54d3b82466c0f951b7e7227545a9f69bcd0f9d58705591440b1eed10413656dd",
+      "gitBlobSha": "bc35e8e9ac40f946117f6b176abd7b5ca17c78b4"
+    },
+    {
+      "path": "paintoppresets/GDquest_Smear_Round.kpp",
+      "bytes": 35258,
+      "sha256": "9e802033475a6c15561b9ba7769167ce12d9b9744d87db870c33285d5f172bb4",
+      "gitBlobSha": "2554c10b202a7dbee95856f5a9c2f992668538a8"
+    },
+    {
+      "path": "paintoppresets/GDquest_Special_Chains.kpp",
+      "bytes": 43718,
+      "sha256": "60e344e23b0bba7a8cd797aeeb8ad5bc87d68485db47fdced0551af8ada5d535",
+      "gitBlobSha": "10ea4ab720ce32f48d0da1b67aefd16e517b1444"
+    },
+    {
+      "path": "paintoppresets/GDquest_Spray_Particles_Dust.kpp",
+      "bytes": 42245,
+      "sha256": "a027a63fd87a9fc8b809c53c3220a4a791b2a2e1a4dae4bfefcb5b14f20ef9a7",
+      "gitBlobSha": "334073226eda45d3a4535549a5fb5965dabde148"
+    },
+    {
+      "path": "paintoppresets/GDquest_Spray_Scratches_Directional.kpp",
+      "bytes": 44082,
+      "sha256": "7be1b00b42cc0d51b4d814888f097cdf3b71abeac3bc2b9f26905a7492a5aa79",
+      "gitBlobSha": "7b7d38fc3206e35d5900d847f4fa3b6e06b9cba6"
+    },
+    {
+      "path": "paintoppresets/GDquest_Spray_Splatter_Round.kpp",
+      "bytes": 41978,
+      "sha256": "fdef49cde3f0dd03ba52df99b807dc2a410f3e4ef7fa87048f6a148dda4bb935",
+      "gitBlobSha": "89d38bb6c629b512fc82ff207a4c7bdb328a9657"
+    },
+    {
+      "path": "paintoppresets/GDquest_Watercolor_Sponge.kpp",
+      "bytes": 50064,
+      "sha256": "788cf3fc913142393bd7000b4332ed916adfe715655f1416945c40477c69b5f5",
+      "gitBlobSha": "ac509006575d6710779323ff3bde072ef48e2dc4"
+    },
+    {
+      "path": "paintoppresets/GDquest_Watercolor_Sponge_Ink_Grainy_2.kpp",
+      "bytes": 349830,
+      "sha256": "5b6902327f63c3152880d7c494ab91ca416733501a30d2cb39fc63e32713e692",
+      "gitBlobSha": "7bb5ff2e2fded57895ce2c7ddb2c77fa5bbca97f"
+    },
+    {
+      "path": "paintoppresets/GDquest_chalk_rough.kpp",
+      "bytes": 57808,
+      "sha256": "9254d0191e52cfe50f0fae3dbb724b3c1f7d3660b36fed09eeaad67f3d04ac5d",
+      "gitBlobSha": "46a8918a73a789f5882dd1cb0277ca8ba4225d08"
+    },
+    {
+      "path": "paintoppresets/GDquest_rock_builder_stylized.kpp",
+      "bytes": 49445,
+      "sha256": "2d5f9d717603f491b497b2a02b0cb69e0ea20d915639abc41f4afdf2e3a2e916",
+      "gitBlobSha": "714a24d2783e6ab19e81baf2616f2c880dba628c"
+    },
+    {
+      "path": "paintoppresets/GDquest_rock_texture_expressive.kpp",
+      "bytes": 358392,
+      "sha256": "78af8bb67da584474257b4899bb8585304454cea168828b6624cbc72f8396264",
+      "gitBlobSha": "5405b41662f3acef8f175c6a9aee56414ec8026f"
+    },
+    {
+      "path": "paintoppresets/GDquest_rock_texture_expressive_tight.kpp",
+      "bytes": 57156,
+      "sha256": "398c17a82f1020140f1d8b8f3279a24ec6d5e4f92bf8305e9e0cdf733fde9ee3",
+      "gitBlobSha": "5adbeab785dfcf37b7065897d9ebc352de161851"
+    },
+    {
+      "path": "paintoppresets/GDquest_special_shadow.kpp",
+      "bytes": 48754,
+      "sha256": "9c1ba1e577c7ab1ed0b527a831a696cf8bed51fc73fb61f63ee14f13df0397d5",
+      "gitBlobSha": "bd1ccbff6408db1ebb79f2814276c4f933da952b"
+    },
+    {
+      "path": "paintoppresets/GDquest_texture_fabric.kpp",
+      "bytes": 969124,
+      "sha256": "368a06463f9a5d88c91c069e87506446d2106dec5a70ce0adcdd11af4d8d1f53",
+      "gitBlobSha": "fcffc6e0b3a0e182dcdb3661cb05aee1a25ac41b"
+    },
+    {
+      "path": "paintoppresets/GDquest_vegetation_flower_tip_1.kpp",
+      "bytes": 44394,
+      "sha256": "2d0561adfb081fbdaf186d94bd3a399e704893ed3a1fe5af06b9257cd68e22bd",
+      "gitBlobSha": "6cb84a05fbf327cbaa06fa7bf497303d9df4098c"
+    },
+    {
+      "path": "paintoppresets/GDquest_water_waves.kpp",
+      "bytes": 45976,
+      "sha256": "951be29d1e6d5996c716dd4eb9e5b75755fbd4ab92ab6790a04b8ba5613655bc",
+      "gitBlobSha": "de2f809af22f258e95fb3c109e1e4399f6cf60bb"
+    },
+    {
+      "path": "paintoppresets/Gdquest_PixelArt_OnePixel.kpp",
+      "bytes": 54041,
+      "sha256": "d79a3e15fab2b530bfecfe9dd0a7237bd72656fb699362c85ec59b6f79a9bb4f",
+      "gitBlobSha": "9689ff0416c1c749c46eb56906f46d9bef4285c8"
+    },
+    {
+      "path": "patterns/GDquest_Rocky_Black_Sand_test.pat",
+      "bytes": 1048601,
+      "sha256": "e2bf4d584349b0c2d5ed933c22a4a3046144a06c89c4de9eb93b4284f4996e27",
+      "gitBlobSha": "681fa524001dc9ccbb81e2b80820d2bef7daedac"
+    },
+    {
+      "path": "patterns/GDquest_canvas_rough.png",
+      "bytes": 747480,
+      "sha256": "5c228ad31638ddfac79c42659d37ce800ce2cb488fff919860bf4ef2bf2de63a",
+      "gitBlobSha": "d8b30ef3beb0914b36d1488dc14584147bff4426"
+    },
+    {
+      "path": "patterns/GDquest_paper_rough.png",
+      "bytes": 1013045,
+      "sha256": "54c271d1fd2dff10e7aa5d487afbe5c220c188881235f4d80e99066006dd8a93",
+      "gitBlobSha": "fa0d7b1e70fd4a3b547919e0cf0b04e990145b99"
+    },
+    {
+      "path": "patterns/GDquest_snow.png",
+      "bytes": 895603,
+      "sha256": "60fad6e90348ad618ee23dc0c283a3eb2823ad2ca0cf1679ab18c0ac5c9de4a8",
+      "gitBlobSha": "5458419e66a9c87d4ef0f653e16eb24605b91cd3"
+    },
+    {
+      "path": "patterns/gdquest_fabric_fluffy-dark.pat",
+      "bytes": 1048601,
+      "sha256": "fe50908f7ae4e5a8dc0e0f71ecfa4129e56da74a620e3ded2fff123e5afeeb0d",
+      "gitBlobSha": "7a63b475cf2e550a9d05e8b9f7c68838ecb8900b"
+    }
+  ]
+}

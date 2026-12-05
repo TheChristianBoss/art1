@@ -1,0 +1,1 @@
+CC0-1.0. Motion: Quaternius Universal Animation Library; retargeting and export: KinemIQ. Source: https://github.com/Kinemiq/free-game-animations/tree/647fcdbad15e19de4b05c384896deeae81061f83 . https://creativecommons.org/publicdomain/zero/1.0/
