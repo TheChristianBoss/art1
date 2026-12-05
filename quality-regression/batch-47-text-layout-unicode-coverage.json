@@ -1,0 +1,3170 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results.",
+  "interpretation": {
+    "font-scaling": "Scale design units by font size divided by units per em; no hinting or rasterization.",
+    "character-spacing": "Sum supplied glyph advances and inter-glyph spacing, no trailing spacing; no kerning or shaping.",
+    "line-spacing": "Explicit baseline increment as font size times line-height multiplier; not font-specific metrics.",
+    "alignment": "Horizontal alignment offsets in a fixed container; overflow may produce negative offsets, no clipping or bidi policy.",
+    "text-bounds": "Positive uniform scaling and translation of supplied rectangle; not measured glyph bounds.",
+    "unicode": "Lossless Unicode code point enumeration and UTF-16 code unit length; not grapheme segmentation, script shaping or font coverage.",
+    "glyph-coverage": "Effective alpha from supplied fractional glyph coverage and opacity; not a glyph rasterization algorithm."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "font-scaling": 60,
+    "character-spacing": 25,
+    "line-spacing": 48,
+    "alignment": 36,
+    "text-bounds": 32,
+    "unicode": 13,
+    "glyph-coverage": 28
+  },
+  "cases": [
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-8-0",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 8,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-8-250",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 8,
+        "units": 250
+      },
+      "expected": 2
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-8-500",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 8,
+        "units": 500
+      },
+      "expected": 4
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-8-750",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 8,
+        "units": 750
+      },
+      "expected": 6
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-8-1000",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 8,
+        "units": 1000
+      },
+      "expected": 8
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-12-0",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 12,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-12-250",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 12,
+        "units": 250
+      },
+      "expected": 3
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-12-500",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 12,
+        "units": 500
+      },
+      "expected": 6
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-12-750",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 12,
+        "units": 750
+      },
+      "expected": 9
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-12-1000",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 12,
+        "units": 1000
+      },
+      "expected": 12
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-16-0",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 16,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-16-250",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 16,
+        "units": 250
+      },
+      "expected": 4
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-16-500",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 16,
+        "units": 500
+      },
+      "expected": 8
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-16-750",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 16,
+        "units": 750
+      },
+      "expected": 12
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-16-1000",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 16,
+        "units": 1000
+      },
+      "expected": 16
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-24-0",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 24,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-24-250",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 24,
+        "units": 250
+      },
+      "expected": 6
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-24-500",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 24,
+        "units": 500
+      },
+      "expected": 12
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-24-750",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 24,
+        "units": 750
+      },
+      "expected": 18
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-24-1000",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 24,
+        "units": 1000
+      },
+      "expected": 24
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-48-0",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 48,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-48-250",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 48,
+        "units": 250
+      },
+      "expected": 12
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-48-500",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 48,
+        "units": 500
+      },
+      "expected": 24
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-48-750",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 48,
+        "units": 750
+      },
+      "expected": 36
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-48-1000",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 48,
+        "units": 1000
+      },
+      "expected": 48
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-96-0",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 96,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-96-250",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 96,
+        "units": 250
+      },
+      "expected": 24
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-96-500",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 96,
+        "units": 500
+      },
+      "expected": 48
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-96-750",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 96,
+        "units": 750
+      },
+      "expected": 72
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-1000-96-1000",
+      "input": {
+        "unitsPerEm": 1000,
+        "size": 96,
+        "units": 1000
+      },
+      "expected": 96
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-8-0",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 8,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-8-250",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 8,
+        "units": 250
+      },
+      "expected": 0.9765625
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-8-500",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 8,
+        "units": 500
+      },
+      "expected": 1.953125
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-8-750",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 8,
+        "units": 750
+      },
+      "expected": 2.9296875
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-8-1000",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 8,
+        "units": 1000
+      },
+      "expected": 3.90625
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-12-0",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 12,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-12-250",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 12,
+        "units": 250
+      },
+      "expected": 1.46484375
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-12-500",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 12,
+        "units": 500
+      },
+      "expected": 2.9296875
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-12-750",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 12,
+        "units": 750
+      },
+      "expected": 4.39453125
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-12-1000",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 12,
+        "units": 1000
+      },
+      "expected": 5.859375
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-16-0",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 16,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-16-250",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 16,
+        "units": 250
+      },
+      "expected": 1.953125
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-16-500",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 16,
+        "units": 500
+      },
+      "expected": 3.90625
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-16-750",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 16,
+        "units": 750
+      },
+      "expected": 5.859375
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-16-1000",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 16,
+        "units": 1000
+      },
+      "expected": 7.8125
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-24-0",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 24,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-24-250",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 24,
+        "units": 250
+      },
+      "expected": 2.9296875
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-24-500",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 24,
+        "units": 500
+      },
+      "expected": 5.859375
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-24-750",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 24,
+        "units": 750
+      },
+      "expected": 8.7890625
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-24-1000",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 24,
+        "units": 1000
+      },
+      "expected": 11.71875
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-48-0",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 48,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-48-250",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 48,
+        "units": 250
+      },
+      "expected": 5.859375
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-48-500",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 48,
+        "units": 500
+      },
+      "expected": 11.71875
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-48-750",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 48,
+        "units": 750
+      },
+      "expected": 17.578125
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-48-1000",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 48,
+        "units": 1000
+      },
+      "expected": 23.4375
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-96-0",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 96,
+        "units": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-96-250",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 96,
+        "units": 250
+      },
+      "expected": 11.71875
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-96-500",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 96,
+        "units": 500
+      },
+      "expected": 23.4375
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-96-750",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 96,
+        "units": 750
+      },
+      "expected": 35.15625
+    },
+    {
+      "category": "font-scaling",
+      "id": "font-scaling-2048-96-1000",
+      "input": {
+        "unitsPerEm": 2048,
+        "size": 96,
+        "units": 1000
+      },
+      "expected": 46.875
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-0--1",
+      "input": {
+        "advances": [
+          8
+        ],
+        "spacing": -1
+      },
+      "expected": 8
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-0-0",
+      "input": {
+        "advances": [
+          8
+        ],
+        "spacing": 0
+      },
+      "expected": 8
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-0-0.5",
+      "input": {
+        "advances": [
+          8
+        ],
+        "spacing": 0.5
+      },
+      "expected": 8
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-0-1",
+      "input": {
+        "advances": [
+          8
+        ],
+        "spacing": 1
+      },
+      "expected": 8
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-0-3",
+      "input": {
+        "advances": [
+          8
+        ],
+        "spacing": 3
+      },
+      "expected": 8
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-1--1",
+      "input": {
+        "advances": [
+          8,
+          10
+        ],
+        "spacing": -1
+      },
+      "expected": 17
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-1-0",
+      "input": {
+        "advances": [
+          8,
+          10
+        ],
+        "spacing": 0
+      },
+      "expected": 18
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-1-0.5",
+      "input": {
+        "advances": [
+          8,
+          10
+        ],
+        "spacing": 0.5
+      },
+      "expected": 18.5
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-1-1",
+      "input": {
+        "advances": [
+          8,
+          10
+        ],
+        "spacing": 1
+      },
+      "expected": 19
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-1-3",
+      "input": {
+        "advances": [
+          8,
+          10
+        ],
+        "spacing": 3
+      },
+      "expected": 21
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-2--1",
+      "input": {
+        "advances": [
+          5,
+          9,
+          12
+        ],
+        "spacing": -1
+      },
+      "expected": 24
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-2-0",
+      "input": {
+        "advances": [
+          5,
+          9,
+          12
+        ],
+        "spacing": 0
+      },
+      "expected": 26
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-2-0.5",
+      "input": {
+        "advances": [
+          5,
+          9,
+          12
+        ],
+        "spacing": 0.5
+      },
+      "expected": 27
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-2-1",
+      "input": {
+        "advances": [
+          5,
+          9,
+          12
+        ],
+        "spacing": 1
+      },
+      "expected": 28
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-2-3",
+      "input": {
+        "advances": [
+          5,
+          9,
+          12
+        ],
+        "spacing": 3
+      },
+      "expected": 32
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-3--1",
+      "input": {
+        "advances": [
+          0,
+          8,
+          0,
+          10
+        ],
+        "spacing": -1
+      },
+      "expected": 15
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-3-0",
+      "input": {
+        "advances": [
+          0,
+          8,
+          0,
+          10
+        ],
+        "spacing": 0
+      },
+      "expected": 18
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-3-0.5",
+      "input": {
+        "advances": [
+          0,
+          8,
+          0,
+          10
+        ],
+        "spacing": 0.5
+      },
+      "expected": 19.5
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-3-1",
+      "input": {
+        "advances": [
+          0,
+          8,
+          0,
+          10
+        ],
+        "spacing": 1
+      },
+      "expected": 21
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-3-3",
+      "input": {
+        "advances": [
+          0,
+          8,
+          0,
+          10
+        ],
+        "spacing": 3
+      },
+      "expected": 27
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-4--1",
+      "input": {
+        "advances": [],
+        "spacing": -1
+      },
+      "expected": 0
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-4-0",
+      "input": {
+        "advances": [],
+        "spacing": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-4-0.5",
+      "input": {
+        "advances": [],
+        "spacing": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-4-1",
+      "input": {
+        "advances": [],
+        "spacing": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "character-spacing",
+      "id": "character-spacing-4-3",
+      "input": {
+        "advances": [],
+        "spacing": 3
+      },
+      "expected": 0
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-1-1",
+      "input": {
+        "size": 8,
+        "multiplier": 1,
+        "count": 1,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-1-2",
+      "input": {
+        "size": 8,
+        "multiplier": 1,
+        "count": 2,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8,
+        16
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-1-5",
+      "input": {
+        "size": 8,
+        "multiplier": 1,
+        "count": 5,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8,
+        16,
+        24,
+        32,
+        40
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-1.2-1",
+      "input": {
+        "size": 8,
+        "multiplier": 1.2,
+        "count": 1,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-1.2-2",
+      "input": {
+        "size": 8,
+        "multiplier": 1.2,
+        "count": 2,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8,
+        17.6
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-1.2-5",
+      "input": {
+        "size": 8,
+        "multiplier": 1.2,
+        "count": 5,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8,
+        17.6,
+        27.2,
+        36.8,
+        46.4
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-1.5-1",
+      "input": {
+        "size": 8,
+        "multiplier": 1.5,
+        "count": 1,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-1.5-2",
+      "input": {
+        "size": 8,
+        "multiplier": 1.5,
+        "count": 2,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8,
+        20
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-1.5-5",
+      "input": {
+        "size": 8,
+        "multiplier": 1.5,
+        "count": 5,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8,
+        20,
+        32,
+        44,
+        56
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-2-1",
+      "input": {
+        "size": 8,
+        "multiplier": 2,
+        "count": 1,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-2-2",
+      "input": {
+        "size": 8,
+        "multiplier": 2,
+        "count": 2,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8,
+        24
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-8-2-5",
+      "input": {
+        "size": 8,
+        "multiplier": 2,
+        "count": 5,
+        "firstBaseline": 8
+      },
+      "expected": [
+        8,
+        24,
+        40,
+        56,
+        72
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-1-1",
+      "input": {
+        "size": 12,
+        "multiplier": 1,
+        "count": 1,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-1-2",
+      "input": {
+        "size": 12,
+        "multiplier": 1,
+        "count": 2,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12,
+        24
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-1-5",
+      "input": {
+        "size": 12,
+        "multiplier": 1,
+        "count": 5,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12,
+        24,
+        36,
+        48,
+        60
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-1.2-1",
+      "input": {
+        "size": 12,
+        "multiplier": 1.2,
+        "count": 1,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-1.2-2",
+      "input": {
+        "size": 12,
+        "multiplier": 1.2,
+        "count": 2,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12,
+        26.4
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-1.2-5",
+      "input": {
+        "size": 12,
+        "multiplier": 1.2,
+        "count": 5,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12,
+        26.4,
+        40.8,
+        55.199999999999996,
+        69.6
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-1.5-1",
+      "input": {
+        "size": 12,
+        "multiplier": 1.5,
+        "count": 1,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-1.5-2",
+      "input": {
+        "size": 12,
+        "multiplier": 1.5,
+        "count": 2,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12,
+        30
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-1.5-5",
+      "input": {
+        "size": 12,
+        "multiplier": 1.5,
+        "count": 5,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12,
+        30,
+        48,
+        66,
+        84
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-2-1",
+      "input": {
+        "size": 12,
+        "multiplier": 2,
+        "count": 1,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-2-2",
+      "input": {
+        "size": 12,
+        "multiplier": 2,
+        "count": 2,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12,
+        36
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-12-2-5",
+      "input": {
+        "size": 12,
+        "multiplier": 2,
+        "count": 5,
+        "firstBaseline": 12
+      },
+      "expected": [
+        12,
+        36,
+        60,
+        84,
+        108
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-1-1",
+      "input": {
+        "size": 24,
+        "multiplier": 1,
+        "count": 1,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-1-2",
+      "input": {
+        "size": 24,
+        "multiplier": 1,
+        "count": 2,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24,
+        48
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-1-5",
+      "input": {
+        "size": 24,
+        "multiplier": 1,
+        "count": 5,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24,
+        48,
+        72,
+        96,
+        120
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-1.2-1",
+      "input": {
+        "size": 24,
+        "multiplier": 1.2,
+        "count": 1,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-1.2-2",
+      "input": {
+        "size": 24,
+        "multiplier": 1.2,
+        "count": 2,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24,
+        52.8
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-1.2-5",
+      "input": {
+        "size": 24,
+        "multiplier": 1.2,
+        "count": 5,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24,
+        52.8,
+        81.6,
+        110.39999999999999,
+        139.2
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-1.5-1",
+      "input": {
+        "size": 24,
+        "multiplier": 1.5,
+        "count": 1,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-1.5-2",
+      "input": {
+        "size": 24,
+        "multiplier": 1.5,
+        "count": 2,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24,
+        60
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-1.5-5",
+      "input": {
+        "size": 24,
+        "multiplier": 1.5,
+        "count": 5,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24,
+        60,
+        96,
+        132,
+        168
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-2-1",
+      "input": {
+        "size": 24,
+        "multiplier": 2,
+        "count": 1,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-2-2",
+      "input": {
+        "size": 24,
+        "multiplier": 2,
+        "count": 2,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24,
+        72
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-24-2-5",
+      "input": {
+        "size": 24,
+        "multiplier": 2,
+        "count": 5,
+        "firstBaseline": 24
+      },
+      "expected": [
+        24,
+        72,
+        120,
+        168,
+        216
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-1-1",
+      "input": {
+        "size": 48,
+        "multiplier": 1,
+        "count": 1,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-1-2",
+      "input": {
+        "size": 48,
+        "multiplier": 1,
+        "count": 2,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48,
+        96
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-1-5",
+      "input": {
+        "size": 48,
+        "multiplier": 1,
+        "count": 5,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48,
+        96,
+        144,
+        192,
+        240
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-1.2-1",
+      "input": {
+        "size": 48,
+        "multiplier": 1.2,
+        "count": 1,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-1.2-2",
+      "input": {
+        "size": 48,
+        "multiplier": 1.2,
+        "count": 2,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48,
+        105.6
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-1.2-5",
+      "input": {
+        "size": 48,
+        "multiplier": 1.2,
+        "count": 5,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48,
+        105.6,
+        163.2,
+        220.79999999999998,
+        278.4
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-1.5-1",
+      "input": {
+        "size": 48,
+        "multiplier": 1.5,
+        "count": 1,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-1.5-2",
+      "input": {
+        "size": 48,
+        "multiplier": 1.5,
+        "count": 2,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48,
+        120
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-1.5-5",
+      "input": {
+        "size": 48,
+        "multiplier": 1.5,
+        "count": 5,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48,
+        120,
+        192,
+        264,
+        336
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-2-1",
+      "input": {
+        "size": 48,
+        "multiplier": 2,
+        "count": 1,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-2-2",
+      "input": {
+        "size": 48,
+        "multiplier": 2,
+        "count": 2,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48,
+        144
+      ]
+    },
+    {
+      "category": "line-spacing",
+      "id": "line-spacing-48-2-5",
+      "input": {
+        "size": 48,
+        "multiplier": 2,
+        "count": 5,
+        "firstBaseline": 48
+      },
+      "expected": [
+        48,
+        144,
+        240,
+        336,
+        432
+      ]
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-0-left",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 0,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-0-center",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 0,
+        "alignment": "center"
+      },
+      "expected": 50
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-0-right",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 0,
+        "alignment": "right"
+      },
+      "expected": 100
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-50-left",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 50,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-50-center",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 50,
+        "alignment": "center"
+      },
+      "expected": 25
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-50-right",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 50,
+        "alignment": "right"
+      },
+      "expected": 50
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-100-left",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 100,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-100-center",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 100,
+        "alignment": "center"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-100-right",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 100,
+        "alignment": "right"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-250-left",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 250,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-250-center",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 250,
+        "alignment": "center"
+      },
+      "expected": -75
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-100-250-right",
+      "input": {
+        "containerWidth": 100,
+        "textWidth": 250,
+        "alignment": "right"
+      },
+      "expected": -150
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-0-left",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 0,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-0-center",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 0,
+        "alignment": "center"
+      },
+      "expected": 100
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-0-right",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 0,
+        "alignment": "right"
+      },
+      "expected": 200
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-50-left",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 50,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-50-center",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 50,
+        "alignment": "center"
+      },
+      "expected": 75
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-50-right",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 50,
+        "alignment": "right"
+      },
+      "expected": 150
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-100-left",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 100,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-100-center",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 100,
+        "alignment": "center"
+      },
+      "expected": 50
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-100-right",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 100,
+        "alignment": "right"
+      },
+      "expected": 100
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-250-left",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 250,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-250-center",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 250,
+        "alignment": "center"
+      },
+      "expected": -25
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-200-250-right",
+      "input": {
+        "containerWidth": 200,
+        "textWidth": 250,
+        "alignment": "right"
+      },
+      "expected": -50
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-0-left",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 0,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-0-center",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 0,
+        "alignment": "center"
+      },
+      "expected": 200
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-0-right",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 0,
+        "alignment": "right"
+      },
+      "expected": 400
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-50-left",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 50,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-50-center",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 50,
+        "alignment": "center"
+      },
+      "expected": 175
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-50-right",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 50,
+        "alignment": "right"
+      },
+      "expected": 350
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-100-left",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 100,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-100-center",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 100,
+        "alignment": "center"
+      },
+      "expected": 150
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-100-right",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 100,
+        "alignment": "right"
+      },
+      "expected": 300
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-250-left",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 250,
+        "alignment": "left"
+      },
+      "expected": 0
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-250-center",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 250,
+        "alignment": "center"
+      },
+      "expected": 75
+    },
+    {
+      "category": "alignment",
+      "id": "alignment-400-250-right",
+      "input": {
+        "containerWidth": 400,
+        "textWidth": 250,
+        "alignment": "right"
+      },
+      "expected": 150
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-0-0.5-0,0",
+      "input": {
+        "box": [
+          0,
+          -8,
+          10,
+          10
+        ],
+        "scale": 0.5,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        -4,
+        5,
+        5
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-0-0.5-12,-5",
+      "input": {
+        "box": [
+          0,
+          -8,
+          10,
+          10
+        ],
+        "scale": 0.5,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        12,
+        -9,
+        5,
+        5
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-0-1-0,0",
+      "input": {
+        "box": [
+          0,
+          -8,
+          10,
+          10
+        ],
+        "scale": 1,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        -8,
+        10,
+        10
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-0-1-12,-5",
+      "input": {
+        "box": [
+          0,
+          -8,
+          10,
+          10
+        ],
+        "scale": 1,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        12,
+        -13,
+        10,
+        10
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-0-2-0,0",
+      "input": {
+        "box": [
+          0,
+          -8,
+          10,
+          10
+        ],
+        "scale": 2,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        -16,
+        20,
+        20
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-0-2-12,-5",
+      "input": {
+        "box": [
+          0,
+          -8,
+          10,
+          10
+        ],
+        "scale": 2,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        12,
+        -21,
+        20,
+        20
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-0-4-0,0",
+      "input": {
+        "box": [
+          0,
+          -8,
+          10,
+          10
+        ],
+        "scale": 4,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        -32,
+        40,
+        40
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-0-4-12,-5",
+      "input": {
+        "box": [
+          0,
+          -8,
+          10,
+          10
+        ],
+        "scale": 4,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        12,
+        -37,
+        40,
+        40
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-1-0.5-0,0",
+      "input": {
+        "box": [
+          -2,
+          -12,
+          20,
+          15
+        ],
+        "scale": 0.5,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        -1,
+        -6,
+        10,
+        7.5
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-1-0.5-12,-5",
+      "input": {
+        "box": [
+          -2,
+          -12,
+          20,
+          15
+        ],
+        "scale": 0.5,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        11,
+        -11,
+        10,
+        7.5
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-1-1-0,0",
+      "input": {
+        "box": [
+          -2,
+          -12,
+          20,
+          15
+        ],
+        "scale": 1,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        -2,
+        -12,
+        20,
+        15
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-1-1-12,-5",
+      "input": {
+        "box": [
+          -2,
+          -12,
+          20,
+          15
+        ],
+        "scale": 1,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        10,
+        -17,
+        20,
+        15
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-1-2-0,0",
+      "input": {
+        "box": [
+          -2,
+          -12,
+          20,
+          15
+        ],
+        "scale": 2,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        -4,
+        -24,
+        40,
+        30
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-1-2-12,-5",
+      "input": {
+        "box": [
+          -2,
+          -12,
+          20,
+          15
+        ],
+        "scale": 2,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        8,
+        -29,
+        40,
+        30
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-1-4-0,0",
+      "input": {
+        "box": [
+          -2,
+          -12,
+          20,
+          15
+        ],
+        "scale": 4,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        -8,
+        -48,
+        80,
+        60
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-1-4-12,-5",
+      "input": {
+        "box": [
+          -2,
+          -12,
+          20,
+          15
+        ],
+        "scale": 4,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        4,
+        -53,
+        80,
+        60
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-2-0.5-0,0",
+      "input": {
+        "box": [
+          1,
+          0,
+          5,
+          6
+        ],
+        "scale": 0.5,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.5,
+        0,
+        2.5,
+        3
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-2-0.5-12,-5",
+      "input": {
+        "box": [
+          1,
+          0,
+          5,
+          6
+        ],
+        "scale": 0.5,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        12.5,
+        -5,
+        2.5,
+        3
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-2-1-0,0",
+      "input": {
+        "box": [
+          1,
+          0,
+          5,
+          6
+        ],
+        "scale": 1,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        5,
+        6
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-2-1-12,-5",
+      "input": {
+        "box": [
+          1,
+          0,
+          5,
+          6
+        ],
+        "scale": 1,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        13,
+        -5,
+        5,
+        6
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-2-2-0,0",
+      "input": {
+        "box": [
+          1,
+          0,
+          5,
+          6
+        ],
+        "scale": 2,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        2,
+        0,
+        10,
+        12
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-2-2-12,-5",
+      "input": {
+        "box": [
+          1,
+          0,
+          5,
+          6
+        ],
+        "scale": 2,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        14,
+        -5,
+        10,
+        12
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-2-4-0,0",
+      "input": {
+        "box": [
+          1,
+          0,
+          5,
+          6
+        ],
+        "scale": 4,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        4,
+        0,
+        20,
+        24
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-2-4-12,-5",
+      "input": {
+        "box": [
+          1,
+          0,
+          5,
+          6
+        ],
+        "scale": 4,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        16,
+        -5,
+        20,
+        24
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-3-0.5-0,0",
+      "input": {
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 0.5,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-3-0.5-12,-5",
+      "input": {
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 0.5,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        12,
+        -5,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-3-1-0,0",
+      "input": {
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 1,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-3-1-12,-5",
+      "input": {
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 1,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        12,
+        -5,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-3-2-0,0",
+      "input": {
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 2,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-3-2-12,-5",
+      "input": {
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 2,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        12,
+        -5,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-3-4-0,0",
+      "input": {
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 4,
+        "translation": [
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "text-bounds",
+      "id": "text-bounds-3-4-12,-5",
+      "input": {
+        "box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 4,
+        "translation": [
+          12,
+          -5
+        ]
+      },
+      "expected": [
+        12,
+        -5,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-0",
+      "input": {
+        "text": "Hello"
+      },
+      "expected": {
+        "utf16Units": 5,
+        "codePoints": [
+          72,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-1",
+      "input": {
+        "text": "café"
+      },
+      "expected": {
+        "utf16Units": 4,
+        "codePoints": [
+          99,
+          97,
+          102,
+          233
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-2",
+      "input": {
+        "text": "café"
+      },
+      "expected": {
+        "utf16Units": 5,
+        "codePoints": [
+          99,
+          97,
+          102,
+          101,
+          769
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-3",
+      "input": {
+        "text": "你好"
+      },
+      "expected": {
+        "utf16Units": 2,
+        "codePoints": [
+          20320,
+          22909
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-4",
+      "input": {
+        "text": "こんにちは"
+      },
+      "expected": {
+        "utf16Units": 5,
+        "codePoints": [
+          12371,
+          12435,
+          12395,
+          12385,
+          12399
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-5",
+      "input": {
+        "text": "مرحبا"
+      },
+      "expected": {
+        "utf16Units": 5,
+        "codePoints": [
+          1605,
+          1585,
+          1581,
+          1576,
+          1575
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-6",
+      "input": {
+        "text": "नमस्ते"
+      },
+      "expected": {
+        "utf16Units": 6,
+        "codePoints": [
+          2344,
+          2350,
+          2360,
+          2381,
+          2340,
+          2375
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-7",
+      "input": {
+        "text": "😀"
+      },
+      "expected": {
+        "utf16Units": 2,
+        "codePoints": [
+          128512
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-8",
+      "input": {
+        "text": "👩‍💻"
+      },
+      "expected": {
+        "utf16Units": 5,
+        "codePoints": [
+          128105,
+          8205,
+          128187
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-9",
+      "input": {
+        "text": "🇺🇸"
+      },
+      "expected": {
+        "utf16Units": 4,
+        "codePoints": [
+          127482,
+          127480
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-10",
+      "input": {
+        "text": "A😀B"
+      },
+      "expected": {
+        "utf16Units": 4,
+        "codePoints": [
+          65,
+          128512,
+          66
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-11",
+      "input": {
+        "text": "𝄞"
+      },
+      "expected": {
+        "utf16Units": 2,
+        "codePoints": [
+          119070
+        ]
+      }
+    },
+    {
+      "category": "unicode",
+      "id": "unicode-12",
+      "input": {
+        "text": ""
+      },
+      "expected": {
+        "utf16Units": 0,
+        "codePoints": []
+      }
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0-0",
+      "input": {
+        "coverage": 0,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0-0.25",
+      "input": {
+        "coverage": 0,
+        "opacity": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0-0.5",
+      "input": {
+        "coverage": 0,
+        "opacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0-1",
+      "input": {
+        "coverage": 0,
+        "opacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.125-0",
+      "input": {
+        "coverage": 0.125,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.125-0.25",
+      "input": {
+        "coverage": 0.125,
+        "opacity": 0.25
+      },
+      "expected": 0.03125
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.125-0.5",
+      "input": {
+        "coverage": 0.125,
+        "opacity": 0.5
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.125-1",
+      "input": {
+        "coverage": 0.125,
+        "opacity": 1
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.25-0",
+      "input": {
+        "coverage": 0.25,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.25-0.25",
+      "input": {
+        "coverage": 0.25,
+        "opacity": 0.25
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.25-0.5",
+      "input": {
+        "coverage": 0.25,
+        "opacity": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.25-1",
+      "input": {
+        "coverage": 0.25,
+        "opacity": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.5-0",
+      "input": {
+        "coverage": 0.5,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.5-0.25",
+      "input": {
+        "coverage": 0.5,
+        "opacity": 0.25
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.5-0.5",
+      "input": {
+        "coverage": 0.5,
+        "opacity": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.5-1",
+      "input": {
+        "coverage": 0.5,
+        "opacity": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.75-0",
+      "input": {
+        "coverage": 0.75,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.75-0.25",
+      "input": {
+        "coverage": 0.75,
+        "opacity": 0.25
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.75-0.5",
+      "input": {
+        "coverage": 0.75,
+        "opacity": 0.5
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.75-1",
+      "input": {
+        "coverage": 0.75,
+        "opacity": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.875-0",
+      "input": {
+        "coverage": 0.875,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.875-0.25",
+      "input": {
+        "coverage": 0.875,
+        "opacity": 0.25
+      },
+      "expected": 0.21875
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.875-0.5",
+      "input": {
+        "coverage": 0.875,
+        "opacity": 0.5
+      },
+      "expected": 0.4375
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-0.875-1",
+      "input": {
+        "coverage": 0.875,
+        "opacity": 1
+      },
+      "expected": 0.875
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-1-0",
+      "input": {
+        "coverage": 1,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-1-0.25",
+      "input": {
+        "coverage": 1,
+        "opacity": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-1-0.5",
+      "input": {
+        "coverage": 1,
+        "opacity": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "glyph-coverage",
+      "id": "glyph-coverage-1-1",
+      "input": {
+        "coverage": 1,
+        "opacity": 1
+      },
+      "expected": 1
+    }
+  ]
+}
