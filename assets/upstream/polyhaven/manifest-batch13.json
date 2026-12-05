@@ -1,0 +1,145 @@
+{
+  "provider": "Poly Haven",
+  "credit": "Assets from Poly Haven",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://polyhaven.com/license",
+  "apiTerms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+  "assets": [
+    {
+      "id": "dikhololo_night",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/dikhololo_night",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "dikhololo_night_1k.hdr",
+          "bytes": 1745132,
+          "sha256": "6861489f983cdc0c22435b781a3487171bd25f25f9cc52c46ac402d48e08249e",
+          "providerMD5": "4a760813214ec4d97da8e1739bb616a5",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/dikhololo_night_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "courtyard_night",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/courtyard_night",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "courtyard_night_1k.hdr",
+          "bytes": 1636188,
+          "sha256": "24043fd71946e528705c7516b4f9684daf48de7ba23ead204ee08c980e7a5c42",
+          "providerMD5": "0b56eb8ef4a63b397be2ab4d65417ad5",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/courtyard_night_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "qwantani_night_puresky",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/qwantani_night_puresky",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "qwantani_night_puresky_1k.hdr",
+          "bytes": 1389258,
+          "sha256": "480d67a67c8d7f8b69fe2334461b2004d7b420a61db1f68fa9043d91ee702b98",
+          "providerMD5": "e8691211295e505f77c8c3bdcf3055d9",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/qwantani_night_puresky_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "rooftop_night",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/rooftop_night",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "rooftop_night_1k.hdr",
+          "bytes": 1624479,
+          "sha256": "ae4b5c0ce8ad9e69be22ab485197bec8e90a40205e76ea1a1f491c74fb554500",
+          "providerMD5": "c812bf5033f4b57c0f769a71267471d4",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/rooftop_night_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "solitude_night",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/solitude_night",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "solitude_night_1k.hdr",
+          "bytes": 1787264,
+          "sha256": "6d8ba22dabf7f3bce07bdef6e4fcbfe881896829d8a8fa6e5780768315e87c3d",
+          "providerMD5": "2b53518f02dcb69bfbf0d6229ce3c9a7",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/solitude_night_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "kloppenheim_07",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/kloppenheim_07",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "kloppenheim_07_1k.hdr",
+          "bytes": 1666505,
+          "sha256": "2e0aff0a24ff254925ea99cbc3a94477056ab6081f9607258c4daa38161a3d75",
+          "providerMD5": "168da9f0bf4310eb845a40c26fa26196",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloppenheim_07_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "kloppenheim_04",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/kloppenheim_04",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "kloppenheim_04_1k.hdr",
+          "bytes": 1665034,
+          "sha256": "19c38435c0858aba42f03533e02c3c50488b91f24ec66e8ac71b1098d170c545",
+          "providerMD5": "167cf9b3a6a81a9125a8bd40ce9e3bdd",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloppenheim_04_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "lakeside_night",
+      "category": "hdris",
+      "resolution": "1k",
+      "source": "https://polyhaven.com/a/lakeside_night",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "lakeside_night_1k.hdr",
+          "bytes": 1695215,
+          "sha256": "6b27f0a40b8b5cca9f41fb7ea0105319ef799a4f2cbee1f079404e865794ae69",
+          "providerMD5": "6798ee76ddb6aad2162ef080ce5a1164",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/lakeside_night_1k.hdr"
+        }
+      ],
+      "status": "downloaded"
+    }
+  ]
+}

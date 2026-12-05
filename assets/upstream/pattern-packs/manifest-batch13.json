@@ -1,0 +1,53 @@
+{
+  "note": "Licenses from creator upload pages. Original archives with locally recorded checksums; image counts include variants and sheets. See source pages for creator attribution.",
+  "packs": [
+    {
+      "author": "Kenney",
+      "source": "https://opengameart.org/content/background-elements",
+      "download": "https://opengameart.org/sites/default/files/kenney_backgroundElements.zip",
+      "file": "kenney_backgroundElements.zip",
+      "license": "CC0-1.0",
+      "sha256": "31ffecec57bd51263f68e96e288ad06ac28eb1dfb41edb06b006a1b42cc10e41",
+      "bytes": 1062506,
+      "counts": {
+        ".png": 125,
+        ".svg": 2,
+        ".jpg": 0,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "Kenney",
+      "source": "https://opengameart.org/content/background-elements-redux",
+      "download": "https://opengameart.org/sites/default/files/Background%20Elements%20Redux.zip",
+      "file": "Background Elements Redux.zip",
+      "license": "CC0-1.0",
+      "sha256": "b2398079e22f9002f0a5006cbbb0728d4093de7dc77a4226eb3def7b9748166d",
+      "bytes": 1011608,
+      "counts": {
+        ".png": 162,
+        ".svg": 2,
+        ".jpg": 0,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "Kenney",
+      "source": "https://opengameart.org/content/isometric-landscape",
+      "download": "https://opengameart.org/sites/default/files/isometricLandscape.zip",
+      "file": "isometricLandscape.zip",
+      "license": "CC0-1.0",
+      "sha256": "18fa4fb22fa18bd4230e2422bc4123c986123c53966846b5a5bc219b331e7d3e",
+      "bytes": 1141541,
+      "counts": {
+        ".png": 130,
+        ".svg": 0,
+        ".jpg": 0,
+        ".pat": 0
+      },
+      "status": "downloaded"
+    }
+  ]
+}
