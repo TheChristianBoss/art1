@@ -1,0 +1,4925 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results.",
+  "interpretation": {
+    "rectangle-coverage": "Exact area intersection with unit pixel squares, axis-aligned rectangular selection, clipped to canvas.",
+    "mask-filter": "One-dimensional max/min morphology and uniform box feather with zero exterior; not a Gaussian or full 2D filter.",
+    "selection-algebra": "Explicit fuzzy-mask policy max union, min intersection, clamped difference, and complement. Other mask policies may differ; invert ignores b (repeated cases intentionally check independence).",
+    "selection-alpha": "Selected contribution alpha equals coverage times source alpha, not complete cut/paste or compositing behavior.",
+    "selection-translate": "Integer 1D mask translation, zero exterior, no wrapping or interpolation."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "rectangle-coverage": 60,
+    "mask-filter": 54,
+    "selection-algebra": 100,
+    "selection-alpha": 25,
+    "selection-translate": 30
+  },
+  "cases": [
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5--0.25-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": -0.25,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5--0.25-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": -0.25,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0.375,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5--0.25-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": -0.25,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          1,
+          0.5,
+          0
+        ],
+        [
+          0.25,
+          0.125,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": 0,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": 0,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0.5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": 0,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          1,
+          0.5,
+          0
+        ],
+        [
+          0.5,
+          0.25,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0.5-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": 0.5,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0.5-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": 0.5,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0.25,
+          0,
+          0
+        ],
+        [
+          0.25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-0.5-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": 0.5,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0.5,
+          0.25,
+          0
+        ],
+        [
+          1,
+          0.5,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-1.25-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": 1.25,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-1.25-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": 1.25,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.375,
+          0,
+          0
+        ],
+        [
+          0.125,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage--0.5-1.25-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": -0.5,
+        "top": 1.25,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.75,
+          0.375,
+          0
+        ],
+        [
+          0.75,
+          0.375,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0--0.25-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": -0.25,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0.125,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0--0.25-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": -0.25,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0.75,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0--0.25-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": -0.25,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0.25,
+          0.25,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": 0,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0.25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": 0,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0.5,
+          0.5,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0.5-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": 0.5,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0.25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0.5-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": 0.5,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0.5,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-0.5-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": 0.5,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0.5,
+          0.5,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-1.25-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": 1.25,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-1.25-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": 1.25,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.75,
+          0,
+          0
+        ],
+        [
+          0.25,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0-1.25-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0,
+        "top": 1.25,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.75,
+          0.75,
+          0
+        ],
+        [
+          0.75,
+          0.75,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25--0.25-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": -0.25,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0.125,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25--0.25-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": -0.25,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0.5625,
+          0.1875,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25--0.25-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": -0.25,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0.75,
+          1,
+          0.25
+        ],
+        [
+          0.1875,
+          0.25,
+          0.0625
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": 0,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0.25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": 0,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0.75,
+          0.25,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": 0,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0.75,
+          1,
+          0.25
+        ],
+        [
+          0.375,
+          0.5,
+          0.125
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0.5-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": 0.5,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0.25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0.5-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": 0.5,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0.375,
+          0.125,
+          0
+        ],
+        [
+          0.375,
+          0.125,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-0.5-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": 0.5,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0.375,
+          0.5,
+          0.125
+        ],
+        [
+          0.75,
+          1,
+          0.25
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-1.25-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": 1.25,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-1.25-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": 1.25,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.5625,
+          0.1875,
+          0
+        ],
+        [
+          0.1875,
+          0.0625,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.25-1.25-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.25,
+        "top": 1.25,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.5625,
+          0.75,
+          0.1875
+        ],
+        [
+          0.5625,
+          0.75,
+          0.1875
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5--0.25-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": -0.25,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0.125,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5--0.25-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": -0.25,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0.375,
+          0.375,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5--0.25-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": -0.25,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0.5,
+          1,
+          0.5
+        ],
+        [
+          0.125,
+          0.25,
+          0.125
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": 0,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0.25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": 0,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0.5,
+          0.5,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": 0,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0.5,
+          1,
+          0.5
+        ],
+        [
+          0.25,
+          0.5,
+          0.25
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0.5-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": 0.5,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0.25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0.5-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": 0.5,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0.25,
+          0.25,
+          0
+        ],
+        [
+          0.25,
+          0.25,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-0.5-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": 0.5,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0.25,
+          0.5,
+          0.25
+        ],
+        [
+          0.5,
+          1,
+          0.5
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-1.25-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": 1.25,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.25,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-1.25-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": 1.25,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.375,
+          0.375,
+          0
+        ],
+        [
+          0.125,
+          0.125,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-0.5-1.25-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 0.5,
+        "top": 1.25,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.375,
+          0.75,
+          0.375
+        ],
+        [
+          0.375,
+          0.75,
+          0.375
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25--0.25-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": -0.25,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0.125,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25--0.25-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": -0.25,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0,
+          0.5625,
+          0.1875
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25--0.25-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": -0.25,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0,
+          0.75,
+          1
+        ],
+        [
+          0,
+          0.1875,
+          0.25
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": 0,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0.25,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": 0,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0,
+          0.75,
+          0.25
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": 0,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0,
+          0.75,
+          1
+        ],
+        [
+          0,
+          0.375,
+          0.5
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0.5-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": 0.5,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0.25,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0.5-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": 0.5,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0,
+          0.375,
+          0.125
+        ],
+        [
+          0,
+          0.375,
+          0.125
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-0.5-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": 0.5,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0,
+          0.375,
+          0.5
+        ],
+        [
+          0,
+          0.75,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-1.25-0.5-0.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": 1.25,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.25,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-1.25-1-1",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": 1.25,
+        "width": 1,
+        "height": 1
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.5625,
+          0.1875
+        ],
+        [
+          0,
+          0.1875,
+          0.0625
+        ]
+      ]
+    },
+    {
+      "category": "rectangle-coverage",
+      "id": "rectangle-coverage-1.25-1.25-2-1.5",
+      "input": {
+        "canvas": [
+          3,
+          3
+        ],
+        "left": 1.25,
+        "top": 1.25,
+        "width": 2,
+        "height": 1.5
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.5625,
+          0.75
+        ],
+        [
+          0,
+          0.5625,
+          0.75
+        ]
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-0-0-expand",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 0,
+        "mode": "expand"
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-0-0-contract",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 0,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-0-0-feather",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 0,
+        "mode": "feather"
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-0-1-expand",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 1,
+        "mode": "expand"
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-0-1-contract",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 1,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-0-1-feather",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 1,
+        "mode": "feather"
+      },
+      "expected": [
+        0,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-0-2-expand",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 2,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-0-2-contract",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 2,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-0-2-feather",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 2,
+        "mode": "feather"
+      },
+      "expected": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-1-0-expand",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "radius": 0,
+        "mode": "expand"
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-1-0-contract",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "radius": 0,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-1-0-feather",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "radius": 0,
+        "mode": "feather"
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-1-1-expand",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "radius": 1,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-1-1-contract",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "radius": 1,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-1-1-feather",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "radius": 1,
+        "mode": "feather"
+      },
+      "expected": [
+        0.3333333333333333,
+        0.6666666666666666,
+        1,
+        0.6666666666666666,
+        0.3333333333333333
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-1-2-expand",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "radius": 2,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-1-2-contract",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "radius": 2,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-1-2-feather",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "radius": 2,
+        "mode": "feather"
+      },
+      "expected": [
+        0.4,
+        0.6,
+        0.6,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-2-0-expand",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 0,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-2-0-contract",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 0,
+        "mode": "contract"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-2-0-feather",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 0,
+        "mode": "feather"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-2-1-expand",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 1,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-2-1-contract",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 1,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-2-1-feather",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 1,
+        "mode": "feather"
+      },
+      "expected": [
+        0.6666666666666666,
+        1,
+        1,
+        1,
+        0.6666666666666666
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-2-2-expand",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 2,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-2-2-contract",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 2,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-2-2-feather",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 2,
+        "mode": "feather"
+      },
+      "expected": [
+        0.6,
+        0.8,
+        1,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-3-0-expand",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "radius": 0,
+        "mode": "expand"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-3-0-contract",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "radius": 0,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-3-0-feather",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "radius": 0,
+        "mode": "feather"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-3-1-expand",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "radius": 1,
+        "mode": "expand"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-3-1-contract",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "radius": 1,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-3-1-feather",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "radius": 1,
+        "mode": "feather"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-3-2-expand",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "radius": 2,
+        "mode": "expand"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-3-2-contract",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "radius": 2,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-3-2-feather",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "radius": 2,
+        "mode": "feather"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-4-0-expand",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 0,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-4-0-contract",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 0,
+        "mode": "contract"
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-4-0-feather",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 0,
+        "mode": "feather"
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-4-1-expand",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 1,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-4-1-contract",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 1,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-4-1-feather",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 1,
+        "mode": "feather"
+      },
+      "expected": [
+        0.3333333333333333,
+        0.6666666666666666,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.3333333333333333
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-4-2-expand",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 2,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-4-2-contract",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 2,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-4-2-feather",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 2,
+        "mode": "feather"
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.6,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-5-0-expand",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "radius": 0,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-5-0-contract",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "radius": 0,
+        "mode": "contract"
+      },
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-5-0-feather",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "radius": 0,
+        "mode": "feather"
+      },
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-5-1-expand",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "radius": 1,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-5-1-contract",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "radius": 1,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-5-1-feather",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "radius": 1,
+        "mode": "feather"
+      },
+      "expected": [
+        0.6666666666666666,
+        0.6666666666666666,
+        0.3333333333333333,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-5-2-expand",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "radius": 2,
+        "mode": "expand"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-5-2-contract",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "radius": 2,
+        "mode": "contract"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "mask-filter",
+      "id": "mask-filter-5-2-feather",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "radius": 2,
+        "mode": "feather"
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.4,
+        0.2,
+        0
+      ]
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0-0",
+      "input": {
+        "a": 0,
+        "b": 0,
+        "mode": "union"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0-0",
+      "input": {
+        "a": 0,
+        "b": 0,
+        "mode": "intersection"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0-0",
+      "input": {
+        "a": 0,
+        "b": 0,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0-0",
+      "input": {
+        "a": 0,
+        "b": 0,
+        "mode": "invert"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0-0.25",
+      "input": {
+        "a": 0,
+        "b": 0.25,
+        "mode": "union"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0-0.25",
+      "input": {
+        "a": 0,
+        "b": 0.25,
+        "mode": "intersection"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0-0.25",
+      "input": {
+        "a": 0,
+        "b": 0.25,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0-0.25",
+      "input": {
+        "a": 0,
+        "b": 0.25,
+        "mode": "invert"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0-0.5",
+      "input": {
+        "a": 0,
+        "b": 0.5,
+        "mode": "union"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0-0.5",
+      "input": {
+        "a": 0,
+        "b": 0.5,
+        "mode": "intersection"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0-0.5",
+      "input": {
+        "a": 0,
+        "b": 0.5,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0-0.5",
+      "input": {
+        "a": 0,
+        "b": 0.5,
+        "mode": "invert"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0-0.75",
+      "input": {
+        "a": 0,
+        "b": 0.75,
+        "mode": "union"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0-0.75",
+      "input": {
+        "a": 0,
+        "b": 0.75,
+        "mode": "intersection"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0-0.75",
+      "input": {
+        "a": 0,
+        "b": 0.75,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0-0.75",
+      "input": {
+        "a": 0,
+        "b": 0.75,
+        "mode": "invert"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0-1",
+      "input": {
+        "a": 0,
+        "b": 1,
+        "mode": "union"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0-1",
+      "input": {
+        "a": 0,
+        "b": 1,
+        "mode": "intersection"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0-1",
+      "input": {
+        "a": 0,
+        "b": 1,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0-1",
+      "input": {
+        "a": 0,
+        "b": 1,
+        "mode": "invert"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.25-0",
+      "input": {
+        "a": 0.25,
+        "b": 0,
+        "mode": "union"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.25-0",
+      "input": {
+        "a": 0.25,
+        "b": 0,
+        "mode": "intersection"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.25-0",
+      "input": {
+        "a": 0.25,
+        "b": 0,
+        "mode": "subtract"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.25-0",
+      "input": {
+        "a": 0.25,
+        "b": 0,
+        "mode": "invert"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.25-0.25",
+      "input": {
+        "a": 0.25,
+        "b": 0.25,
+        "mode": "union"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.25-0.25",
+      "input": {
+        "a": 0.25,
+        "b": 0.25,
+        "mode": "intersection"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.25-0.25",
+      "input": {
+        "a": 0.25,
+        "b": 0.25,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.25-0.25",
+      "input": {
+        "a": 0.25,
+        "b": 0.25,
+        "mode": "invert"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.25-0.5",
+      "input": {
+        "a": 0.25,
+        "b": 0.5,
+        "mode": "union"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.25-0.5",
+      "input": {
+        "a": 0.25,
+        "b": 0.5,
+        "mode": "intersection"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.25-0.5",
+      "input": {
+        "a": 0.25,
+        "b": 0.5,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.25-0.5",
+      "input": {
+        "a": 0.25,
+        "b": 0.5,
+        "mode": "invert"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.25-0.75",
+      "input": {
+        "a": 0.25,
+        "b": 0.75,
+        "mode": "union"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.25-0.75",
+      "input": {
+        "a": 0.25,
+        "b": 0.75,
+        "mode": "intersection"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.25-0.75",
+      "input": {
+        "a": 0.25,
+        "b": 0.75,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.25-0.75",
+      "input": {
+        "a": 0.25,
+        "b": 0.75,
+        "mode": "invert"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.25-1",
+      "input": {
+        "a": 0.25,
+        "b": 1,
+        "mode": "union"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.25-1",
+      "input": {
+        "a": 0.25,
+        "b": 1,
+        "mode": "intersection"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.25-1",
+      "input": {
+        "a": 0.25,
+        "b": 1,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.25-1",
+      "input": {
+        "a": 0.25,
+        "b": 1,
+        "mode": "invert"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.5-0",
+      "input": {
+        "a": 0.5,
+        "b": 0,
+        "mode": "union"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.5-0",
+      "input": {
+        "a": 0.5,
+        "b": 0,
+        "mode": "intersection"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.5-0",
+      "input": {
+        "a": 0.5,
+        "b": 0,
+        "mode": "subtract"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.5-0",
+      "input": {
+        "a": 0.5,
+        "b": 0,
+        "mode": "invert"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.5-0.25",
+      "input": {
+        "a": 0.5,
+        "b": 0.25,
+        "mode": "union"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.5-0.25",
+      "input": {
+        "a": 0.5,
+        "b": 0.25,
+        "mode": "intersection"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.5-0.25",
+      "input": {
+        "a": 0.5,
+        "b": 0.25,
+        "mode": "subtract"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.5-0.25",
+      "input": {
+        "a": 0.5,
+        "b": 0.25,
+        "mode": "invert"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.5-0.5",
+      "input": {
+        "a": 0.5,
+        "b": 0.5,
+        "mode": "union"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.5-0.5",
+      "input": {
+        "a": 0.5,
+        "b": 0.5,
+        "mode": "intersection"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.5-0.5",
+      "input": {
+        "a": 0.5,
+        "b": 0.5,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.5-0.5",
+      "input": {
+        "a": 0.5,
+        "b": 0.5,
+        "mode": "invert"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.5-0.75",
+      "input": {
+        "a": 0.5,
+        "b": 0.75,
+        "mode": "union"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.5-0.75",
+      "input": {
+        "a": 0.5,
+        "b": 0.75,
+        "mode": "intersection"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.5-0.75",
+      "input": {
+        "a": 0.5,
+        "b": 0.75,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.5-0.75",
+      "input": {
+        "a": 0.5,
+        "b": 0.75,
+        "mode": "invert"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.5-1",
+      "input": {
+        "a": 0.5,
+        "b": 1,
+        "mode": "union"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.5-1",
+      "input": {
+        "a": 0.5,
+        "b": 1,
+        "mode": "intersection"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.5-1",
+      "input": {
+        "a": 0.5,
+        "b": 1,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.5-1",
+      "input": {
+        "a": 0.5,
+        "b": 1,
+        "mode": "invert"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.75-0",
+      "input": {
+        "a": 0.75,
+        "b": 0,
+        "mode": "union"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.75-0",
+      "input": {
+        "a": 0.75,
+        "b": 0,
+        "mode": "intersection"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.75-0",
+      "input": {
+        "a": 0.75,
+        "b": 0,
+        "mode": "subtract"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.75-0",
+      "input": {
+        "a": 0.75,
+        "b": 0,
+        "mode": "invert"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.75-0.25",
+      "input": {
+        "a": 0.75,
+        "b": 0.25,
+        "mode": "union"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.75-0.25",
+      "input": {
+        "a": 0.75,
+        "b": 0.25,
+        "mode": "intersection"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.75-0.25",
+      "input": {
+        "a": 0.75,
+        "b": 0.25,
+        "mode": "subtract"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.75-0.25",
+      "input": {
+        "a": 0.75,
+        "b": 0.25,
+        "mode": "invert"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.75-0.5",
+      "input": {
+        "a": 0.75,
+        "b": 0.5,
+        "mode": "union"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.75-0.5",
+      "input": {
+        "a": 0.75,
+        "b": 0.5,
+        "mode": "intersection"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.75-0.5",
+      "input": {
+        "a": 0.75,
+        "b": 0.5,
+        "mode": "subtract"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.75-0.5",
+      "input": {
+        "a": 0.75,
+        "b": 0.5,
+        "mode": "invert"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.75-0.75",
+      "input": {
+        "a": 0.75,
+        "b": 0.75,
+        "mode": "union"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.75-0.75",
+      "input": {
+        "a": 0.75,
+        "b": 0.75,
+        "mode": "intersection"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.75-0.75",
+      "input": {
+        "a": 0.75,
+        "b": 0.75,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.75-0.75",
+      "input": {
+        "a": 0.75,
+        "b": 0.75,
+        "mode": "invert"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-0.75-1",
+      "input": {
+        "a": 0.75,
+        "b": 1,
+        "mode": "union"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-0.75-1",
+      "input": {
+        "a": 0.75,
+        "b": 1,
+        "mode": "intersection"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-0.75-1",
+      "input": {
+        "a": 0.75,
+        "b": 1,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-0.75-1",
+      "input": {
+        "a": 0.75,
+        "b": 1,
+        "mode": "invert"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-1-0",
+      "input": {
+        "a": 1,
+        "b": 0,
+        "mode": "union"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-1-0",
+      "input": {
+        "a": 1,
+        "b": 0,
+        "mode": "intersection"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-1-0",
+      "input": {
+        "a": 1,
+        "b": 0,
+        "mode": "subtract"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-1-0",
+      "input": {
+        "a": 1,
+        "b": 0,
+        "mode": "invert"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-1-0.25",
+      "input": {
+        "a": 1,
+        "b": 0.25,
+        "mode": "union"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-1-0.25",
+      "input": {
+        "a": 1,
+        "b": 0.25,
+        "mode": "intersection"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-1-0.25",
+      "input": {
+        "a": 1,
+        "b": 0.25,
+        "mode": "subtract"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-1-0.25",
+      "input": {
+        "a": 1,
+        "b": 0.25,
+        "mode": "invert"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-1-0.5",
+      "input": {
+        "a": 1,
+        "b": 0.5,
+        "mode": "union"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-1-0.5",
+      "input": {
+        "a": 1,
+        "b": 0.5,
+        "mode": "intersection"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-1-0.5",
+      "input": {
+        "a": 1,
+        "b": 0.5,
+        "mode": "subtract"
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-1-0.5",
+      "input": {
+        "a": 1,
+        "b": 0.5,
+        "mode": "invert"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-1-0.75",
+      "input": {
+        "a": 1,
+        "b": 0.75,
+        "mode": "union"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-1-0.75",
+      "input": {
+        "a": 1,
+        "b": 0.75,
+        "mode": "intersection"
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-1-0.75",
+      "input": {
+        "a": 1,
+        "b": 0.75,
+        "mode": "subtract"
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-1-0.75",
+      "input": {
+        "a": 1,
+        "b": 0.75,
+        "mode": "invert"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-union-1-1",
+      "input": {
+        "a": 1,
+        "b": 1,
+        "mode": "union"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-intersection-1-1",
+      "input": {
+        "a": 1,
+        "b": 1,
+        "mode": "intersection"
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-subtract-1-1",
+      "input": {
+        "a": 1,
+        "b": 1,
+        "mode": "subtract"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-algebra",
+      "id": "selection-algebra-invert-1-1",
+      "input": {
+        "a": 1,
+        "b": 1,
+        "mode": "invert"
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0-0",
+      "input": {
+        "sourceAlpha": 0,
+        "selectionCoverage": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0-0.25",
+      "input": {
+        "sourceAlpha": 0,
+        "selectionCoverage": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0-0.5",
+      "input": {
+        "sourceAlpha": 0,
+        "selectionCoverage": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0-0.75",
+      "input": {
+        "sourceAlpha": 0,
+        "selectionCoverage": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0-1",
+      "input": {
+        "sourceAlpha": 0,
+        "selectionCoverage": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.25-0",
+      "input": {
+        "sourceAlpha": 0.25,
+        "selectionCoverage": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.25-0.25",
+      "input": {
+        "sourceAlpha": 0.25,
+        "selectionCoverage": 0.25
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.25-0.5",
+      "input": {
+        "sourceAlpha": 0.25,
+        "selectionCoverage": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.25-0.75",
+      "input": {
+        "sourceAlpha": 0.25,
+        "selectionCoverage": 0.75
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.25-1",
+      "input": {
+        "sourceAlpha": 0.25,
+        "selectionCoverage": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.5-0",
+      "input": {
+        "sourceAlpha": 0.5,
+        "selectionCoverage": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.5-0.25",
+      "input": {
+        "sourceAlpha": 0.5,
+        "selectionCoverage": 0.25
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.5-0.5",
+      "input": {
+        "sourceAlpha": 0.5,
+        "selectionCoverage": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.5-0.75",
+      "input": {
+        "sourceAlpha": 0.5,
+        "selectionCoverage": 0.75
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.5-1",
+      "input": {
+        "sourceAlpha": 0.5,
+        "selectionCoverage": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.75-0",
+      "input": {
+        "sourceAlpha": 0.75,
+        "selectionCoverage": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.75-0.25",
+      "input": {
+        "sourceAlpha": 0.75,
+        "selectionCoverage": 0.25
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.75-0.5",
+      "input": {
+        "sourceAlpha": 0.75,
+        "selectionCoverage": 0.5
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.75-0.75",
+      "input": {
+        "sourceAlpha": 0.75,
+        "selectionCoverage": 0.75
+      },
+      "expected": 0.5625
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-0.75-1",
+      "input": {
+        "sourceAlpha": 0.75,
+        "selectionCoverage": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-1-0",
+      "input": {
+        "sourceAlpha": 1,
+        "selectionCoverage": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-1-0.25",
+      "input": {
+        "sourceAlpha": 1,
+        "selectionCoverage": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-1-0.5",
+      "input": {
+        "sourceAlpha": 1,
+        "selectionCoverage": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-1-0.75",
+      "input": {
+        "sourceAlpha": 1,
+        "selectionCoverage": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "selection-alpha",
+      "id": "selection-alpha-1-1",
+      "input": {
+        "sourceAlpha": 1,
+        "selectionCoverage": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-0--2",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "delta": -2
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-0--1",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "delta": -1
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-0-0",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "delta": 0
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-0-1",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "delta": 1
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-0-2",
+      "input": {
+        "mask": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "delta": 2
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-1--2",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "delta": -2
+      },
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-1--1",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "delta": -1
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-1-0",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "delta": 0
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-1-1",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "delta": 1
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-1-2",
+      "input": {
+        "mask": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "delta": 2
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-2--2",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "delta": -2
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-2--1",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "delta": -1
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-2-0",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "delta": 0
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-2-1",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "delta": 1
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-2-2",
+      "input": {
+        "mask": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "delta": 2
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-3--2",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": -2
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-3--1",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": -1
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-3-0",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 0
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-3-1",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 1
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-3-2",
+      "input": {
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 2
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-4--2",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "delta": -2
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-4--1",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "delta": -1
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-4-0",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "delta": 0
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-4-1",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "delta": 1
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-4-2",
+      "input": {
+        "mask": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "delta": 2
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-5--2",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "delta": -2
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-5--1",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "delta": -1
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-5-0",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "delta": 0
+      },
+      "expected": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-5-1",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "delta": 1
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "selection-translate",
+      "id": "selection-translate-5-2",
+      "input": {
+        "mask": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "delta": 2
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    }
+  ]
+}
