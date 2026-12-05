@@ -1,0 +1,120 @@
+{
+  "note": "Creator-published CC0 asset packs. Original ZIP integrity checked; SHA256 recorded locally, not publisher checksum. Asset compatibility pending.",
+  "packs": [
+    {
+      "id": "poses01",
+      "file": "poses01.zip",
+      "sha256": "67b1d14923adda85f371f81e1c529fcd058f975d0bf93848838e1a3860705b7d",
+      "bytes": 1207533,
+      "counts": {
+        ".bvh": 18,
+        ".mhpose": 0,
+        ".json": 1,
+        ".target": 0,
+        ".mhmat": 0,
+        ".png": 0,
+        ".jpg": 0,
+        ".obj": 0,
+        ".bundle": 0,
+        ".kpp": 0
+      },
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/poses01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/poses01/poses01_cc0.zip",
+      "author": "MakeHuman Community",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "poses02",
+      "file": "poses02.zip",
+      "sha256": "2ed179f1837f4ec405074084b616d2678aec337d9538e26e5b5d1261c7fba163",
+      "bytes": 1571660,
+      "counts": {
+        ".bvh": 23,
+        ".mhpose": 0,
+        ".json": 1,
+        ".target": 0,
+        ".mhmat": 0,
+        ".png": 0,
+        ".jpg": 0,
+        ".obj": 0,
+        ".bundle": 0,
+        ".kpp": 0
+      },
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/poses02.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/poses02/poses02_cc0.zip",
+      "author": "MakeHuman Community",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "hands01",
+      "file": "hands01.zip",
+      "sha256": "b874210dc3a9a179b73a3dd04976bc27521f47f985d106ce46fb45a480ee1701",
+      "bytes": 176073,
+      "counts": {
+        ".bvh": 0,
+        ".mhpose": 0,
+        ".json": 1,
+        ".target": 4,
+        ".mhmat": 0,
+        ".png": 0,
+        ".jpg": 0,
+        ".obj": 0,
+        ".bundle": 0,
+        ".kpp": 0
+      },
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/hands01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/hands01/hands01_cc0.zip",
+      "author": "MakeHuman Community",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "system_hair_materials01",
+      "file": "system_hair_materials01.zip",
+      "sha256": "bfdbbf3407a7877e2ad5bee211310709b51cc6203e73c90bbb2adf71375848fe",
+      "bytes": 86848462,
+      "counts": {
+        ".bvh": 0,
+        ".mhpose": 0,
+        ".json": 1,
+        ".target": 0,
+        ".mhmat": 38,
+        ".png": 38,
+        ".jpg": 0,
+        ".obj": 0,
+        ".bundle": 0,
+        ".kpp": 0
+      },
+      "source": "https://static.makehumancommunity.org/assets/assetpacks/system_hair_materials01.html",
+      "download": "https://files.makehumancommunity.org/asset_packs/system_hair_materials01/system_hair_materials01_cc0.zip",
+      "author": "MakeHuman Community",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "juankprada-manga-v1",
+      "file": "juankprada-manga-v1.zip",
+      "sha256": "bb7a629ed3b4bd72eb3a225aaa02d0c10cbd9fc9e016a47c6ca4c8675321ef84",
+      "bytes": 10349713,
+      "counts": {
+        ".bvh": 0,
+        ".mhpose": 0,
+        ".json": 0,
+        ".target": 0,
+        ".mhmat": 0,
+        ".png": 3,
+        ".jpg": 4,
+        ".obj": 0,
+        ".bundle": 1,
+        ".kpp": 12
+      },
+      "source": "https://juankprada.net/blog/2026/10/28/manga-brush-bundle/",
+      "download": "https://gitlab.com/juankprada/manga-brush-bundle/-/archive/v1.0/manga-brush-bundle-v1.0.zip",
+      "author": "Juan Camilo Prada",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    }
+  ]
+}

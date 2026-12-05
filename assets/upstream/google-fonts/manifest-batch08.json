@@ -1,0 +1,66 @@
+{
+  "commit": "4662aa00aa3cbe69de11428b65ead922c2ab9683",
+  "note": "Original unmodified fonts; each family retains its Apache 2.0 license. No previews or unrelated source code.",
+  "families": [
+    {
+      "family": "permanentmarker",
+      "license": "Apache-2.0",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/apache/permanentmarker",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "gitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "path": "PermanentMarker-Regular.ttf",
+          "bytes": 74632,
+          "sha256": "28f82c8a7943cb8e9d599f8554da1d4fc75dbcf69b9885ad6c0611d20c6946c5",
+          "gitBlobSha": "3218fc5b3d395c3a3fc207fdf17a27bb32af3242"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "luckiestguy",
+      "license": "Apache-2.0",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/apache/luckiestguy",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "gitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "path": "LuckiestGuy-Regular.ttf",
+          "bytes": 73320,
+          "sha256": "cfbdd68a039f92df51cf3721506af6242e64594c6325fe0bedbeff3fe385d980",
+          "gitBlobSha": "5ca663c2f05761356ca4427c084e4443a157f834"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "family": "chewy",
+      "license": "Apache-2.0",
+      "source": "https://github.com/google/fonts/tree/4662aa00aa3cbe69de11428b65ead922c2ab9683/apache/chewy",
+      "files": [
+        {
+          "path": "Chewy-Regular.ttf",
+          "bytes": 41248,
+          "sha256": "7cf75ea288f82fd20badea8ab4da7a656a96a7277c170811e813b3d3d6294147",
+          "gitBlobSha": "609eeb393c167df58d434d3d007364944a727894"
+        },
+        {
+          "path": "LICENSE.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "gitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      ],
+      "status": "downloaded"
+    }
+  ]
+}

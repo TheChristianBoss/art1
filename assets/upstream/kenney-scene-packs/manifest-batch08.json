@@ -1,0 +1,90 @@
+{
+  "note": "Licenses from creator upload pages. Original archives with locally recorded checksums; file counts include alternate model formats, not unique models. See source pages for creator attribution.",
+  "packs": [
+    {
+      "author": "Kenney",
+      "source": "https://opengameart.org/content/furniture-kit",
+      "download": "https://opengameart.org/sites/default/files/kenney_furniturePack.zip",
+      "file": "kenney_furniturePack.zip",
+      "license": "CC0-1.0",
+      "sha256": "68afa4e6dc8a53942379fb47f1e84ec735d46b77bb1c1ceb968e245693dde067",
+      "bytes": 5580414,
+      "counts": {
+        ".png": 604,
+        ".gltf": 0,
+        ".glb": 0,
+        ".fbx": 120,
+        ".obj": 120
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "Kenney",
+      "source": "https://opengameart.org/content/nature-kit",
+      "download": "https://opengameart.org/sites/default/files/Nature%20Kit%20%282.1%29.zip",
+      "file": "Nature Kit (2.1).zip",
+      "license": "CC0-1.0",
+      "sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+      "bytes": 10537521,
+      "counts": {
+        ".png": 1640,
+        ".gltf": 0,
+        ".glb": 329,
+        ".fbx": 329,
+        ".obj": 329
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "Kenney",
+      "source": "https://opengameart.org/content/city-kit-commercial",
+      "download": "https://opengameart.org/sites/default/files/kenney_city-kit-commercial_2.1.zip",
+      "file": "kenney_city-kit-commercial_2.1.zip",
+      "license": "CC0-1.0",
+      "sha256": "f8b09b081c2bb88bcc126e2dec1cb40fd0dad7e7e591b6c26aaefe96fb35276b",
+      "bytes": 4096974,
+      "counts": {
+        ".png": 50,
+        ".gltf": 0,
+        ".glb": 41,
+        ".fbx": 41,
+        ".obj": 41
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "Kenney",
+      "source": "https://opengameart.org/content/city-kit-suburban",
+      "download": "https://opengameart.org/sites/default/files/kenney_city-kit-suburban_2.0.zip",
+      "file": "kenney_city-kit-suburban_2.0.zip",
+      "license": "CC0-1.0",
+      "sha256": "5869c35cf30b1c87bdb2d197b6d325eebadd2ef08ea27f04797e8e08d77a9a39",
+      "bytes": 3038740,
+      "counts": {
+        ".png": 51,
+        ".gltf": 0,
+        ".glb": 40,
+        ".fbx": 40,
+        ".obj": 40
+      },
+      "status": "downloaded"
+    },
+    {
+      "author": "Kenney",
+      "source": "https://opengameart.org/content/city-kit-roads",
+      "download": "https://opengameart.org/sites/default/files/kenney_city-kit-roads_2.2.zip",
+      "file": "kenney_city-kit-roads_2.2.zip",
+      "license": "CC0-1.0",
+      "sha256": "374a4552115cbd11b4ec5c930ee31a533562dc78a09af249a655d03f7ea3b959",
+      "bytes": 2852289,
+      "counts": {
+        ".png": 102,
+        ".gltf": 0,
+        ".glb": 95,
+        ".fbx": 95,
+        ".obj": 95
+      },
+      "status": "downloaded"
+    }
+  ]
+}
