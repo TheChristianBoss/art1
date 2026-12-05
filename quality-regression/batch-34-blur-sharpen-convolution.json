@@ -1,0 +1,7450 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results.",
+  "interpretation": {
+    "gaussian": "Normalized truncated one-dimensional Gaussian radius 3, explicit boundary extension; not full 2D blur.",
+    "motion": "Centered one-dimensional uniform box kernel, horizontal reference only.",
+    "sharpen": "Unsharp mask using binomial [1,2,1]/4 blur, clamped output and border.",
+    "kernel-2d": "Centered 3x3 cross-correlation (kernel not reversed), scalar signed unquantized output; Sobel X and Laplacian are edge-response references, not edge-preserving filters.",
+    "filter-alpha": "Normalized two-sample premultiplied RGBA weighted average, canonical zero RGB when alpha zero; fixed working color space."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "gaussian": 54,
+    "motion": 54,
+    "sharpen": 30,
+    "kernel-2d": 36,
+    "filter-alpha": 75
+  },
+  "cases": [
+    {
+      "category": "gaussian",
+      "id": "gaussian-0-0.5-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.00026386507641543394,
+        0.10645076942314688,
+        0.7865707070419637,
+        0.10645076942314688,
+        0.00026386507641543394
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-0-0.5-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.00026386507641543394,
+        0.10645076942314688,
+        0.7865707070419637,
+        0.10645076942314688,
+        0.00026386507641543394
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-0-0.5-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.00026387705587136996,
+        0.10645076942314688,
+        0.7865707070419637,
+        0.10645076942314688,
+        0.00026387705587136996
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-0-1-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.054005582622414484,
+        0.2420362293761143,
+        0.3990502796524549,
+        0.2420362293761143,
+        0.054005582622414484
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-0-1-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.054005582622414484,
+        0.2420362293761143,
+        0.3990502796524549,
+        0.2420362293761143,
+        0.054005582622414484
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-0-1-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.05843863079765823,
+        0.2420362293761143,
+        0.3990502796524549,
+        0.2420362293761143,
+        0.05843863079765823
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-0-2-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.131074878967366,
+        0.19071282356963737,
+        0.21610594100794114,
+        0.19071282356963737,
+        0.131074878967366
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-0-2-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.131074878967366,
+        0.19071282356963737,
+        0.21610594100794114,
+        0.19071282356963737,
+        0.131074878967366
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-0-2-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.20123420592639205,
+        0.19071282356963737,
+        0.21610594100794114,
+        0.19071282356963737,
+        0.20123420592639205
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-1-0.5-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        1.19794559360334e-8,
+        0.00026387705587136996,
+        0.10671463449956231,
+        0.8930214764651107,
+        0.8930214764651107
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-1-0.5-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1.19794559360334e-8,
+        0.00026387705587136996,
+        0.10671464647901825,
+        0.8932853535209819,
+        0.999736122944129
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-1-0.5-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.10671464647901825,
+        0.0005277541117427399,
+        0.10671464647901825,
+        0.8930214764651107,
+        0.8930214764651107
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-1-1-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.004433048175243745,
+        0.05843863079765823,
+        0.2960418119985288,
+        0.6410865090285691,
+        0.6410865090285691
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-1-1-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.004433048175243745,
+        0.05843863079765823,
+        0.3004748601737725,
+        0.6995251398262273,
+        0.9415613692023418
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-1-1-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.3004748601737725,
+        0.11687726159531646,
+        0.3004748601737725,
+        0.6410865090285691,
+        0.6410865090285691
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-1-2-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.07015932695902607,
+        0.20123420592639205,
+        0.32178770253700334,
+        0.40681876457757854,
+        0.40681876457757854
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-1-2-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.07015932695902607,
+        0.20123420592639205,
+        0.39194702949602944,
+        0.6080529705039706,
+        0.798765794073608
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-1-2-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.39194702949602944,
+        0.4024684118527841,
+        0.39194702949602944,
+        0.40681876457757854,
+        0.40681876457757854
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-2-0.5-zero",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.8932853535209819,
+        0.999736122944129,
+        0.9999999760410884,
+        0.9997361229441287,
+        0.8932853535209819
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-2-0.5-clamp",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-2-0.5-wrap",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-2-1-zero",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.6995251398262273,
+        0.9415613692023418,
+        0.9911339036495126,
+        0.9415613692023418,
+        0.6995251398262273
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-2-1-clamp",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-2-1-wrap",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-2-2-zero",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.6080529705039706,
+        0.798765794073608,
+        0.8596813460819479,
+        0.798765794073608,
+        0.6080529705039706
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-2-2-clamp",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-2-2-wrap",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-3-0.5-zero",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.026744633878586388,
+        0.2500659722588318,
+        0.4999999880205442,
+        0.749670150685297,
+        0.8665407196423955
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-3-0.5-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.026744633878586388,
+        0.2500659722588318,
+        0.5000000000000001,
+        0.7499340277411684,
+        0.9732553661214136
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-3-0.5-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.1333933080987728,
+        0.25032984631983923,
+        0.5000000000000001,
+        0.749670153680161,
+        0.8666066919012275
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-3-1-zero",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.09083663478666863,
+        0.26571791974322545,
+        0.4955669518247562,
+        0.6758434494591162,
+        0.6086885050395587
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-3-1-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.09083663478666863,
+        0.26571791974322545,
+        0.4999999999999999,
+        0.7342820802567745,
+        0.9091633652133314
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-3-1-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.37559357521721565,
+        0.32304828849707273,
+        0.4999999999999999,
+        0.6769517115029272,
+        0.6244064247827842
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-3-2-zero",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.1658351405953619,
+        0.3178483832213545,
+        0.42984067304097395,
+        0.4809174108522535,
+        0.44221782990860875
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-3-2-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.1658351405953619,
+        0.3178483832213545,
+        0.5,
+        0.6821516167786454,
+        0.8341648594046381
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-3-2-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.4899337868700368,
+        0.5015427574079901,
+        0.5,
+        0.49845724259201,
+        0.5100662131299633
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-4-0.5-zero",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.786834572118379,
+        0.21290155082574966,
+        0.7870984371947944,
+        0.21290155082574966,
+        0.786834572118379
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-4-0.5-clamp",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.8935492185973973,
+        0.21316542788162102,
+        0.7870984611537064,
+        0.21316542788162102,
+        0.8935492185973973
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-4-0.5-wrap",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.8932853535209819,
+        0.2131654159021651,
+        0.7870984611537064,
+        0.2131654159021651,
+        0.8932853535209819
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-4-1-zero",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.4530558622748694,
+        0.48850550692747235,
+        0.5070614448972839,
+        0.48850550692747235,
+        0.4530558622748694
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-4-1-clamp",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.7535307224486418,
+        0.5469441377251306,
+        0.5159275412477714,
+        0.5469441377251306,
+        0.7535307224486418
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-4-1-wrap",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.6995251398262273,
+        0.5425110895498869,
+        0.5159275412477714,
+        0.5425110895498869,
+        0.6995251398262274
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-4-2-zero",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.34718081997530714,
+        0.4515849740983008,
+        0.4782556989426731,
+        0.4515849740983008,
+        0.34718081997530714
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-4-2-clamp",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.7391278494713366,
+        0.652819180024693,
+        0.6185743528607253,
+        0.652819180024693,
+        0.7391278494713366
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-4-2-wrap",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.6080529705039704,
+        0.5826598530656668,
+        0.6185743528607253,
+        0.5826598530656668,
+        0.6080529705039706
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-5-0.5-zero",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.23185607729374746,
+        0.5827722091168749,
+        0.24913662082708066,
+        0.7613237289987228,
+        0.41046037019087833
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-5-0.5-clamp",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.2531990065895511,
+        0.5828249845280492,
+        0.24913662801475422,
+        0.7614292798210713,
+        0.4531462287824857
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-5-0.5-wrap",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "sigma": 0.5,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.27467386482972567,
+        0.5828777659289515,
+        0.24913662801475422,
+        0.7613765103996251,
+        0.4319352308269441
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-5-1-zero",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.2586257181137318,
+        0.40232430819982323,
+        0.4595663445404771,
+        0.5188538838460054,
+        0.3859564102843969
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-5-1-clamp",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.3187206901484863,
+        0.4140120343593548,
+        0.4622261734456233,
+        0.5422293361650687,
+        0.5061463543539059
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-5-1-wrap",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "sigma": 1,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.4044885390418749,
+        0.4279162846065084,
+        0.4622261734456234,
+        0.532758134093159,
+        0.4726108688128343
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-5-2-zero",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.25297104686019445,
+        0.35451912763068977,
+        0.4053960391926335,
+        0.3956360393609271,
+        0.32030293438390495
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-5-2-clamp",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.3313604527594003,
+        0.39476596881596826,
+        0.4474916353680492,
+        0.4761297217314839,
+        0.47708174618231663
+      ]
+    },
+    {
+      "category": "gaussian",
+      "id": "gaussian-5-2-wrap",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "sigma": 2,
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.4542395000545814,
+        0.47009247348075966,
+        0.4474916353680491,
+        0.4709625440257185,
+        0.45721384707089124
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-0-1-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 1,
+        "boundary": "zero"
+      },
+      "expected": [
+        0,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333,
+        0
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-0-1-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333,
+        0
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-0-1-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 1,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333,
+        0
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-0-2-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 2,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-0-2-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-0-2-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 2,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-0-3-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-0-3-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-0-3-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.2857142857142857,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.2857142857142857
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-1-1-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "radius": 1,
+        "boundary": "zero"
+      },
+      "expected": [
+        0,
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.6666666666666666
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-1-1-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "radius": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        1
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-1-1-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "radius": 1,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.3333333333333333,
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.6666666666666666
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-1-2-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "radius": 2,
+        "boundary": "zero"
+      },
+      "expected": [
+        0,
+        0.2,
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-1-2-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "radius": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-1-2-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "radius": 2,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-1-3-zero",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.14285714285714285,
+        0.2857142857142857,
+        0.2857142857142857,
+        0.2857142857142857,
+        0.2857142857142857
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-1-3-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.14285714285714285,
+        0.2857142857142857,
+        0.42857142857142855,
+        0.5714285714285714,
+        0.7142857142857143
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-1-3-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.42857142857142855,
+        0.5714285714285714,
+        0.42857142857142855,
+        0.2857142857142857,
+        0.2857142857142857
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-2-1-zero",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 1,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.6666666666666666,
+        1,
+        1,
+        1,
+        0.6666666666666666
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-2-1-clamp",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-2-1-wrap",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 1,
+        "boundary": "wrap"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-2-2-zero",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 2,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.6,
+        0.8,
+        1,
+        0.8,
+        0.6
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-2-2-clamp",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-2-2-wrap",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 2,
+        "boundary": "wrap"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-2-3-zero",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.5714285714285714,
+        0.7142857142857143,
+        0.7142857142857143,
+        0.7142857142857143,
+        0.5714285714285714
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-2-3-clamp",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-2-3-wrap",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-3-1-zero",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "radius": 1,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.08333333333333333,
+        0.25,
+        0.5,
+        0.75,
+        0.5833333333333334
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-3-1-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "radius": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.08333333333333333,
+        0.25,
+        0.5,
+        0.75,
+        0.9166666666666666
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-3-1-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "radius": 1,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.4166666666666667,
+        0.25,
+        0.5,
+        0.75,
+        0.5833333333333334
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-3-2-zero",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "radius": 2,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.15,
+        0.3,
+        0.5,
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-3-2-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "radius": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.15,
+        0.3,
+        0.5,
+        0.7,
+        0.85
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-3-2-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "radius": 2,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-3-3-zero",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.21428571428571427,
+        0.35714285714285715,
+        0.35714285714285715,
+        0.35714285714285715,
+        0.35714285714285715
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-3-3-clamp",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.21428571428571427,
+        0.35714285714285715,
+        0.5,
+        0.6428571428571429,
+        0.7857142857142857
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-3-3-wrap",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.5357142857142857,
+        0.6071428571428571,
+        0.5,
+        0.39285714285714285,
+        0.4642857142857143
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-4-1-zero",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 1,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.3333333333333333,
+        0.6666666666666666,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.3333333333333333
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-4-1-clamp",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.6666666666666666,
+        0.6666666666666666,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.6666666666666666
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-4-1-wrap",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 1,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.6666666666666666,
+        0.6666666666666666,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.6666666666666666
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-4-2-zero",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 2,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.6,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-4-2-clamp",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.8,
+        0.6,
+        0.6,
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-4-2-wrap",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 2,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-4-3-zero",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.2857142857142857,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.2857142857142857
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-4-3-clamp",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.7142857142857143,
+        0.7142857142857143,
+        0.7142857142857143,
+        0.7142857142857143,
+        0.7142857142857143
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-4-3-wrap",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.7142857142857143,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-5-1-zero",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "radius": 1,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.3,
+        0.3333333333333333,
+        0.5666666666666667,
+        0.4666666666666666,
+        0.43333333333333335
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-5-1-clamp",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "radius": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.3666666666666667,
+        0.3333333333333333,
+        0.5666666666666667,
+        0.4666666666666666,
+        0.5666666666666668
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-5-1-wrap",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "radius": 1,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.43333333333333335,
+        0.3333333333333333,
+        0.5666666666666667,
+        0.4666666666666666,
+        0.5
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-5-2-zero",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "radius": 2,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.19999999999999998,
+        0.38,
+        0.45999999999999996,
+        0.42000000000000004,
+        0.27999999999999997
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-5-2-clamp",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "radius": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.28,
+        0.42000000000000004,
+        0.45999999999999996,
+        0.5,
+        0.43999999999999995
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-5-2-wrap",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "radius": 2,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.4600000000000001,
+        0.4600000000000001,
+        0.45999999999999996,
+        0.4600000000000001,
+        0.45999999999999996
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-5-3-zero",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "radius": 3,
+        "boundary": "zero"
+      },
+      "expected": [
+        0.2714285714285714,
+        0.32857142857142857,
+        0.32857142857142857,
+        0.32857142857142857,
+        0.3
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-5-3-clamp",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "radius": 3,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.35714285714285715,
+        0.38571428571428573,
+        0.41428571428571426,
+        0.4428571428571428,
+        0.4714285714285714
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "motion-5-3-wrap",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "radius": 3,
+        "boundary": "wrap"
+      },
+      "expected": [
+        0.4714285714285714,
+        0.5142857142857143,
+        0.4142857142857143,
+        0.4571428571428572,
+        0.4428571428571429
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-0-0",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "amount": 0,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-0-0.25",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "amount": 0.25,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-0-0.5",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "amount": 0.5,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-0-1",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "amount": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-0-2",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "amount": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-1-0",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "amount": 0,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-1-0.25",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "amount": 0.25,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-1-0.5",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "amount": 0.5,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-1-1",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "amount": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-1-2",
+      "input": {
+        "pixels": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "amount": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-2-0",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "amount": 0,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-2-0.25",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "amount": 0.25,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-2-0.5",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "amount": 0.5,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-2-1",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "amount": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-2-2",
+      "input": {
+        "pixels": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "amount": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-3-0",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "amount": 0,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-3-0.25",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "amount": 0.25,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-3-0.5",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "amount": 0.5,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-3-1",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "amount": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-3-2",
+      "input": {
+        "pixels": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "amount": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-4-0",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "amount": 0,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-4-0.25",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "amount": 0.25,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-4-0.5",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "amount": 0.5,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-4-1",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "amount": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-4-2",
+      "input": {
+        "pixels": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "amount": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-5-0",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "amount": 0,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.2,
+        0.7,
+        0.1,
+        0.9,
+        0.4
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-5-0.25",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "amount": 0.25,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.16875,
+        0.7687499999999999,
+        0.012500000000000011,
+        0.98125,
+        0.36875
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-5-0.5",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "amount": 0.5,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.1375,
+        0.8374999999999999,
+        0,
+        1,
+        0.3375
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-5-1",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "amount": 1,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0.07500000000000001,
+        0.9749999999999999,
+        0,
+        1,
+        0.275
+      ]
+    },
+    {
+      "category": "sharpen",
+      "id": "sharpen-5-2",
+      "input": {
+        "pixels": [
+          0.2,
+          0.7,
+          0.1,
+          0.9,
+          0.4
+        ],
+        "amount": 2,
+        "boundary": "clamp"
+      },
+      "expected": [
+        0,
+        1,
+        0,
+        1,
+        0.15000000000000002
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-0-box-zero",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-0-box-clamp",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-0-box-wrap",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-0-sobelX-zero",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-0-sobelX-clamp",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-0-sobelX-wrap",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-0-laplacian-zero",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          -4,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-0-laplacian-clamp",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          -4,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-0-laplacian-wrap",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          -4,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-1-box-zero",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          0,
+          0.2222222222222222,
+          0.2222222222222222
+        ],
+        [
+          0,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        [
+          0,
+          0.2222222222222222,
+          0.2222222222222222
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-1-box-clamp",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          0,
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        [
+          0,
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        [
+          0,
+          0.3333333333333333,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-1-box-wrap",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-1-sobelX-zero",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-1-sobelX-clamp",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-1-sobelX-wrap",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          -4,
+          4,
+          0
+        ],
+        [
+          -4,
+          4,
+          0
+        ],
+        [
+          -4,
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-1-laplacian-zero",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          0,
+          1,
+          -3
+        ],
+        [
+          0,
+          1,
+          -2
+        ],
+        [
+          0,
+          1,
+          -3
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-1-laplacian-clamp",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-1-laplacian-wrap",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          1,
+          1,
+          -2
+        ],
+        [
+          1,
+          1,
+          -2
+        ],
+        [
+          1,
+          1,
+          -2
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-2-box-zero",
+      "input": {
+        "pixels": [
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          0.2222222222222222,
+          0.3333333333333333,
+          0.2222222222222222
+        ],
+        [
+          0.3333333333333333,
+          0.5,
+          0.3333333333333333
+        ],
+        [
+          0.2222222222222222,
+          0.3333333333333333,
+          0.2222222222222222
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-2-box-clamp",
+      "input": {
+        "pixels": [
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-2-box-wrap",
+      "input": {
+        "pixels": [
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-2-sobelX-zero",
+      "input": {
+        "pixels": [
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          1.5,
+          0,
+          -1.5
+        ],
+        [
+          2,
+          0,
+          -2
+        ],
+        [
+          1.5,
+          0,
+          -1.5
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-2-sobelX-clamp",
+      "input": {
+        "pixels": [
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-2-sobelX-wrap",
+      "input": {
+        "pixels": [
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-2-laplacian-zero",
+      "input": {
+        "pixels": [
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          -1,
+          -0.5,
+          -1
+        ],
+        [
+          -0.5,
+          0,
+          -0.5
+        ],
+        [
+          -1,
+          -0.5,
+          -1
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-2-laplacian-clamp",
+      "input": {
+        "pixels": [
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-2-laplacian-wrap",
+      "input": {
+        "pixels": [
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-3-box-zero",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          0.1111111111111111,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        [
+          0.16666666666666666,
+          0.5,
+          0.5
+        ],
+        [
+          0.1111111111111111,
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-3-box-clamp",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          0.16666666666666666,
+          0.5,
+          0.8333333333333334
+        ],
+        [
+          0.16666666666666666,
+          0.5,
+          0.8333333333333334
+        ],
+        [
+          0.16666666666666666,
+          0.5,
+          0.8333333333333334
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-3-box-wrap",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          [
+            0.1111111111111111,
+            0.1111111111111111,
+            0.1111111111111111
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          0.5,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-3-sobelX-zero",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          1.5,
+          3,
+          -1.5
+        ],
+        [
+          2,
+          4,
+          -2
+        ],
+        [
+          1.5,
+          3,
+          -1.5
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-3-sobelX-clamp",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-3-sobelX-wrap",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          -2,
+          4,
+          -2
+        ],
+        [
+          -2,
+          4,
+          -2
+        ],
+        [
+          -2,
+          4,
+          -2
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-3-laplacian-zero",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "zero"
+      },
+      "expected": [
+        [
+          0.5,
+          -0.5,
+          -2.5
+        ],
+        [
+          0.5,
+          0,
+          -1.5
+        ],
+        [
+          0.5,
+          -0.5,
+          -2.5
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-3-laplacian-clamp",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "clamp"
+      },
+      "expected": [
+        [
+          0.5,
+          0,
+          -0.5
+        ],
+        [
+          0.5,
+          0,
+          -0.5
+        ],
+        [
+          0.5,
+          0,
+          -0.5
+        ]
+      ]
+    },
+    {
+      "category": "kernel-2d",
+      "id": "kernel-2d-3-laplacian-wrap",
+      "input": {
+        "pixels": [
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5,
+            1
+          ]
+        ],
+        "kernel": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -4,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "boundary": "wrap"
+      },
+      "expected": [
+        [
+          1.5,
+          0,
+          -1.5
+        ],
+        [
+          1.5,
+          0,
+          -1.5
+        ],
+        [
+          1.5,
+          0,
+          -1.5
+        ]
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0.25-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.0625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0.25-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.125
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0.25-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.1875
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0.5-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.125
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0.5-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.25
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0.5-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0.75-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.1875
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0.75-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-0.75-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.5625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-1-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.25
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-1-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0-1-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1,
+        0.75
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.1875
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.125
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.0625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0.25-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.75,
+        0,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0.25-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.5,
+        0,
+        0.5,
+        0.25
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0.25-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.25,
+        0,
+        0.75,
+        0.25
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0.5-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.6,
+        0,
+        0.4,
+        0.3125
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0.5-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.3333333333333333,
+        0,
+        0.6666666666666666,
+        0.375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0.5-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.14285714285714285,
+        0,
+        0.8571428571428571,
+        0.4375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0.75-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.5,
+        0,
+        0.5,
+        0.375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0.75-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.25,
+        0,
+        0.75,
+        0.5
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-0.75-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.1,
+        0,
+        0.9,
+        0.625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-1-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.42857142857142855,
+        0,
+        0.5714285714285714,
+        0.4375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-1-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.2,
+        0,
+        0.8,
+        0.625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.25-1-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.25
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.07692307692307693,
+        0,
+        0.9230769230769231,
+        0.8125
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.25
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.125
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0.25-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.8571428571428571,
+        0,
+        0.14285714285714285,
+        0.4375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0.25-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.6666666666666666,
+        0,
+        0.3333333333333333,
+        0.375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0.25-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.4,
+        0,
+        0.6,
+        0.3125
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0.5-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.75,
+        0,
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0.5-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0.5-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.25,
+        0,
+        0.75,
+        0.5
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0.75-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.6666666666666666,
+        0,
+        0.3333333333333333,
+        0.5625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0.75-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.4,
+        0,
+        0.6,
+        0.625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-0.75-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.18181818181818182,
+        0,
+        0.8181818181818182,
+        0.6875
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-1-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.6,
+        0,
+        0.4,
+        0.625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-1-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.3333333333333333,
+        0,
+        0.6666666666666666,
+        0.75
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.5-1-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.5
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.14285714285714285,
+        0,
+        0.8571428571428571,
+        0.875
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.5625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.1875
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0.25-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.9,
+        0,
+        0.1,
+        0.625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0.25-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.75,
+        0,
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0.25-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.5,
+        0,
+        0.5,
+        0.375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0.5-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.8181818181818182,
+        0,
+        0.18181818181818182,
+        0.6875
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0.5-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.6,
+        0,
+        0.4,
+        0.625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0.5-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.3333333333333333,
+        0,
+        0.6666666666666666,
+        0.5625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0.75-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.75,
+        0,
+        0.25,
+        0.75
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0.75-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.5,
+        0,
+        0.5,
+        0.75
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-0.75-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.25,
+        0,
+        0.75,
+        0.75
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-1-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.6923076923076923,
+        0,
+        0.3076923076923077,
+        0.8125
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-1-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.42857142857142855,
+        0,
+        0.5714285714285714,
+        0.875
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-0.75-1-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            0.75
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.2,
+        0,
+        0.8,
+        0.9375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.75
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0,
+        0.25
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0.25-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.9230769230769231,
+        0,
+        0.07692307692307693,
+        0.8125
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0.25-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.8,
+        0,
+        0.2,
+        0.625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0.25-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.25
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.5714285714285714,
+        0,
+        0.42857142857142855,
+        0.4375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0.5-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.8571428571428571,
+        0,
+        0.14285714285714285,
+        0.875
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0.5-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.6666666666666666,
+        0,
+        0.3333333333333333,
+        0.75
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0.5-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.5
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.4,
+        0,
+        0.6,
+        0.625
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0.75-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.8,
+        0,
+        0.2,
+        0.9375
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0.75-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.5714285714285714,
+        0,
+        0.42857142857142855,
+        0.875
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-0.75-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0.75
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.3076923076923077,
+        0,
+        0.6923076923076923,
+        0.8125
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-1-0.25",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.75,
+          0.25
+        ]
+      },
+      "expected": [
+        0.75,
+        0,
+        0.25,
+        1
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-1-0.5",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.5,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "filter-alpha",
+      "id": "filter-alpha-1-1-0.75",
+      "input": {
+        "pixels": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "weights": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": [
+        0.25,
+        0,
+        0.75,
+        1
+      ]
+    }
+  ]
+}
