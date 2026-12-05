@@ -1,0 +1,6 @@
+tag Profession
+tag Conductor
+name train_depature
+description pose to signal the departure of a train
+author punkduck
+license CC0
