@@ -1,0 +1,283 @@
+{
+  "source": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+  "commit": "e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea",
+  "note": "Individual upstream README legal notices preserved. Original files verified against pinned Git blob hashes. GLB chosen where available; otherwise complete glTF dependencies. These are regression fixtures, not production-ready art or evidence of application conformance.",
+  "assets": [
+    {
+      "id": "AnimatedTriangle",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "Models/AnimatedTriangle/README.md",
+          "bytes": 1076,
+          "gitBlobSha": "91987a89cca1d57f2cd48344e8769754ed9f4b65",
+          "sha256": "aaaa4d910eeaad7b42c2c3b0b9e1f821db775f8a9847542c3bd178c242b5c9e8"
+        },
+        {
+          "path": "Models/AnimatedTriangle/glTF/AnimatedTriangle.gltf",
+          "bytes": 1971,
+          "gitBlobSha": "b7b1e25658304052bfad8e383dd1a09eff4544a4",
+          "sha256": "d326af21f8d2ae6b3853f1f3e4e0d673053b1c5938659dfefe5d28c7a9f42f76"
+        },
+        {
+          "path": "Models/AnimatedTriangle/glTF/AnimatedTriangle_animation.bin",
+          "bytes": 100,
+          "gitBlobSha": "fa20e9fd8f79deb1222a382180345d9131847a93",
+          "sha256": "ec3bdaac71a222034affffef8a9ec531563bc02a3720e513cd8bf852e270f99b"
+        },
+        {
+          "path": "Models/AnimatedTriangle/glTF/AnimatedTriangle_geometry.bin",
+          "bytes": 44,
+          "gitBlobSha": "d642500b9bf7c2f30d58d48514abd23345dcd9cd",
+          "sha256": "898ed7f560dca9907a80c98be57fbbc0f3a092d2e3683b964ffcfa75c549ac62"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/AnimatedTriangle"
+    },
+    {
+      "id": "InterpolationTest",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "Models/InterpolationTest/README.md",
+          "bytes": 1014,
+          "gitBlobSha": "d186e56c9478d3f41a1e4174c016c136991dc484",
+          "sha256": "f36e31abc6048c6f03fcc3f940e37c65609c632bddb89c673505ccff70f30edf"
+        },
+        {
+          "path": "Models/InterpolationTest/glTF-Binary/InterpolationTest.glb",
+          "bytes": 7952,
+          "gitBlobSha": "4200fccc95261f36bf8af58e99f3180968333714",
+          "sha256": "a86eb331b4a083715e75fe19a1f747eac5692d5b9ff120f1eaa457c23ba72bca"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/InterpolationTest"
+    },
+    {
+      "id": "SimpleSkin",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "Models/SimpleSkin/README.md",
+          "bytes": 1314,
+          "gitBlobSha": "b99058b30b05cb269c00a72099c74fb1472ce330",
+          "sha256": "6545a0f376b1418c1b2fb3a54706c828c60239a6d9483e03276dca24ebdcc996"
+        },
+        {
+          "path": "Models/SimpleSkin/glTF/SimpleSkin.gltf",
+          "bytes": 2386,
+          "gitBlobSha": "1d586df94521220f0e63d108ea5bb8d8eb3bfd5d",
+          "sha256": "8d92e9888340eb98e82a65a1f8b037d9a1d9f09e5fd0b6ba6d40fd93700b3239"
+        },
+        {
+          "path": "Models/SimpleSkin/glTF/SimpleSkin_animation.bin",
+          "bytes": 240,
+          "gitBlobSha": "ff550c6f76dc67961d2080d360a79cde6937c52a",
+          "sha256": "ff21b1bc3d0abbe53f7665060ec6c22d873b6e85a7669171a2b6b8ae01c39347"
+        },
+        {
+          "path": "Models/SimpleSkin/glTF/SimpleSkin_geometry.bin",
+          "bytes": 168,
+          "gitBlobSha": "15375c4a2f1d4aee53d1517fc644669c5e1d29ed",
+          "sha256": "35f0ca6bc07976c0aadc163d4737758989cfcc9870a99800004c4478fe698b63"
+        },
+        {
+          "path": "Models/SimpleSkin/glTF/SimpleSkin_inverseBindMatrices.bin",
+          "bytes": 128,
+          "gitBlobSha": "5af0b5ecbf8eaa6aa5759d4866bfd33b14f30c07",
+          "sha256": "5844ab221cd2ad367420a248f6387b46e5f8498604427730a37ee96b4d4ec599"
+        },
+        {
+          "path": "Models/SimpleSkin/glTF/SimpleSkin_skinningData.bin",
+          "bytes": 320,
+          "gitBlobSha": "fd0c16505314f10b917a25a5e52e3c42722153d0",
+          "sha256": "413bc8a8c0da673df767874e6f05f0b00c9261756a08586b9d555bd5535414b5"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/SimpleSkin"
+    },
+    {
+      "id": "SimpleMorph",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "Models/SimpleMorph/README.md",
+          "bytes": 1179,
+          "gitBlobSha": "ac8cde2e49461f091e973f46c37b5cb68a7a4c3b",
+          "sha256": "eb40d847931f05f5602b6bec435d019fcb826bd6529daced8e6d588a813e0622"
+        },
+        {
+          "path": "Models/SimpleMorph/glTF/SimpleMorph.gltf",
+          "bytes": 2737,
+          "gitBlobSha": "0d5f9609b351f9b5b1fd2522062754b07fa83340",
+          "sha256": "99ec94e30b326077edb3958f5d2b68b4d8ad181529da86f5adf883065e68a2d2"
+        },
+        {
+          "path": "Models/SimpleMorph/glTF/SimpleMorph_animation.bin",
+          "bytes": 60,
+          "gitBlobSha": "bbd0ee6864279ad20ec5c36b2f42d1bdacc347e0",
+          "sha256": "bba8e6c8579b04fca092057a83266582a2f22fbe390d16f0eb92b577c60f9776"
+        },
+        {
+          "path": "Models/SimpleMorph/glTF/SimpleMorph_geometry.bin",
+          "bytes": 116,
+          "gitBlobSha": "70b73c2c8b4df90596f96d1009cc1e2cfcf5a01b",
+          "sha256": "44e308fa30e6864c143c44d43bcf0dd3a48c0e21b8abd33344cf4949166c12ea"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/SimpleMorph"
+    },
+    {
+      "id": "MorphStressTest",
+      "license": "CC-BY-4.0",
+      "files": [
+        {
+          "path": "Models/MorphStressTest/README.md",
+          "bytes": 3572,
+          "gitBlobSha": "ff29998a9e599c61319e5ff62f29ac8283564c26",
+          "sha256": "38b9ad04afa6004b252a0166a2593a7aa49718eb4496312a872991bee63bc69e"
+        },
+        {
+          "path": "Models/MorphStressTest/glTF-Binary/MorphStressTest.glb",
+          "bytes": 575900,
+          "gitBlobSha": "bb892cc648e3e8b28c5009a3553c3534211e360b",
+          "sha256": "005f1d9dd938c553a506d6bf3d21830fc3f2ec3a199d9332e9a625baf7342bef"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/MorphStressTest"
+    },
+    {
+      "id": "AlphaBlendModeTest",
+      "license": "CC-BY-4.0",
+      "files": [
+        {
+          "path": "Models/AlphaBlendModeTest/README.md",
+          "bytes": 5355,
+          "gitBlobSha": "dc60b0177c34f427b6aca27e99c0e45120611755",
+          "sha256": "46fc7fc9379cf043985b3555d4d06e8383bdf2195c421ce2c494988c8bfe4bdc"
+        },
+        {
+          "path": "Models/AlphaBlendModeTest/glTF-Binary/AlphaBlendModeTest.glb",
+          "bytes": 2978812,
+          "gitBlobSha": "f2483d76fa9c97af61a1c2c5b4f7ce548afcf60b",
+          "sha256": "37c3577d143071b42dd46e9d942b157837eb25c6340112171d7faecaa987b14e"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/AlphaBlendModeTest"
+    },
+    {
+      "id": "TextureLinearInterpolationTest",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "Models/TextureLinearInterpolationTest/README.md",
+          "bytes": 1997,
+          "gitBlobSha": "74a9fab67b309b5669f0c5f3b0499791b3c9275b",
+          "sha256": "b1de48e3f364662a8a0996011f51a70857a9ac9a8d449796aacef98ce2fe9cd3"
+        },
+        {
+          "path": "Models/TextureLinearInterpolationTest/glTF-Binary/TextureLinearInterpolationTest.glb",
+          "bytes": 13468,
+          "gitBlobSha": "6505e24937c8c26c68751428e91ff86ea1b9465f",
+          "sha256": "5a7d79bb138f9f732002a988298b5ba44f614064330e94f6ea8c17e38b998440"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/TextureLinearInterpolationTest"
+    },
+    {
+      "id": "TextureEncodingTest",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "Models/TextureEncodingTest/README.md",
+          "bytes": 2038,
+          "gitBlobSha": "ee492462e19ef59ec75aa429cfc12f2aa5b89ff7",
+          "sha256": "33c6747d3cc784e2c1dd1cfd3bcd9e4e35ee070f4b1a6f596697f70f0edd36ac"
+        },
+        {
+          "path": "Models/TextureEncodingTest/glTF-Binary/TextureEncodingTest.glb",
+          "bytes": 21612,
+          "gitBlobSha": "42500d87529f799a1355b1066378b58d233da933",
+          "sha256": "c2f654bdf918e3cce93db3f8d8c1b008b90d3089e756c9b38149e9306b1338f4"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/TextureEncodingTest"
+    },
+    {
+      "id": "NormalTangentTest",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "Models/NormalTangentTest/README.md",
+          "bytes": 3535,
+          "gitBlobSha": "a9e72444e2b8a88052a9787b733de63df410cf60",
+          "sha256": "933df94257d7282e55491f3183634fe9c028773585698376f8abcd32bf3f0d1b"
+        },
+        {
+          "path": "Models/NormalTangentTest/glTF-Binary/NormalTangentTest.glb",
+          "bytes": 1796996,
+          "gitBlobSha": "855bad5e79527b68e753b594a728b8054af30969",
+          "sha256": "5ac0932355ae1ea05a7485eeddcc3f1fbe56c678e00b519075feced80e9e9d6a"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/NormalTangentTest"
+    },
+    {
+      "id": "NormalTangentMirrorTest",
+      "license": "CC-BY-4.0",
+      "files": [
+        {
+          "path": "Models/NormalTangentMirrorTest/README.md",
+          "bytes": 4436,
+          "gitBlobSha": "8d89d739fca3e6a7716b4c8065872a05ae4d4fb9",
+          "sha256": "f7a39616f1e33b7b743dbac044a1fff1eb262c8488a718b1a2b7873b381997d8"
+        },
+        {
+          "path": "Models/NormalTangentMirrorTest/glTF-Binary/NormalTangentMirrorTest.glb",
+          "bytes": 1567084,
+          "gitBlobSha": "fa9aa492a6293172f47577297714809b868ef069",
+          "sha256": "31ce5f3c873fc55531a17ccacf001e3d1d482a508695aa826fa79cc196e0ce78"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/NormalTangentMirrorTest"
+    },
+    {
+      "id": "MetalRoughSpheres",
+      "license": "CC-BY-4.0",
+      "files": [
+        {
+          "path": "Models/MetalRoughSpheres/README.md",
+          "bytes": 1047,
+          "gitBlobSha": "9035308a0e26a238633aa938742de7f4353cb85b",
+          "sha256": "eb08e8ff7319411de570831de9a0630d4a748312d12489bbc3667c81f6a72425"
+        },
+        {
+          "path": "Models/MetalRoughSpheres/glTF-Binary/MetalRoughSpheres.glb",
+          "bytes": 11221356,
+          "gitBlobSha": "4118e60506529f6470206593dbf6cb49bf566bec",
+          "sha256": "450c05557b0823a10835e32c05caf77a7b175eba94516555c1c9bb084f563f01"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/MetalRoughSpheres"
+    },
+    {
+      "id": "VertexColorTest",
+      "license": "CC-BY-4.0",
+      "files": [
+        {
+          "path": "Models/VertexColorTest/README.md",
+          "bytes": 2194,
+          "gitBlobSha": "1654291b423da989090b9782685a7794bd5f4136",
+          "sha256": "42736c43484f2b3c53a15ecc60a668565f4affde19a7ed2b3f917405091f6105"
+        },
+        {
+          "path": "Models/VertexColorTest/glTF-Binary/VertexColorTest.glb",
+          "bytes": 26220,
+          "gitBlobSha": "2bb5e14d57a711a0531abd59cd6dfb3d620d9a74",
+          "sha256": "58006bdcff8084339da0f6e24400160890638c16dbcb83c362ccaf150e8c6e10"
+        }
+      ],
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/VertexColorTest"
+    }
+  ]
+}
