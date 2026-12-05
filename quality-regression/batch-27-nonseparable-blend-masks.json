@@ -1,0 +1,5140 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results.",
+  "interpretation": {
+    "blend": "Separable scalar functions in fixed normalized working space.",
+    "nonseparable": "Nonseparable RGB blend definitions using weighted luminosity 0.3/0.59/0.11 and max-minus-min saturation; not HSL conversion. Values clamped for floating roundoff.",
+    "mask": "Independent scalar layer opacity and mask coverage.",
+    "clip-alpha": "Single source effective alpha under a fixed base alpha mask, not full clipping group compositing.",
+    "alpha-lock": "Alpha preservation invariant only, no RGB policy implied."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "blend": 75,
+    "nonseparable": 144,
+    "mask": 75,
+    "clip-alpha": 25,
+    "alpha-lock": 25
+  },
+  "cases": [
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0-0",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0-0",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0-0",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0-0.25",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0,
+        "source": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0-0.25",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0-0.25",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0-0.5",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0,
+        "source": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0-0.5",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0-0.5",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0-0.75",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0,
+        "source": 0.75
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0-0.75",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0-0.75",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0-1",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0-1",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0-1",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.25-0",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.25,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.25-0",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.25,
+        "source": 0
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.25-0",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.25,
+        "source": 0
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.25-0.25",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.25,
+        "source": 0.25
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.25-0.25",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.25,
+        "source": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.25-0.25",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.25,
+        "source": 0.25
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.25-0.5",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.25,
+        "source": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.25-0.5",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.25,
+        "source": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.25-0.5",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.25,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.25-0.75",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.25,
+        "source": 0.75
+      },
+      "expected": 0.625
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.25-0.75",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.25,
+        "source": 0.75
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.25-0.75",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.25,
+        "source": 0.75
+      },
+      "expected": 0.625
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.25-1",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.25,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.25-1",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.25,
+        "source": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.25-1",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.25,
+        "source": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.5-0",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.5,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.5-0",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.5,
+        "source": 0
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.5-0",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.5,
+        "source": 0
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.5-0.25",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.5,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.5-0.25",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.5,
+        "source": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.5-0.25",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.5,
+        "source": 0.25
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.5-0.5",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.5,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.5-0.5",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.5,
+        "source": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.5-0.5",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.5,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.5-0.75",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.5,
+        "source": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.5-0.75",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.5,
+        "source": 0.75
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.5-0.75",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.5,
+        "source": 0.75
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.5-1",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.5,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.5-1",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.5,
+        "source": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.5-1",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.5,
+        "source": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.75-0",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.75,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.75-0",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.75,
+        "source": 0
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.75-0",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.75,
+        "source": 0
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.75-0.25",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.75,
+        "source": 0.25
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.75-0.25",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.75,
+        "source": 0.25
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.75-0.25",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.75,
+        "source": 0.25
+      },
+      "expected": 0.625
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.75-0.5",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.75,
+        "source": 0.5
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.75-0.5",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.75,
+        "source": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.75-0.5",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.75,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.75-0.75",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.75,
+        "source": 0.75
+      },
+      "expected": 0.875
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.75-0.75",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.75,
+        "source": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.75-0.75",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.75,
+        "source": 0.75
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-0.75-1",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 0.75,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-0.75-1",
+      "input": {
+        "mode": "difference",
+        "backdrop": 0.75,
+        "source": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-0.75-1",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 0.75,
+        "source": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-1-0",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 1,
+        "source": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-1-0",
+      "input": {
+        "mode": "difference",
+        "backdrop": 1,
+        "source": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-1-0",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 1,
+        "source": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-1-0.25",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 1,
+        "source": 0.25
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-1-0.25",
+      "input": {
+        "mode": "difference",
+        "backdrop": 1,
+        "source": 0.25
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-1-0.25",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 1,
+        "source": 0.25
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-1-0.5",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 1,
+        "source": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-1-0.5",
+      "input": {
+        "mode": "difference",
+        "backdrop": 1,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-1-0.5",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 1,
+        "source": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-1-0.75",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 1,
+        "source": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-1-0.75",
+      "input": {
+        "mode": "difference",
+        "backdrop": 1,
+        "source": 0.75
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-1-0.75",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 1,
+        "source": 0.75
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "blend",
+      "id": "blend-hard-light-1-1",
+      "input": {
+        "mode": "hard-light",
+        "backdrop": 1,
+        "source": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "blend",
+      "id": "blend-difference-1-1",
+      "input": {
+        "mode": "difference",
+        "backdrop": 1,
+        "source": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "blend",
+      "id": "blend-exclusion-1-1",
+      "input": {
+        "mode": "exclusion",
+        "backdrop": 1,
+        "source": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-0-0",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-0-0",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-0-0",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-0-0",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-0-1",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-0-1",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-0-1",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        1.1102230246251565e-16,
+        1.1102230246251565e-16,
+        1.1102230246251565e-16
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-0-1",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-0-2",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-0-2",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-0-2",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-0-2",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-0-3",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-0-3",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-0-3",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-0-3",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.11,
+        0.11,
+        0.11
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-0-4",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-0-4",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-0-4",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-0-4",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.45799999999999996,
+        0.45799999999999996,
+        0.45799999999999996
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-0-5",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-0-5",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-0-5",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-0-5",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          0
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.384,
+        0.384,
+        0.384
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-1-0",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-1-0",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-1-0",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-1-0",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1.1102230246251565e-16,
+        1.1102230246251565e-16,
+        1.1102230246251565e-16
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-1-1",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-1-1",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-1-1",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-1-1",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-1-2",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-1-2",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-1-2",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-1-2",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.30000000000000004,
+        0.30000000000000004,
+        0.30000000000000004
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-1-3",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-1-3",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-1-3",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-1-3",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.1100000000000001,
+        0.1100000000000001,
+        0.1100000000000001
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-1-4",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-1-4",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-1-4",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.9999999999999997,
+        1,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-1-4",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.4580000000000001,
+        0.4580000000000001,
+        0.4580000000000001
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-1-5",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-1-5",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-1-5",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        0.9999999999999998,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-1-5",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          1,
+          1
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.3840000000000001,
+        0.3840000000000001,
+        0.3840000000000001
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-2-0",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-2-0",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-2-0",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-2-0",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-2-1",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-2-1",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-2-1",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.30000000000000004,
+        0.30000000000000004,
+        0.30000000000000004
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-2-1",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        1,
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-2-2",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-2-2",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-2-2",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-2-2",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-2-3",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.21348314606741572,
+        0.21348314606741572,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-2-3",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-2-3",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.21348314606741572,
+        0.21348314606741572,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-2-3",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.3666666666666667,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-2-4",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0,
+        0.46511627906976744,
+        0.23255813953488375
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-2-4",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.58,
+        0.18,
+        0.18
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-2-4",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.04200000000000004,
+        0.442,
+        0.24200000000000005
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-2-4",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        1,
+        0.22571428571428567,
+        0.22571428571428567
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-2-5",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.8450704225352113,
+        0,
+        0.4225352112676056
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-2-5",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.8600000000000001,
+        0.06,
+        0.06
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-2-5",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.8160000000000001,
+        0.015999999999999986,
+        0.416
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-2-5",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          1,
+          0,
+          0
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        0.12000000000000005,
+        0.12000000000000005
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-3-0",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.11,
+        0.11,
+        0.11
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-3-0",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.11,
+        0.11,
+        0.11
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-3-0",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.11,
+        0.11,
+        0.11
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-3-0",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-3-1",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.11,
+        0.11,
+        0.11
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-3-1",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.11,
+        0.11,
+        0.11
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-3-1",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.1100000000000001,
+        0.1100000000000001,
+        0.1100000000000001
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-3-1",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.9999999999999999,
+        0.9999999999999999,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-3-2",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.3666666666666667,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-3-2",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-3-2",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.3666666666666667,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-3-2",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.21348314606741572,
+        0.21348314606741572,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-3-3",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-3-3",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-3-3",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-3-3",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-3-4",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0,
+        0.17054263565891473,
+        0.08527131782945738
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-3-4",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.066,
+        0.066,
+        0.46599999999999997
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-3-4",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0,
+        0.17054263565891475,
+        0.08527131782945738
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-3-4",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.39101123595505616,
+        0.39101123595505616,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-3-5",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.3098591549295775,
+        0,
+        0.15492957746478875
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-3-5",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.021999999999999992,
+        0.021999999999999992,
+        0.8220000000000001
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-3-5",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.30985915492957744,
+        0,
+        0.15492957746478872
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-3-5",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0,
+          0,
+          1
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.3078651685393259,
+        0.3078651685393259,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-4-0",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.45799999999999996,
+        0.45799999999999996,
+        0.45799999999999996
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-4-0",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.45799999999999996,
+        0.45799999999999996,
+        0.45799999999999996
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-4-0",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.45799999999999996,
+        0.45799999999999996,
+        0.45799999999999996
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-4-0",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-4-1",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.45799999999999996,
+        0.45799999999999996,
+        0.45799999999999996
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-4-1",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.45799999999999996,
+        0.45799999999999996,
+        0.45799999999999996
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-4-1",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.4580000000000001,
+        0.4580000000000001,
+        0.4580000000000001
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-4-1",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.9999999999999997,
+        1,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-4-2",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.738,
+        0.33799999999999997,
+        0.33799999999999997
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-4-2",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0.7100775193798449,
+        0.3550387596899225
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-4-2",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0.22571428571428567,
+        0.22571428571428567
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-4-2",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.04200000000000004,
+        0.442,
+        0.24200000000000005
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-4-3",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.414,
+        0.414,
+        0.814
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-4-3",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0.7100775193798449,
+        0.3550387596899225
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-4-3",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.39101123595505616,
+        0.39101123595505616,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-4-3",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0.17054263565891475,
+        0.08527131782945738
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-4-4",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.2,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-4-4",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.2,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-4-4",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.2,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-4-4",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.2,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-4-5",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.716,
+        0.31599999999999995,
+        0.5159999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-4-5",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0,
+        0.710077519379845,
+        0.35503875968992255
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-4-5",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.974,
+        0.17399999999999996,
+        0.574
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-4-5",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.2,
+          0.6,
+          0.4
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.12600000000000006,
+        0.526,
+        0.32600000000000007
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-5-0",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.384,
+        0.384,
+        0.384
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-5-0",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.384,
+        0.384,
+        0.384
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-5-0",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.384,
+        0.384,
+        0.384
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-5-0",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-5-1",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.384,
+        0.384,
+        0.384
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-5-1",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.384,
+        0.384,
+        0.384
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-5-1",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0.3840000000000001,
+        0.3840000000000001,
+        0.3840000000000001
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-5-1",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        1,
+        0.9999999999999998,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-5-2",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.9440000000000001,
+        0.14400000000000002,
+        0.14400000000000002
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-5-2",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0.04496124031007748,
+        0.5224806201550388
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-5-2",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0.12000000000000005,
+        0.12000000000000005
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-5-2",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.8160000000000001,
+        0.015999999999999986,
+        0.416
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-5-3",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.30786516853932583,
+        0.30786516853932583,
+        1
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-5-3",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        1,
+        0.04496124031007748,
+        0.5224806201550388
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-5-3",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.3078651685393259,
+        0.3078651685393259,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-5-3",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.30985915492957744,
+        0,
+        0.15492957746478872
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-5-4",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0,
+        0.5953488372093023,
+        0.29767441860465127
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-5-4",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.642,
+        0.24200000000000002,
+        0.442
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-5-4",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.12600000000000006,
+        0.526,
+        0.32600000000000007
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-5-4",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0.2,
+          0.6,
+          0.4
+        ]
+      },
+      "expected": [
+        0.974,
+        0.17399999999999996,
+        0.574
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-hue-5-5",
+      "input": {
+        "mode": "hue",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.9,
+        0.09999999999999998,
+        0.5
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-saturation-5-5",
+      "input": {
+        "mode": "saturation",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.9,
+        0.09999999999999998,
+        0.5
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-color-5-5",
+      "input": {
+        "mode": "color",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.9,
+        0.1,
+        0.5
+      ]
+    },
+    {
+      "category": "nonseparable",
+      "id": "nonseparable-luminosity-5-5",
+      "input": {
+        "mode": "luminosity",
+        "backdrop": [
+          0.9,
+          0.1,
+          0.5
+        ],
+        "source": [
+          0.9,
+          0.1,
+          0.5
+        ]
+      },
+      "expected": [
+        0.9,
+        0.1,
+        0.5
+      ]
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0-0",
+      "input": {
+        "alpha": 0,
+        "mask": 0,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0-0.5",
+      "input": {
+        "alpha": 0,
+        "mask": 0,
+        "opacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0-1",
+      "input": {
+        "alpha": 0,
+        "mask": 0,
+        "opacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0.25-0",
+      "input": {
+        "alpha": 0,
+        "mask": 0.25,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0.25-0.5",
+      "input": {
+        "alpha": 0,
+        "mask": 0.25,
+        "opacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0.25-1",
+      "input": {
+        "alpha": 0,
+        "mask": 0.25,
+        "opacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0.5-0",
+      "input": {
+        "alpha": 0,
+        "mask": 0.5,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0.5-0.5",
+      "input": {
+        "alpha": 0,
+        "mask": 0.5,
+        "opacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0.5-1",
+      "input": {
+        "alpha": 0,
+        "mask": 0.5,
+        "opacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0.75-0",
+      "input": {
+        "alpha": 0,
+        "mask": 0.75,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0.75-0.5",
+      "input": {
+        "alpha": 0,
+        "mask": 0.75,
+        "opacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-0.75-1",
+      "input": {
+        "alpha": 0,
+        "mask": 0.75,
+        "opacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-1-0",
+      "input": {
+        "alpha": 0,
+        "mask": 1,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-1-0.5",
+      "input": {
+        "alpha": 0,
+        "mask": 1,
+        "opacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0-1-1",
+      "input": {
+        "alpha": 0,
+        "mask": 1,
+        "opacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0-0",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0-0.5",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0,
+        "opacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0-1",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0,
+        "opacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0.25-0",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0.25,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0.25-0.5",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0.25,
+        "opacity": 0.5
+      },
+      "expected": 0.03125
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0.25-1",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0.25,
+        "opacity": 1
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0.5-0",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0.5,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0.5-0.5",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0.5,
+        "opacity": 0.5
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0.5-1",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0.5,
+        "opacity": 1
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0.75-0",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0.75,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0.75-0.5",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0.75,
+        "opacity": 0.5
+      },
+      "expected": 0.09375
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-0.75-1",
+      "input": {
+        "alpha": 0.25,
+        "mask": 0.75,
+        "opacity": 1
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-1-0",
+      "input": {
+        "alpha": 0.25,
+        "mask": 1,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-1-0.5",
+      "input": {
+        "alpha": 0.25,
+        "mask": 1,
+        "opacity": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.25-1-1",
+      "input": {
+        "alpha": 0.25,
+        "mask": 1,
+        "opacity": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0-0",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0-0.5",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0,
+        "opacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0-1",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0,
+        "opacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0.25-0",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0.25,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0.25-0.5",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0.25,
+        "opacity": 0.5
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0.25-1",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0.25,
+        "opacity": 1
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0.5-0",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0.5,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0.5-0.5",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0.5,
+        "opacity": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0.5-1",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0.5,
+        "opacity": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0.75-0",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0.75,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0.75-0.5",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0.75,
+        "opacity": 0.5
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-0.75-1",
+      "input": {
+        "alpha": 0.5,
+        "mask": 0.75,
+        "opacity": 1
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-1-0",
+      "input": {
+        "alpha": 0.5,
+        "mask": 1,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-1-0.5",
+      "input": {
+        "alpha": 0.5,
+        "mask": 1,
+        "opacity": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.5-1-1",
+      "input": {
+        "alpha": 0.5,
+        "mask": 1,
+        "opacity": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0-0",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0-0.5",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0,
+        "opacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0-1",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0,
+        "opacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0.25-0",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0.25,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0.25-0.5",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0.25,
+        "opacity": 0.5
+      },
+      "expected": 0.09375
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0.25-1",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0.25,
+        "opacity": 1
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0.5-0",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0.5,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0.5-0.5",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0.5,
+        "opacity": 0.5
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0.5-1",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0.5,
+        "opacity": 1
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0.75-0",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0.75,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0.75-0.5",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0.75,
+        "opacity": 0.5
+      },
+      "expected": 0.28125
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-0.75-1",
+      "input": {
+        "alpha": 0.75,
+        "mask": 0.75,
+        "opacity": 1
+      },
+      "expected": 0.5625
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-1-0",
+      "input": {
+        "alpha": 0.75,
+        "mask": 1,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-1-0.5",
+      "input": {
+        "alpha": 0.75,
+        "mask": 1,
+        "opacity": 0.5
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "mask",
+      "id": "mask-0.75-1-1",
+      "input": {
+        "alpha": 0.75,
+        "mask": 1,
+        "opacity": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0-0",
+      "input": {
+        "alpha": 1,
+        "mask": 0,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0-0.5",
+      "input": {
+        "alpha": 1,
+        "mask": 0,
+        "opacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0-1",
+      "input": {
+        "alpha": 1,
+        "mask": 0,
+        "opacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0.25-0",
+      "input": {
+        "alpha": 1,
+        "mask": 0.25,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0.25-0.5",
+      "input": {
+        "alpha": 1,
+        "mask": 0.25,
+        "opacity": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0.25-1",
+      "input": {
+        "alpha": 1,
+        "mask": 0.25,
+        "opacity": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0.5-0",
+      "input": {
+        "alpha": 1,
+        "mask": 0.5,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0.5-0.5",
+      "input": {
+        "alpha": 1,
+        "mask": 0.5,
+        "opacity": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0.5-1",
+      "input": {
+        "alpha": 1,
+        "mask": 0.5,
+        "opacity": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0.75-0",
+      "input": {
+        "alpha": 1,
+        "mask": 0.75,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0.75-0.5",
+      "input": {
+        "alpha": 1,
+        "mask": 0.75,
+        "opacity": 0.5
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-0.75-1",
+      "input": {
+        "alpha": 1,
+        "mask": 0.75,
+        "opacity": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-1-0",
+      "input": {
+        "alpha": 1,
+        "mask": 1,
+        "opacity": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-1-0.5",
+      "input": {
+        "alpha": 1,
+        "mask": 1,
+        "opacity": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "mask",
+      "id": "mask-1-1-1",
+      "input": {
+        "alpha": 1,
+        "mask": 1,
+        "opacity": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0-0",
+      "input": {
+        "sourceAlpha": 0,
+        "baseAlpha": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0-0.25",
+      "input": {
+        "sourceAlpha": 0,
+        "baseAlpha": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0-0.5",
+      "input": {
+        "sourceAlpha": 0,
+        "baseAlpha": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0-0.75",
+      "input": {
+        "sourceAlpha": 0,
+        "baseAlpha": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0-1",
+      "input": {
+        "sourceAlpha": 0,
+        "baseAlpha": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.25-0",
+      "input": {
+        "sourceAlpha": 0.25,
+        "baseAlpha": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.25-0.25",
+      "input": {
+        "sourceAlpha": 0.25,
+        "baseAlpha": 0.25
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.25-0.5",
+      "input": {
+        "sourceAlpha": 0.25,
+        "baseAlpha": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.25-0.75",
+      "input": {
+        "sourceAlpha": 0.25,
+        "baseAlpha": 0.75
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.25-1",
+      "input": {
+        "sourceAlpha": 0.25,
+        "baseAlpha": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.5-0",
+      "input": {
+        "sourceAlpha": 0.5,
+        "baseAlpha": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.5-0.25",
+      "input": {
+        "sourceAlpha": 0.5,
+        "baseAlpha": 0.25
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.5-0.5",
+      "input": {
+        "sourceAlpha": 0.5,
+        "baseAlpha": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.5-0.75",
+      "input": {
+        "sourceAlpha": 0.5,
+        "baseAlpha": 0.75
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.5-1",
+      "input": {
+        "sourceAlpha": 0.5,
+        "baseAlpha": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.75-0",
+      "input": {
+        "sourceAlpha": 0.75,
+        "baseAlpha": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.75-0.25",
+      "input": {
+        "sourceAlpha": 0.75,
+        "baseAlpha": 0.25
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.75-0.5",
+      "input": {
+        "sourceAlpha": 0.75,
+        "baseAlpha": 0.5
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.75-0.75",
+      "input": {
+        "sourceAlpha": 0.75,
+        "baseAlpha": 0.75
+      },
+      "expected": 0.5625
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-0.75-1",
+      "input": {
+        "sourceAlpha": 0.75,
+        "baseAlpha": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-1-0",
+      "input": {
+        "sourceAlpha": 1,
+        "baseAlpha": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-1-0.25",
+      "input": {
+        "sourceAlpha": 1,
+        "baseAlpha": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-1-0.5",
+      "input": {
+        "sourceAlpha": 1,
+        "baseAlpha": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-1-0.75",
+      "input": {
+        "sourceAlpha": 1,
+        "baseAlpha": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "clip-alpha",
+      "id": "clip-alpha-1-1",
+      "input": {
+        "sourceAlpha": 1,
+        "baseAlpha": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0-0",
+      "input": {
+        "destinationAlpha": 0,
+        "paintAlpha": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0-0.25",
+      "input": {
+        "destinationAlpha": 0,
+        "paintAlpha": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0-0.5",
+      "input": {
+        "destinationAlpha": 0,
+        "paintAlpha": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0-0.75",
+      "input": {
+        "destinationAlpha": 0,
+        "paintAlpha": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0-1",
+      "input": {
+        "destinationAlpha": 0,
+        "paintAlpha": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.25-0",
+      "input": {
+        "destinationAlpha": 0.25,
+        "paintAlpha": 0
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.25-0.25",
+      "input": {
+        "destinationAlpha": 0.25,
+        "paintAlpha": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.25-0.5",
+      "input": {
+        "destinationAlpha": 0.25,
+        "paintAlpha": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.25-0.75",
+      "input": {
+        "destinationAlpha": 0.25,
+        "paintAlpha": 0.75
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.25-1",
+      "input": {
+        "destinationAlpha": 0.25,
+        "paintAlpha": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.5-0",
+      "input": {
+        "destinationAlpha": 0.5,
+        "paintAlpha": 0
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.5-0.25",
+      "input": {
+        "destinationAlpha": 0.5,
+        "paintAlpha": 0.25
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.5-0.5",
+      "input": {
+        "destinationAlpha": 0.5,
+        "paintAlpha": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.5-0.75",
+      "input": {
+        "destinationAlpha": 0.5,
+        "paintAlpha": 0.75
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.5-1",
+      "input": {
+        "destinationAlpha": 0.5,
+        "paintAlpha": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.75-0",
+      "input": {
+        "destinationAlpha": 0.75,
+        "paintAlpha": 0
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.75-0.25",
+      "input": {
+        "destinationAlpha": 0.75,
+        "paintAlpha": 0.25
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.75-0.5",
+      "input": {
+        "destinationAlpha": 0.75,
+        "paintAlpha": 0.5
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.75-0.75",
+      "input": {
+        "destinationAlpha": 0.75,
+        "paintAlpha": 0.75
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-0.75-1",
+      "input": {
+        "destinationAlpha": 0.75,
+        "paintAlpha": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-1-0",
+      "input": {
+        "destinationAlpha": 1,
+        "paintAlpha": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-1-0.25",
+      "input": {
+        "destinationAlpha": 1,
+        "paintAlpha": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-1-0.5",
+      "input": {
+        "destinationAlpha": 1,
+        "paintAlpha": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-1-0.75",
+      "input": {
+        "destinationAlpha": 1,
+        "paintAlpha": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "alpha-lock",
+      "id": "alpha-lock-1-1",
+      "input": {
+        "destinationAlpha": 1,
+        "paintAlpha": 1
+      },
+      "expected": 1
+    }
+  ]
+}
