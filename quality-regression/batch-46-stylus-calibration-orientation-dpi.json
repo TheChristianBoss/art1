@@ -1,0 +1,6228 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results or measured hardware behavior.",
+  "interpretation": {
+    "pressure-calibration": "Clamp raw pressure after affine normalization between distinct low/high bounds, then apply positive gamma exponent.",
+    "pen-orientation": "Unit vector in mathematical coordinates, altitude measured from tablet plane, azimuth counterclockwise from positive x; not Windows tilt event conversion.",
+    "velocity-response": "Distance divided by positive elapsed time, expressed in document units per second; normalized speed and inverse response are illustrative curves, not native brush behavior.",
+    "stroke-interpolation": "Linear interpolation of x, y and pressure with both endpoints included; no arc-length resampling or spline smoothing.",
+    "dpi-mapping": "Uniform zoom and logical translation followed by device pixel scale; inverse round-trip, no OS-specific coordinate virtualization.",
+    "angle-smoothing": "Shortest-arc angular exponential smoothing in degrees, exact 180-degree tie resolved negatively; seeded with first sample. Not measured jitter reduction."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "pressure-calibration": 108,
+    "pen-orientation": 48,
+    "velocity-response": 50,
+    "stroke-interpolation": 20,
+    "dpi-mapping": 84,
+    "angle-smoothing": 24
+  },
+  "cases": [
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0-1-0.5",
+      "input": {
+        "raw": 0,
+        "low": 0,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0-1-1",
+      "input": {
+        "raw": 0,
+        "low": 0,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0-1-2",
+      "input": {
+        "raw": 0,
+        "low": 0,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0.1-0.9-0.5",
+      "input": {
+        "raw": 0,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0.1-0.9-1",
+      "input": {
+        "raw": 0,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0.1-0.9-2",
+      "input": {
+        "raw": 0,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0.05-0.75-0.5",
+      "input": {
+        "raw": 0,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0.05-0.75-1",
+      "input": {
+        "raw": 0,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0.05-0.75-2",
+      "input": {
+        "raw": 0,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0.25-1-0.5",
+      "input": {
+        "raw": 0,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0.25-1-1",
+      "input": {
+        "raw": 0,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0-0.25-1-2",
+      "input": {
+        "raw": 0,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0-1-0.5",
+      "input": {
+        "raw": 0.05,
+        "low": 0,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0.22360679774997896
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0-1-1",
+      "input": {
+        "raw": 0.05,
+        "low": 0,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0.05
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0-1-2",
+      "input": {
+        "raw": 0.05,
+        "low": 0,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0.0025000000000000005
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0.1-0.9-0.5",
+      "input": {
+        "raw": 0.05,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0.1-0.9-1",
+      "input": {
+        "raw": 0.05,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0.1-0.9-2",
+      "input": {
+        "raw": 0.05,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0.05-0.75-0.5",
+      "input": {
+        "raw": 0.05,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0.05-0.75-1",
+      "input": {
+        "raw": 0.05,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0.05-0.75-2",
+      "input": {
+        "raw": 0.05,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0.25-1-0.5",
+      "input": {
+        "raw": 0.05,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0.25-1-1",
+      "input": {
+        "raw": 0.05,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.05-0.25-1-2",
+      "input": {
+        "raw": 0.05,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0-1-0.5",
+      "input": {
+        "raw": 0.1,
+        "low": 0,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0.31622776601683794
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0-1-1",
+      "input": {
+        "raw": 0.1,
+        "low": 0,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0.1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0-1-2",
+      "input": {
+        "raw": 0.1,
+        "low": 0,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0.010000000000000002
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0.1-0.9-0.5",
+      "input": {
+        "raw": 0.1,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0.1-0.9-1",
+      "input": {
+        "raw": 0.1,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0.1-0.9-2",
+      "input": {
+        "raw": 0.1,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0.05-0.75-0.5",
+      "input": {
+        "raw": 0.1,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 0.5
+      },
+      "expected": 0.2672612419124244
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0.05-0.75-1",
+      "input": {
+        "raw": 0.1,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 1
+      },
+      "expected": 0.07142857142857144
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0.05-0.75-2",
+      "input": {
+        "raw": 0.1,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 2
+      },
+      "expected": 0.005102040816326532
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0.25-1-0.5",
+      "input": {
+        "raw": 0.1,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0.25-1-1",
+      "input": {
+        "raw": 0.1,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.1-0.25-1-2",
+      "input": {
+        "raw": 0.1,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0-1-0.5",
+      "input": {
+        "raw": 0.25,
+        "low": 0,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0-1-1",
+      "input": {
+        "raw": 0.25,
+        "low": 0,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0-1-2",
+      "input": {
+        "raw": 0.25,
+        "low": 0,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0.1-0.9-0.5",
+      "input": {
+        "raw": 0.25,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 0.5
+      },
+      "expected": 0.4330127018922193
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0.1-0.9-1",
+      "input": {
+        "raw": 0.25,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 1
+      },
+      "expected": 0.18749999999999997
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0.1-0.9-2",
+      "input": {
+        "raw": 0.25,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 2
+      },
+      "expected": 0.03515624999999999
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0.05-0.75-0.5",
+      "input": {
+        "raw": 0.25,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 0.5
+      },
+      "expected": 0.5345224838248488
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0.05-0.75-1",
+      "input": {
+        "raw": 0.25,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 1
+      },
+      "expected": 0.28571428571428575
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0.05-0.75-2",
+      "input": {
+        "raw": 0.25,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 2
+      },
+      "expected": 0.08163265306122451
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0.25-1-0.5",
+      "input": {
+        "raw": 0.25,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0.25-1-1",
+      "input": {
+        "raw": 0.25,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.25-0.25-1-2",
+      "input": {
+        "raw": 0.25,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0-1-0.5",
+      "input": {
+        "raw": 0.5,
+        "low": 0,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0.7071067811865476
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0-1-1",
+      "input": {
+        "raw": 0.5,
+        "low": 0,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0-1-2",
+      "input": {
+        "raw": 0.5,
+        "low": 0,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0.1-0.9-0.5",
+      "input": {
+        "raw": 0.5,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 0.5
+      },
+      "expected": 0.7071067811865476
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0.1-0.9-1",
+      "input": {
+        "raw": 0.5,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0.1-0.9-2",
+      "input": {
+        "raw": 0.5,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 2
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0.05-0.75-0.5",
+      "input": {
+        "raw": 0.5,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 0.5
+      },
+      "expected": 0.8017837257372732
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0.05-0.75-1",
+      "input": {
+        "raw": 0.5,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 1
+      },
+      "expected": 0.6428571428571429
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0.05-0.75-2",
+      "input": {
+        "raw": 0.5,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 2
+      },
+      "expected": 0.41326530612244905
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0.25-1-0.5",
+      "input": {
+        "raw": 0.5,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0.5773502691896257
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0.25-1-1",
+      "input": {
+        "raw": 0.5,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0.3333333333333333
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.5-0.25-1-2",
+      "input": {
+        "raw": 0.5,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0.1111111111111111
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0-1-0.5",
+      "input": {
+        "raw": 0.75,
+        "low": 0,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0.8660254037844386
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0-1-1",
+      "input": {
+        "raw": 0.75,
+        "low": 0,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0-1-2",
+      "input": {
+        "raw": 0.75,
+        "low": 0,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0.5625
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0.1-0.9-0.5",
+      "input": {
+        "raw": 0.75,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 0.5
+      },
+      "expected": 0.9013878188659973
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0.1-0.9-1",
+      "input": {
+        "raw": 0.75,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 1
+      },
+      "expected": 0.8125
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0.1-0.9-2",
+      "input": {
+        "raw": 0.75,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 2
+      },
+      "expected": 0.66015625
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0.05-0.75-0.5",
+      "input": {
+        "raw": 0.75,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0.05-0.75-1",
+      "input": {
+        "raw": 0.75,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0.05-0.75-2",
+      "input": {
+        "raw": 0.75,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 2
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0.25-1-0.5",
+      "input": {
+        "raw": 0.75,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0.816496580927726
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0.25-1-1",
+      "input": {
+        "raw": 0.75,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0.6666666666666666
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.75-0.25-1-2",
+      "input": {
+        "raw": 0.75,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0.4444444444444444
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0-1-0.5",
+      "input": {
+        "raw": 0.9,
+        "low": 0,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0.9486832980505138
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0-1-1",
+      "input": {
+        "raw": 0.9,
+        "low": 0,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0.9
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0-1-2",
+      "input": {
+        "raw": 0.9,
+        "low": 0,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0.81
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0.1-0.9-0.5",
+      "input": {
+        "raw": 0.9,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0.1-0.9-1",
+      "input": {
+        "raw": 0.9,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0.1-0.9-2",
+      "input": {
+        "raw": 0.9,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 2
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0.05-0.75-0.5",
+      "input": {
+        "raw": 0.9,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0.05-0.75-1",
+      "input": {
+        "raw": 0.9,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0.05-0.75-2",
+      "input": {
+        "raw": 0.9,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 2
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0.25-1-0.5",
+      "input": {
+        "raw": 0.9,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0.9309493362512627
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0.25-1-1",
+      "input": {
+        "raw": 0.9,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0.8666666666666667
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.9-0.25-1-2",
+      "input": {
+        "raw": 0.9,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0.7511111111111112
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0-1-0.5",
+      "input": {
+        "raw": 0.95,
+        "low": 0,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0.9746794344808963
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0-1-1",
+      "input": {
+        "raw": 0.95,
+        "low": 0,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0.95
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0-1-2",
+      "input": {
+        "raw": 0.95,
+        "low": 0,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0.9025
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0.1-0.9-0.5",
+      "input": {
+        "raw": 0.95,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0.1-0.9-1",
+      "input": {
+        "raw": 0.95,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0.1-0.9-2",
+      "input": {
+        "raw": 0.95,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 2
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0.05-0.75-0.5",
+      "input": {
+        "raw": 0.95,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0.05-0.75-1",
+      "input": {
+        "raw": 0.95,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0.05-0.75-2",
+      "input": {
+        "raw": 0.95,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 2
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0.25-1-0.5",
+      "input": {
+        "raw": 0.95,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 0.9660917830792959
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0.25-1-1",
+      "input": {
+        "raw": 0.95,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 0.9333333333333332
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-0.95-0.25-1-2",
+      "input": {
+        "raw": 0.95,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 0.871111111111111
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0-1-0.5",
+      "input": {
+        "raw": 1,
+        "low": 0,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0-1-1",
+      "input": {
+        "raw": 1,
+        "low": 0,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0-1-2",
+      "input": {
+        "raw": 1,
+        "low": 0,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0.1-0.9-0.5",
+      "input": {
+        "raw": 1,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0.1-0.9-1",
+      "input": {
+        "raw": 1,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0.1-0.9-2",
+      "input": {
+        "raw": 1,
+        "low": 0.1,
+        "high": 0.9,
+        "gamma": 2
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0.05-0.75-0.5",
+      "input": {
+        "raw": 1,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0.05-0.75-1",
+      "input": {
+        "raw": 1,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0.05-0.75-2",
+      "input": {
+        "raw": 1,
+        "low": 0.05,
+        "high": 0.75,
+        "gamma": 2
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0.25-1-0.5",
+      "input": {
+        "raw": 1,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0.25-1-1",
+      "input": {
+        "raw": 1,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "pressure-calibration",
+      "id": "pressure-calibration-1-0.25-1-2",
+      "input": {
+        "raw": 1,
+        "low": 0.25,
+        "high": 1,
+        "gamma": 2
+      },
+      "expected": 1
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-15-0",
+      "input": {
+        "altitudeDegrees": 15,
+        "azimuthDegrees": 0
+      },
+      "expected": [
+        0.9659258262890683,
+        0,
+        0.25881904510252074
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-15-45",
+      "input": {
+        "altitudeDegrees": 15,
+        "azimuthDegrees": 45
+      },
+      "expected": [
+        0.6830127018922194,
+        0.6830127018922193,
+        0.25881904510252074
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-15-90",
+      "input": {
+        "altitudeDegrees": 15,
+        "azimuthDegrees": 90
+      },
+      "expected": [
+        0,
+        0.9659258262890683,
+        0.25881904510252074
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-15-135",
+      "input": {
+        "altitudeDegrees": 15,
+        "azimuthDegrees": 135
+      },
+      "expected": [
+        -0.6830127018922193,
+        0.6830127018922194,
+        0.25881904510252074
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-15-180",
+      "input": {
+        "altitudeDegrees": 15,
+        "azimuthDegrees": 180
+      },
+      "expected": [
+        -0.9659258262890683,
+        0,
+        0.25881904510252074
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-15-225",
+      "input": {
+        "altitudeDegrees": 15,
+        "azimuthDegrees": 225
+      },
+      "expected": [
+        -0.6830127018922195,
+        -0.6830127018922193,
+        0.25881904510252074
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-15-270",
+      "input": {
+        "altitudeDegrees": 15,
+        "azimuthDegrees": 270
+      },
+      "expected": [
+        0,
+        -0.9659258262890683,
+        0.25881904510252074
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-15-315",
+      "input": {
+        "altitudeDegrees": 15,
+        "azimuthDegrees": 315
+      },
+      "expected": [
+        0.6830127018922192,
+        -0.6830127018922195,
+        0.25881904510252074
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-30-0",
+      "input": {
+        "altitudeDegrees": 30,
+        "azimuthDegrees": 0
+      },
+      "expected": [
+        0.8660254037844387,
+        0,
+        0.49999999999999994
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-30-45",
+      "input": {
+        "altitudeDegrees": 30,
+        "azimuthDegrees": 45
+      },
+      "expected": [
+        0.6123724356957946,
+        0.6123724356957945,
+        0.49999999999999994
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-30-90",
+      "input": {
+        "altitudeDegrees": 30,
+        "azimuthDegrees": 90
+      },
+      "expected": [
+        0,
+        0.8660254037844387,
+        0.49999999999999994
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-30-135",
+      "input": {
+        "altitudeDegrees": 30,
+        "azimuthDegrees": 135
+      },
+      "expected": [
+        -0.6123724356957945,
+        0.6123724356957946,
+        0.49999999999999994
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-30-180",
+      "input": {
+        "altitudeDegrees": 30,
+        "azimuthDegrees": 180
+      },
+      "expected": [
+        -0.8660254037844387,
+        0,
+        0.49999999999999994
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-30-225",
+      "input": {
+        "altitudeDegrees": 30,
+        "azimuthDegrees": 225
+      },
+      "expected": [
+        -0.6123724356957947,
+        -0.6123724356957945,
+        0.49999999999999994
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-30-270",
+      "input": {
+        "altitudeDegrees": 30,
+        "azimuthDegrees": 270
+      },
+      "expected": [
+        0,
+        -0.8660254037844387,
+        0.49999999999999994
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-30-315",
+      "input": {
+        "altitudeDegrees": 30,
+        "azimuthDegrees": 315
+      },
+      "expected": [
+        0.6123724356957945,
+        -0.6123724356957947,
+        0.49999999999999994
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-45-0",
+      "input": {
+        "altitudeDegrees": 45,
+        "azimuthDegrees": 0
+      },
+      "expected": [
+        0.7071067811865476,
+        0,
+        0.7071067811865475
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-45-45",
+      "input": {
+        "altitudeDegrees": 45,
+        "azimuthDegrees": 45
+      },
+      "expected": [
+        0.5000000000000001,
+        0.5,
+        0.7071067811865475
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-45-90",
+      "input": {
+        "altitudeDegrees": 45,
+        "azimuthDegrees": 90
+      },
+      "expected": [
+        0,
+        0.7071067811865476,
+        0.7071067811865475
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-45-135",
+      "input": {
+        "altitudeDegrees": 45,
+        "azimuthDegrees": 135
+      },
+      "expected": [
+        -0.5,
+        0.5000000000000001,
+        0.7071067811865475
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-45-180",
+      "input": {
+        "altitudeDegrees": 45,
+        "azimuthDegrees": 180
+      },
+      "expected": [
+        -0.7071067811865476,
+        0,
+        0.7071067811865475
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-45-225",
+      "input": {
+        "altitudeDegrees": 45,
+        "azimuthDegrees": 225
+      },
+      "expected": [
+        -0.5000000000000001,
+        -0.5,
+        0.7071067811865475
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-45-270",
+      "input": {
+        "altitudeDegrees": 45,
+        "azimuthDegrees": 270
+      },
+      "expected": [
+        0,
+        -0.7071067811865476,
+        0.7071067811865475
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-45-315",
+      "input": {
+        "altitudeDegrees": 45,
+        "azimuthDegrees": 315
+      },
+      "expected": [
+        0.4999999999999999,
+        -0.5000000000000001,
+        0.7071067811865475
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-60-0",
+      "input": {
+        "altitudeDegrees": 60,
+        "azimuthDegrees": 0
+      },
+      "expected": [
+        0.5000000000000001,
+        0,
+        0.8660254037844386
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-60-45",
+      "input": {
+        "altitudeDegrees": 60,
+        "azimuthDegrees": 45
+      },
+      "expected": [
+        0.35355339059327384,
+        0.3535533905932738,
+        0.8660254037844386
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-60-90",
+      "input": {
+        "altitudeDegrees": 60,
+        "azimuthDegrees": 90
+      },
+      "expected": [
+        0,
+        0.5000000000000001,
+        0.8660254037844386
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-60-135",
+      "input": {
+        "altitudeDegrees": 60,
+        "azimuthDegrees": 135
+      },
+      "expected": [
+        -0.3535533905932738,
+        0.35355339059327384,
+        0.8660254037844386
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-60-180",
+      "input": {
+        "altitudeDegrees": 60,
+        "azimuthDegrees": 180
+      },
+      "expected": [
+        -0.5000000000000001,
+        0,
+        0.8660254037844386
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-60-225",
+      "input": {
+        "altitudeDegrees": 60,
+        "azimuthDegrees": 225
+      },
+      "expected": [
+        -0.3535533905932739,
+        -0.3535533905932738,
+        0.8660254037844386
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-60-270",
+      "input": {
+        "altitudeDegrees": 60,
+        "azimuthDegrees": 270
+      },
+      "expected": [
+        0,
+        -0.5000000000000001,
+        0.8660254037844386
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-60-315",
+      "input": {
+        "altitudeDegrees": 60,
+        "azimuthDegrees": 315
+      },
+      "expected": [
+        0.35355339059327373,
+        -0.3535533905932739,
+        0.8660254037844386
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-75-0",
+      "input": {
+        "altitudeDegrees": 75,
+        "azimuthDegrees": 0
+      },
+      "expected": [
+        0.25881904510252074,
+        0,
+        0.9659258262890683
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-75-45",
+      "input": {
+        "altitudeDegrees": 75,
+        "azimuthDegrees": 45
+      },
+      "expected": [
+        0.18301270189221933,
+        0.1830127018922193,
+        0.9659258262890683
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-75-90",
+      "input": {
+        "altitudeDegrees": 75,
+        "azimuthDegrees": 90
+      },
+      "expected": [
+        0,
+        0.25881904510252074,
+        0.9659258262890683
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-75-135",
+      "input": {
+        "altitudeDegrees": 75,
+        "azimuthDegrees": 135
+      },
+      "expected": [
+        -0.1830127018922193,
+        0.18301270189221933,
+        0.9659258262890683
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-75-180",
+      "input": {
+        "altitudeDegrees": 75,
+        "azimuthDegrees": 180
+      },
+      "expected": [
+        -0.25881904510252074,
+        0,
+        0.9659258262890683
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-75-225",
+      "input": {
+        "altitudeDegrees": 75,
+        "azimuthDegrees": 225
+      },
+      "expected": [
+        -0.18301270189221935,
+        -0.1830127018922193,
+        0.9659258262890683
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-75-270",
+      "input": {
+        "altitudeDegrees": 75,
+        "azimuthDegrees": 270
+      },
+      "expected": [
+        0,
+        -0.25881904510252074,
+        0.9659258262890683
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-75-315",
+      "input": {
+        "altitudeDegrees": 75,
+        "azimuthDegrees": 315
+      },
+      "expected": [
+        0.18301270189221927,
+        -0.18301270189221935,
+        0.9659258262890683
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-90-0",
+      "input": {
+        "altitudeDegrees": 90,
+        "azimuthDegrees": 0
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-90-45",
+      "input": {
+        "altitudeDegrees": 90,
+        "azimuthDegrees": 45
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-90-90",
+      "input": {
+        "altitudeDegrees": 90,
+        "azimuthDegrees": 90
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-90-135",
+      "input": {
+        "altitudeDegrees": 90,
+        "azimuthDegrees": 135
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-90-180",
+      "input": {
+        "altitudeDegrees": 90,
+        "azimuthDegrees": 180
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-90-225",
+      "input": {
+        "altitudeDegrees": 90,
+        "azimuthDegrees": 225
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-90-270",
+      "input": {
+        "altitudeDegrees": 90,
+        "azimuthDegrees": 270
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "pen-orientation",
+      "id": "pen-orientation-90-315",
+      "input": {
+        "altitudeDegrees": 90,
+        "azimuthDegrees": 315
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-0-1-100",
+      "input": {
+        "distance": 0,
+        "deltaMs": 1,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 0,
+        "normalized": 0,
+        "inverse": 1
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-0-1-500",
+      "input": {
+        "distance": 0,
+        "deltaMs": 1,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 0,
+        "normalized": 0,
+        "inverse": 1
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-0-4-100",
+      "input": {
+        "distance": 0,
+        "deltaMs": 4,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 0,
+        "normalized": 0,
+        "inverse": 1
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-0-4-500",
+      "input": {
+        "distance": 0,
+        "deltaMs": 4,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 0,
+        "normalized": 0,
+        "inverse": 1
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-0-10-100",
+      "input": {
+        "distance": 0,
+        "deltaMs": 10,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 0,
+        "normalized": 0,
+        "inverse": 1
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-0-10-500",
+      "input": {
+        "distance": 0,
+        "deltaMs": 10,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 0,
+        "normalized": 0,
+        "inverse": 1
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-0-50-100",
+      "input": {
+        "distance": 0,
+        "deltaMs": 50,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 0,
+        "normalized": 0,
+        "inverse": 1
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-0-50-500",
+      "input": {
+        "distance": 0,
+        "deltaMs": 50,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 0,
+        "normalized": 0,
+        "inverse": 1
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-0-100-100",
+      "input": {
+        "distance": 0,
+        "deltaMs": 100,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 0,
+        "normalized": 0,
+        "inverse": 1
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-0-100-500",
+      "input": {
+        "distance": 0,
+        "deltaMs": 100,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 0,
+        "normalized": 0,
+        "inverse": 1
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-1-1-100",
+      "input": {
+        "distance": 1,
+        "deltaMs": 1,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 1000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-1-1-500",
+      "input": {
+        "distance": 1,
+        "deltaMs": 1,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 1000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-1-4-100",
+      "input": {
+        "distance": 1,
+        "deltaMs": 4,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 250,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-1-4-500",
+      "input": {
+        "distance": 1,
+        "deltaMs": 4,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 250,
+        "normalized": 0.5,
+        "inverse": 0.5
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-1-10-100",
+      "input": {
+        "distance": 1,
+        "deltaMs": 10,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 100,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-1-10-500",
+      "input": {
+        "distance": 1,
+        "deltaMs": 10,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 100,
+        "normalized": 0.2,
+        "inverse": 0.8
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-1-50-100",
+      "input": {
+        "distance": 1,
+        "deltaMs": 50,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 20,
+        "normalized": 0.2,
+        "inverse": 0.8
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-1-50-500",
+      "input": {
+        "distance": 1,
+        "deltaMs": 50,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 20,
+        "normalized": 0.04,
+        "inverse": 0.96
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-1-100-100",
+      "input": {
+        "distance": 1,
+        "deltaMs": 100,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 10,
+        "normalized": 0.1,
+        "inverse": 0.9
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-1-100-500",
+      "input": {
+        "distance": 1,
+        "deltaMs": 100,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 10,
+        "normalized": 0.02,
+        "inverse": 0.98
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-10-1-100",
+      "input": {
+        "distance": 10,
+        "deltaMs": 1,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 10000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-10-1-500",
+      "input": {
+        "distance": 10,
+        "deltaMs": 1,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 10000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-10-4-100",
+      "input": {
+        "distance": 10,
+        "deltaMs": 4,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 2500,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-10-4-500",
+      "input": {
+        "distance": 10,
+        "deltaMs": 4,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 2500,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-10-10-100",
+      "input": {
+        "distance": 10,
+        "deltaMs": 10,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 1000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-10-10-500",
+      "input": {
+        "distance": 10,
+        "deltaMs": 10,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 1000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-10-50-100",
+      "input": {
+        "distance": 10,
+        "deltaMs": 50,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 200,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-10-50-500",
+      "input": {
+        "distance": 10,
+        "deltaMs": 50,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 200,
+        "normalized": 0.4,
+        "inverse": 0.6
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-10-100-100",
+      "input": {
+        "distance": 10,
+        "deltaMs": 100,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 100,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-10-100-500",
+      "input": {
+        "distance": 10,
+        "deltaMs": 100,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 100,
+        "normalized": 0.2,
+        "inverse": 0.8
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-50-1-100",
+      "input": {
+        "distance": 50,
+        "deltaMs": 1,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 50000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-50-1-500",
+      "input": {
+        "distance": 50,
+        "deltaMs": 1,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 50000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-50-4-100",
+      "input": {
+        "distance": 50,
+        "deltaMs": 4,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 12500,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-50-4-500",
+      "input": {
+        "distance": 50,
+        "deltaMs": 4,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 12500,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-50-10-100",
+      "input": {
+        "distance": 50,
+        "deltaMs": 10,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 5000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-50-10-500",
+      "input": {
+        "distance": 50,
+        "deltaMs": 10,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 5000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-50-50-100",
+      "input": {
+        "distance": 50,
+        "deltaMs": 50,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 1000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-50-50-500",
+      "input": {
+        "distance": 50,
+        "deltaMs": 50,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 1000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-50-100-100",
+      "input": {
+        "distance": 50,
+        "deltaMs": 100,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 500,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-50-100-500",
+      "input": {
+        "distance": 50,
+        "deltaMs": 100,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 500,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-100-1-100",
+      "input": {
+        "distance": 100,
+        "deltaMs": 1,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 100000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-100-1-500",
+      "input": {
+        "distance": 100,
+        "deltaMs": 1,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 100000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-100-4-100",
+      "input": {
+        "distance": 100,
+        "deltaMs": 4,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 25000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-100-4-500",
+      "input": {
+        "distance": 100,
+        "deltaMs": 4,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 25000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-100-10-100",
+      "input": {
+        "distance": 100,
+        "deltaMs": 10,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 10000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-100-10-500",
+      "input": {
+        "distance": 100,
+        "deltaMs": 10,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 10000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-100-50-100",
+      "input": {
+        "distance": 100,
+        "deltaMs": 50,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 2000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-100-50-500",
+      "input": {
+        "distance": 100,
+        "deltaMs": 50,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 2000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-100-100-100",
+      "input": {
+        "distance": 100,
+        "deltaMs": 100,
+        "referenceSpeed": 100
+      },
+      "expected": {
+        "speed": 1000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "velocity-response",
+      "id": "velocity-response-100-100-500",
+      "input": {
+        "distance": 100,
+        "deltaMs": 100,
+        "referenceSpeed": 500
+      },
+      "expected": {
+        "speed": 1000,
+        "normalized": 1,
+        "inverse": 0
+      }
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-0-1",
+      "input": {
+        "start": [
+          0,
+          0,
+          0
+        ],
+        "end": [
+          10,
+          20,
+          1
+        ],
+        "steps": 1
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          20,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-0-2",
+      "input": {
+        "start": [
+          0,
+          0,
+          0
+        ],
+        "end": [
+          10,
+          20,
+          1
+        ],
+        "steps": 2
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          10,
+          0.5
+        ],
+        [
+          10,
+          20,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-0-4",
+      "input": {
+        "start": [
+          0,
+          0,
+          0
+        ],
+        "end": [
+          10,
+          20,
+          1
+        ],
+        "steps": 4
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2.5,
+          5,
+          0.25
+        ],
+        [
+          5,
+          10,
+          0.5
+        ],
+        [
+          7.5,
+          15,
+          0.75
+        ],
+        [
+          10,
+          20,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-0-8",
+      "input": {
+        "start": [
+          0,
+          0,
+          0
+        ],
+        "end": [
+          10,
+          20,
+          1
+        ],
+        "steps": 8
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1.25,
+          2.5,
+          0.125
+        ],
+        [
+          2.5,
+          5,
+          0.25
+        ],
+        [
+          3.75,
+          7.5,
+          0.375
+        ],
+        [
+          5,
+          10,
+          0.5
+        ],
+        [
+          6.25,
+          12.5,
+          0.625
+        ],
+        [
+          7.5,
+          15,
+          0.75
+        ],
+        [
+          8.75,
+          17.5,
+          0.875
+        ],
+        [
+          10,
+          20,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-0-16",
+      "input": {
+        "start": [
+          0,
+          0,
+          0
+        ],
+        "end": [
+          10,
+          20,
+          1
+        ],
+        "steps": 16
+      },
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.625,
+          1.25,
+          0.0625
+        ],
+        [
+          1.25,
+          2.5,
+          0.125
+        ],
+        [
+          1.875,
+          3.75,
+          0.1875
+        ],
+        [
+          2.5,
+          5,
+          0.25
+        ],
+        [
+          3.125,
+          6.25,
+          0.3125
+        ],
+        [
+          3.75,
+          7.5,
+          0.375
+        ],
+        [
+          4.375,
+          8.75,
+          0.4375
+        ],
+        [
+          5,
+          10,
+          0.5
+        ],
+        [
+          5.625,
+          11.25,
+          0.5625
+        ],
+        [
+          6.25,
+          12.5,
+          0.625
+        ],
+        [
+          6.875,
+          13.75,
+          0.6875
+        ],
+        [
+          7.5,
+          15,
+          0.75
+        ],
+        [
+          8.125,
+          16.25,
+          0.8125
+        ],
+        [
+          8.75,
+          17.5,
+          0.875
+        ],
+        [
+          9.375,
+          18.75,
+          0.9375
+        ],
+        [
+          10,
+          20,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-1-1",
+      "input": {
+        "start": [
+          5,
+          -5,
+          0.25
+        ],
+        "end": [
+          5,
+          5,
+          0.75
+        ],
+        "steps": 1
+      },
+      "expected": [
+        [
+          5,
+          -5,
+          0.25
+        ],
+        [
+          5,
+          5,
+          0.75
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-1-2",
+      "input": {
+        "start": [
+          5,
+          -5,
+          0.25
+        ],
+        "end": [
+          5,
+          5,
+          0.75
+        ],
+        "steps": 2
+      },
+      "expected": [
+        [
+          5,
+          -5,
+          0.25
+        ],
+        [
+          5,
+          0,
+          0.5
+        ],
+        [
+          5,
+          5,
+          0.75
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-1-4",
+      "input": {
+        "start": [
+          5,
+          -5,
+          0.25
+        ],
+        "end": [
+          5,
+          5,
+          0.75
+        ],
+        "steps": 4
+      },
+      "expected": [
+        [
+          5,
+          -5,
+          0.25
+        ],
+        [
+          5,
+          -2.5,
+          0.375
+        ],
+        [
+          5,
+          0,
+          0.5
+        ],
+        [
+          5,
+          2.5,
+          0.625
+        ],
+        [
+          5,
+          5,
+          0.75
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-1-8",
+      "input": {
+        "start": [
+          5,
+          -5,
+          0.25
+        ],
+        "end": [
+          5,
+          5,
+          0.75
+        ],
+        "steps": 8
+      },
+      "expected": [
+        [
+          5,
+          -5,
+          0.25
+        ],
+        [
+          5,
+          -3.75,
+          0.3125
+        ],
+        [
+          5,
+          -2.5,
+          0.375
+        ],
+        [
+          5,
+          -1.25,
+          0.4375
+        ],
+        [
+          5,
+          0,
+          0.5
+        ],
+        [
+          5,
+          1.25,
+          0.5625
+        ],
+        [
+          5,
+          2.5,
+          0.625
+        ],
+        [
+          5,
+          3.75,
+          0.6875
+        ],
+        [
+          5,
+          5,
+          0.75
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-1-16",
+      "input": {
+        "start": [
+          5,
+          -5,
+          0.25
+        ],
+        "end": [
+          5,
+          5,
+          0.75
+        ],
+        "steps": 16
+      },
+      "expected": [
+        [
+          5,
+          -5,
+          0.25
+        ],
+        [
+          5,
+          -4.375,
+          0.28125
+        ],
+        [
+          5,
+          -3.75,
+          0.3125
+        ],
+        [
+          5,
+          -3.125,
+          0.34375
+        ],
+        [
+          5,
+          -2.5,
+          0.375
+        ],
+        [
+          5,
+          -1.875,
+          0.40625
+        ],
+        [
+          5,
+          -1.25,
+          0.4375
+        ],
+        [
+          5,
+          -0.625,
+          0.46875
+        ],
+        [
+          5,
+          0,
+          0.5
+        ],
+        [
+          5,
+          0.625,
+          0.53125
+        ],
+        [
+          5,
+          1.25,
+          0.5625
+        ],
+        [
+          5,
+          1.875,
+          0.59375
+        ],
+        [
+          5,
+          2.5,
+          0.625
+        ],
+        [
+          5,
+          3.125,
+          0.65625
+        ],
+        [
+          5,
+          3.75,
+          0.6875
+        ],
+        [
+          5,
+          4.375,
+          0.71875
+        ],
+        [
+          5,
+          5,
+          0.75
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-2-1",
+      "input": {
+        "start": [
+          2,
+          2,
+          1
+        ],
+        "end": [
+          2,
+          2,
+          0
+        ],
+        "steps": 1
+      },
+      "expected": [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-2-2",
+      "input": {
+        "start": [
+          2,
+          2,
+          1
+        ],
+        "end": [
+          2,
+          2,
+          0
+        ],
+        "steps": 2
+      },
+      "expected": [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          0.5
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-2-4",
+      "input": {
+        "start": [
+          2,
+          2,
+          1
+        ],
+        "end": [
+          2,
+          2,
+          0
+        ],
+        "steps": 4
+      },
+      "expected": [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          0.75
+        ],
+        [
+          2,
+          2,
+          0.5
+        ],
+        [
+          2,
+          2,
+          0.25
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-2-8",
+      "input": {
+        "start": [
+          2,
+          2,
+          1
+        ],
+        "end": [
+          2,
+          2,
+          0
+        ],
+        "steps": 8
+      },
+      "expected": [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          0.875
+        ],
+        [
+          2,
+          2,
+          0.75
+        ],
+        [
+          2,
+          2,
+          0.625
+        ],
+        [
+          2,
+          2,
+          0.5
+        ],
+        [
+          2,
+          2,
+          0.375
+        ],
+        [
+          2,
+          2,
+          0.25
+        ],
+        [
+          2,
+          2,
+          0.125
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-2-16",
+      "input": {
+        "start": [
+          2,
+          2,
+          1
+        ],
+        "end": [
+          2,
+          2,
+          0
+        ],
+        "steps": 16
+      },
+      "expected": [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          0.9375
+        ],
+        [
+          2,
+          2,
+          0.875
+        ],
+        [
+          2,
+          2,
+          0.8125
+        ],
+        [
+          2,
+          2,
+          0.75
+        ],
+        [
+          2,
+          2,
+          0.6875
+        ],
+        [
+          2,
+          2,
+          0.625
+        ],
+        [
+          2,
+          2,
+          0.5625
+        ],
+        [
+          2,
+          2,
+          0.5
+        ],
+        [
+          2,
+          2,
+          0.4375
+        ],
+        [
+          2,
+          2,
+          0.375
+        ],
+        [
+          2,
+          2,
+          0.3125
+        ],
+        [
+          2,
+          2,
+          0.25
+        ],
+        [
+          2,
+          2,
+          0.1875
+        ],
+        [
+          2,
+          2,
+          0.125
+        ],
+        [
+          2,
+          2,
+          0.0625
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-3-1",
+      "input": {
+        "start": [
+          100,
+          200,
+          0.5
+        ],
+        "end": [
+          0,
+          0,
+          0.5
+        ],
+        "steps": 1
+      },
+      "expected": [
+        [
+          100,
+          200,
+          0.5
+        ],
+        [
+          0,
+          0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-3-2",
+      "input": {
+        "start": [
+          100,
+          200,
+          0.5
+        ],
+        "end": [
+          0,
+          0,
+          0.5
+        ],
+        "steps": 2
+      },
+      "expected": [
+        [
+          100,
+          200,
+          0.5
+        ],
+        [
+          50,
+          100,
+          0.5
+        ],
+        [
+          0,
+          0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-3-4",
+      "input": {
+        "start": [
+          100,
+          200,
+          0.5
+        ],
+        "end": [
+          0,
+          0,
+          0.5
+        ],
+        "steps": 4
+      },
+      "expected": [
+        [
+          100,
+          200,
+          0.5
+        ],
+        [
+          75,
+          150,
+          0.5
+        ],
+        [
+          50,
+          100,
+          0.5
+        ],
+        [
+          25,
+          50,
+          0.5
+        ],
+        [
+          0,
+          0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-3-8",
+      "input": {
+        "start": [
+          100,
+          200,
+          0.5
+        ],
+        "end": [
+          0,
+          0,
+          0.5
+        ],
+        "steps": 8
+      },
+      "expected": [
+        [
+          100,
+          200,
+          0.5
+        ],
+        [
+          87.5,
+          175,
+          0.5
+        ],
+        [
+          75,
+          150,
+          0.5
+        ],
+        [
+          62.5,
+          125,
+          0.5
+        ],
+        [
+          50,
+          100,
+          0.5
+        ],
+        [
+          37.5,
+          75,
+          0.5
+        ],
+        [
+          25,
+          50,
+          0.5
+        ],
+        [
+          12.5,
+          25,
+          0.5
+        ],
+        [
+          0,
+          0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "category": "stroke-interpolation",
+      "id": "stroke-interpolation-3-16",
+      "input": {
+        "start": [
+          100,
+          200,
+          0.5
+        ],
+        "end": [
+          0,
+          0,
+          0.5
+        ],
+        "steps": 16
+      },
+      "expected": [
+        [
+          100,
+          200,
+          0.5
+        ],
+        [
+          93.75,
+          187.5,
+          0.5
+        ],
+        [
+          87.5,
+          175,
+          0.5
+        ],
+        [
+          81.25,
+          162.5,
+          0.5
+        ],
+        [
+          75,
+          150,
+          0.5
+        ],
+        [
+          68.75,
+          137.5,
+          0.5
+        ],
+        [
+          62.5,
+          125,
+          0.5
+        ],
+        [
+          56.25,
+          112.5,
+          0.5
+        ],
+        [
+          50,
+          100,
+          0.5
+        ],
+        [
+          43.75,
+          87.5,
+          0.5
+        ],
+        [
+          37.5,
+          75,
+          0.5
+        ],
+        [
+          31.25,
+          62.5,
+          0.5
+        ],
+        [
+          25,
+          50,
+          0.5
+        ],
+        [
+          18.75,
+          37.5,
+          0.5
+        ],
+        [
+          12.5,
+          25,
+          0.5
+        ],
+        [
+          6.25,
+          12.5,
+          0.5
+        ],
+        [
+          0,
+          0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-0.25-0,0",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          20,
+          -30
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-0.25-0.25,0.75",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          20.0625,
+          -29.8125
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-0.25-100,200",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          45,
+          20
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-0.25-1920,1080",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          500,
+          240
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-1-0,0",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          20,
+          -30
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-1-0.25,0.75",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          20.25,
+          -29.25
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-1-100,200",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          120,
+          170
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-1-1920,1080",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          1940,
+          1050
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-4-0,0",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          20,
+          -30
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-4-0.25,0.75",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          21,
+          -27
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-4-100,200",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          420,
+          770
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1-4-1920,1080",
+      "input": {
+        "deviceScale": 1,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          7700,
+          4290
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-0.25-0,0",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          25,
+          -37.5
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-0.25-0.25,0.75",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          25.078125,
+          -37.265625
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-0.25-100,200",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          56.25,
+          25
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-0.25-1920,1080",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          625,
+          300
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-1-0,0",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          25,
+          -37.5
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-1-0.25,0.75",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          25.3125,
+          -36.5625
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-1-100,200",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          150,
+          212.5
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-1-1920,1080",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          2425,
+          1312.5
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-4-0,0",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          25,
+          -37.5
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-4-0.25,0.75",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          26.25,
+          -33.75
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-4-100,200",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          525,
+          962.5
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.25-4-1920,1080",
+      "input": {
+        "deviceScale": 1.25,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          9625,
+          5362.5
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-0.25-0,0",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          30,
+          -45
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-0.25-0.25,0.75",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          30.09375,
+          -44.71875
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-0.25-100,200",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          67.5,
+          30
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-0.25-1920,1080",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          750,
+          360
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-1-0,0",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          30,
+          -45
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-1-0.25,0.75",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          30.375,
+          -43.875
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-1-100,200",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          180,
+          255
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-1-1920,1080",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          2910,
+          1575
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-4-0,0",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          30,
+          -45
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-4-0.25,0.75",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          31.5,
+          -40.5
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-4-100,200",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          630,
+          1155
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.5-4-1920,1080",
+      "input": {
+        "deviceScale": 1.5,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          11550,
+          6435
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-0.25-0,0",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          35,
+          -52.5
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-0.25-0.25,0.75",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          35.109375,
+          -52.171875
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-0.25-100,200",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          78.75,
+          35
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-0.25-1920,1080",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          875,
+          420
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-1-0,0",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          35,
+          -52.5
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-1-0.25,0.75",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          35.4375,
+          -51.1875
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-1-100,200",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          210,
+          297.5
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-1-1920,1080",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          3395,
+          1837.5
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-4-0,0",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          35,
+          -52.5
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-4-0.25,0.75",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          36.75,
+          -47.25
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-4-100,200",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          735,
+          1347.5
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-1.75-4-1920,1080",
+      "input": {
+        "deviceScale": 1.75,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          13475,
+          7507.5
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-0.25-0,0",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          40,
+          -60
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-0.25-0.25,0.75",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          40.125,
+          -59.625
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-0.25-100,200",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          90,
+          40
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-0.25-1920,1080",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          1000,
+          480
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-1-0,0",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          40,
+          -60
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-1-0.25,0.75",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          40.5,
+          -58.5
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-1-100,200",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          240,
+          340
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-1-1920,1080",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          3880,
+          2100
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-4-0,0",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          40,
+          -60
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-4-0.25,0.75",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          42,
+          -54
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-4-100,200",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          840,
+          1540
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2-4-1920,1080",
+      "input": {
+        "deviceScale": 2,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          15400,
+          8580
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-0.25-0,0",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          50,
+          -75
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-0.25-0.25,0.75",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          50.15625,
+          -74.53125
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-0.25-100,200",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          112.5,
+          50
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-0.25-1920,1080",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          1250,
+          600
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-1-0,0",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          50,
+          -75
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-1-0.25,0.75",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          50.625,
+          -73.125
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-1-100,200",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          300,
+          425
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-1-1920,1080",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          4850,
+          2625
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-4-0,0",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          50,
+          -75
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-4-0.25,0.75",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          52.5,
+          -67.5
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-4-100,200",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          1050,
+          1925
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-2.5-4-1920,1080",
+      "input": {
+        "deviceScale": 2.5,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          19250,
+          10725
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-0.25-0,0",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          60,
+          -90
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-0.25-0.25,0.75",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          60.1875,
+          -89.4375
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-0.25-100,200",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          135,
+          60
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-0.25-1920,1080",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 0.25,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          1500,
+          720
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-1-0,0",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          60,
+          -90
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-1-0.25,0.75",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          60.75,
+          -87.75
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-1-100,200",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          360,
+          510
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-1-1920,1080",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 1,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          5820,
+          3150
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-4-0,0",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "physical": [
+          60,
+          -90
+        ],
+        "restored": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-4-0.25,0.75",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          0.25,
+          0.75
+        ]
+      },
+      "expected": {
+        "physical": [
+          63,
+          -81
+        ],
+        "restored": [
+          0.25,
+          0.75
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-4-100,200",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          100,
+          200
+        ]
+      },
+      "expected": {
+        "physical": [
+          1260,
+          2310
+        ],
+        "restored": [
+          100,
+          200
+        ]
+      }
+    },
+    {
+      "category": "dpi-mapping",
+      "id": "dpi-mapping-3-4-1920,1080",
+      "input": {
+        "deviceScale": 3,
+        "zoom": 4,
+        "pan": [
+          20,
+          -30
+        ],
+        "documentPoint": [
+          1920,
+          1080
+        ]
+      },
+      "expected": {
+        "physical": [
+          23100,
+          12870
+        ],
+        "restored": [
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-0-0.25",
+      "input": {
+        "angles": [
+          359,
+          1,
+          2
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        359,
+        359.5,
+        0.125
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-0-0.5",
+      "input": {
+        "angles": [
+          359,
+          1,
+          2
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        359,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-0-0.75",
+      "input": {
+        "angles": [
+          359,
+          1,
+          2
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        359,
+        0.5,
+        1.625
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-0-1",
+      "input": {
+        "angles": [
+          359,
+          1,
+          2
+        ],
+        "weight": 1
+      },
+      "expected": [
+        359,
+        1,
+        2
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-1-0.25",
+      "input": {
+        "angles": [
+          1,
+          359,
+          358
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        1,
+        0.5,
+        359.875
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-1-0.5",
+      "input": {
+        "angles": [
+          1,
+          359,
+          358
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        1,
+        0,
+        359
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-1-0.75",
+      "input": {
+        "angles": [
+          1,
+          359,
+          358
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        1,
+        359.5,
+        358.375
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-1-1",
+      "input": {
+        "angles": [
+          1,
+          359,
+          358
+        ],
+        "weight": 1
+      },
+      "expected": [
+        1,
+        359,
+        358
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-2-0.25",
+      "input": {
+        "angles": [
+          0,
+          180,
+          0
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        0,
+        315,
+        326.25
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-2-0.5",
+      "input": {
+        "angles": [
+          0,
+          180,
+          0
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        0,
+        270,
+        315
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-2-0.75",
+      "input": {
+        "angles": [
+          0,
+          180,
+          0
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        0,
+        225,
+        326.25
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-2-1",
+      "input": {
+        "angles": [
+          0,
+          180,
+          0
+        ],
+        "weight": 1
+      },
+      "expected": [
+        0,
+        180,
+        0
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-3-0.25",
+      "input": {
+        "angles": [
+          45,
+          45,
+          45
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        45,
+        45,
+        45
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-3-0.5",
+      "input": {
+        "angles": [
+          45,
+          45,
+          45
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        45,
+        45,
+        45
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-3-0.75",
+      "input": {
+        "angles": [
+          45,
+          45,
+          45
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        45,
+        45,
+        45
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-3-1",
+      "input": {
+        "angles": [
+          45,
+          45,
+          45
+        ],
+        "weight": 1
+      },
+      "expected": [
+        45,
+        45,
+        45
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-4-0.25",
+      "input": {
+        "angles": [
+          90,
+          270,
+          90
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        90,
+        45,
+        56.25
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-4-0.5",
+      "input": {
+        "angles": [
+          90,
+          270,
+          90
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        90,
+        0,
+        45
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-4-0.75",
+      "input": {
+        "angles": [
+          90,
+          270,
+          90
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        90,
+        315,
+        56.25
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-4-1",
+      "input": {
+        "angles": [
+          90,
+          270,
+          90
+        ],
+        "weight": 1
+      },
+      "expected": [
+        90,
+        270,
+        90
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-5-0.25",
+      "input": {
+        "angles": [
+          350,
+          10,
+          350
+        ],
+        "weight": 0.25
+      },
+      "expected": [
+        350,
+        355,
+        353.75
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-5-0.5",
+      "input": {
+        "angles": [
+          350,
+          10,
+          350
+        ],
+        "weight": 0.5
+      },
+      "expected": [
+        350,
+        0,
+        355
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-5-0.75",
+      "input": {
+        "angles": [
+          350,
+          10,
+          350
+        ],
+        "weight": 0.75
+      },
+      "expected": [
+        350,
+        5,
+        353.75
+      ]
+    },
+    {
+      "category": "angle-smoothing",
+      "id": "angle-smoothing-5-1",
+      "input": {
+        "angles": [
+          350,
+          10,
+          350
+        ],
+        "weight": 1
+      },
+      "expected": [
+        350,
+        10,
+        350
+      ]
+    }
+  ]
+}
