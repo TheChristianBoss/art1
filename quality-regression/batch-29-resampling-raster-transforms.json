@@ -1,0 +1,3605 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results.",
+  "interpretation": {
+    "resize": "One-dimensional scalar resampling with pixel-center mapping, clamped borders, nearest ties toward larger index, linear interpolation, or Catmull-Rom cubic (a=-0.5) with output clamped to [0,255]. No integer quantization, antialias prefilter or color transfer. Two-dimensional separable resampling is not tested here.",
+    "orthogonal-transform": "Exact discrete raster permutations on rectangular images, row-major y-down coordinates, clockwise rotations; preserve every pixel exactly.",
+    "pivot-rotation": "Continuous coordinate rotation about arbitrary pivot, positive angle counterclockwise in mathematical y-up coordinates; not a raster reconstruction test."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "resize": 24,
+    "orthogonal-transform": 60,
+    "pivot-rotation": 56
+  },
+  "cases": [
+    {
+      "category": "resize",
+      "id": "resize-1-nearest",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 1,
+        "mode": "nearest"
+      },
+      "expected": [
+        128
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-1-linear",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 1,
+        "mode": "linear"
+      },
+      "expected": [
+        80
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-1-cubic",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 1,
+        "mode": "cubic"
+      },
+      "expected": [
+        74.0625
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-2-nearest",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 2,
+        "mode": "nearest"
+      },
+      "expected": [
+        32,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-2-linear",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 2,
+        "mode": "linear"
+      },
+      "expected": [
+        16,
+        191.5
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-2-cubic",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 2,
+        "mode": "cubic"
+      },
+      "expected": [
+        10,
+        197.5
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-3-nearest",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 3,
+        "mode": "nearest"
+      },
+      "expected": [
+        0,
+        128,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-3-linear",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 3,
+        "mode": "linear"
+      },
+      "expected": [
+        5.333333333333332,
+        80,
+        233.83333333333334
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-3-cubic",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 3,
+        "mode": "cubic"
+      },
+      "expected": [
+        2.74074074074074,
+        74.0625,
+        240.82407407407413
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-4-nearest",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 4,
+        "mode": "nearest"
+      },
+      "expected": [
+        0,
+        32,
+        128,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-4-linear",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 4,
+        "mode": "linear"
+      },
+      "expected": [
+        0,
+        32,
+        128,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-4-cubic",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 4,
+        "mode": "cubic"
+      },
+      "expected": [
+        0,
+        32,
+        128,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-5-nearest",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 5,
+        "mode": "nearest"
+      },
+      "expected": [
+        0,
+        32,
+        128,
+        128,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-5-linear",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 5,
+        "mode": "linear"
+      },
+      "expected": [
+        0,
+        22.4,
+        80,
+        166.09999999999997,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-5-cubic",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 5,
+        "mode": "cubic"
+      },
+      "expected": [
+        0,
+        16.688,
+        74.0625,
+        167.82199999999997,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-7-nearest",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 7,
+        "mode": "nearest"
+      },
+      "expected": [
+        0,
+        0,
+        32,
+        128,
+        128,
+        255,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-7-linear",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 7,
+        "mode": "linear"
+      },
+      "expected": [
+        0,
+        11.428571428571427,
+        29.714285714285715,
+        80,
+        137.07142857142858,
+        209.64285714285714,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-7-cubic",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 7,
+        "mode": "cubic"
+      },
+      "expected": [
+        0,
+        6.443148688046646,
+        27.667638483965014,
+        74.0625,
+        136.41763848396502,
+        217.7441690962099,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-8-nearest",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 8,
+        "mode": "nearest"
+      },
+      "expected": [
+        0,
+        0,
+        32,
+        32,
+        128,
+        128,
+        255,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-8-linear",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 8,
+        "mode": "linear"
+      },
+      "expected": [
+        0,
+        8,
+        24,
+        56,
+        104,
+        159.75,
+        223.25,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-8-cubic",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 8,
+        "mode": "cubic"
+      },
+      "expected": [
+        0,
+        4.25,
+        18.75,
+        50.7734375,
+        100.3203125,
+        160.546875,
+        231.453125,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-13-nearest",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 13,
+        "mode": "nearest"
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        32,
+        32,
+        32,
+        128,
+        128,
+        128,
+        128,
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-13-linear",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 13,
+        "mode": "linear"
+      },
+      "expected": [
+        0,
+        0,
+        8.615384615384617,
+        18.46153846153846,
+        28.307692307692307,
+        50.46153846153846,
+        80,
+        109.53846153846152,
+        142.65384615384616,
+        181.73076923076923,
+        220.80769230769232,
+        255,
+        255
+      ]
+    },
+    {
+      "category": "resize",
+      "id": "resize-13-cubic",
+      "input": {
+        "samples": [
+          0,
+          32,
+          128,
+          255
+        ],
+        "destinationLength": 13,
+        "mode": "cubic"
+      },
+      "expected": [
+        0,
+        0,
+        4.6199362767410115,
+        12.303140646335912,
+        25.22985889849795,
+        45.98398384160218,
+        74.0625,
+        106.63805757851614,
+        142.0021620391443,
+        186.10548475193443,
+        229.1164087391898,
+        255,
+        255
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-1-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-1-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-1-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-1-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-1-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-2-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-2-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-2-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-2-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-2-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-4-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-4-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-4-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          3,
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-4-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-1-4-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-1-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-1-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-1-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-1-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-1-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-2-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-2-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-2-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-2-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-2-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-4-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-4-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          6,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-4-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          6,
+          4,
+          2,
+          0
+        ],
+        [
+          7,
+          5,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-4-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          7,
+          6
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-2-4-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          1,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-1-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-1-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-1-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-1-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-1-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-2-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-2-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-2-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-2-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-2-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-4-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          8,
+          7,
+          6
+        ],
+        [
+          11,
+          10,
+          9
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-4-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-4-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          9,
+          6,
+          3,
+          0
+        ],
+        [
+          10,
+          7,
+          4,
+          1
+        ],
+        [
+          11,
+          8,
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-4-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          11,
+          10,
+          9
+        ],
+        [
+          8,
+          7,
+          6
+        ],
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-3-4-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          2,
+          5,
+          8,
+          11
+        ],
+        [
+          1,
+          4,
+          7,
+          10
+        ],
+        [
+          0,
+          3,
+          6,
+          9
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-1-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-1-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-1-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-1-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-1-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-2-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          9,
+          8,
+          7,
+          6,
+          5
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-2-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-2-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-2-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        [
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-2-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          4,
+          9
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-4-flip-x",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          [
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        ],
+        "mode": "flip-x"
+      },
+      "expected": [
+        [
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        [
+          19,
+          18,
+          17,
+          16,
+          15
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-4-flip-y",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          [
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        ],
+        "mode": "flip-y"
+      },
+      "expected": [
+        [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-4-rotate-90-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          [
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        ],
+        "mode": "rotate-90-cw"
+      },
+      "expected": [
+        [
+          15,
+          10,
+          5,
+          0
+        ],
+        [
+          16,
+          11,
+          6,
+          1
+        ],
+        [
+          17,
+          12,
+          7,
+          2
+        ],
+        [
+          18,
+          13,
+          8,
+          3
+        ],
+        [
+          19,
+          14,
+          9,
+          4
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-4-rotate-180",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          [
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        ],
+        "mode": "rotate-180"
+      },
+      "expected": [
+        [
+          19,
+          18,
+          17,
+          16,
+          15
+        ],
+        [
+          14,
+          13,
+          12,
+          11,
+          10
+        ],
+        [
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        [
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "category": "orthogonal-transform",
+      "id": "orthogonal-transform-5-4-rotate-270-cw",
+      "input": {
+        "pixels": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          [
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        ],
+        "mode": "rotate-270-cw"
+      },
+      "expected": [
+        [
+          4,
+          9,
+          14,
+          19
+        ],
+        [
+          3,
+          8,
+          13,
+          18
+        ],
+        [
+          2,
+          7,
+          12,
+          17
+        ],
+        [
+          1,
+          6,
+          11,
+          16
+        ],
+        [
+          0,
+          5,
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-0-0,0-0,0",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-0-0,0-2,3",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-0-1,0-0,0",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        1,
+        0
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-0-1,0-2,3",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        1,
+        0
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-0-0,1-0,0",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-0-0,1-2,3",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-0-3,-4-0,0",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        3,
+        -4
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-0-3,-4-2,3",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 0
+      },
+      "expected": [
+        3,
+        -4
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-30-0,0-0,0",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-30-0,0-2,3",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        1.7679491924311224,
+        -0.598076211353316
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-30-1,0-0,0",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        0.8660254037844387,
+        0.49999999999999994
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-30-1,0-2,3",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        2.6339745962155607,
+        -0.09807621135331601
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-30-0,1-0,0",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        -0.49999999999999994,
+        0.8660254037844387
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-30-0,1-2,3",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        1.2679491924311224,
+        0.2679491924311226
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-30-3,-4-0,0",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        4.598076211353316,
+        -1.964101615137755
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-30-3,-4-2,3",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 30
+      },
+      "expected": [
+        6.366025403784438,
+        -2.5621778264910713
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-45-0,0-0,0",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-45-0,0-2,3",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        2.707106781186547,
+        -0.5355339059327378
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-45-1,0-0,0",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        0.7071067811865476,
+        0.7071067811865475
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-45-1,0-2,3",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        3.414213562373095,
+        0.1715728752538097
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-45-0,1-0,0",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-45-0,1-2,3",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        1.9999999999999998,
+        0.17157287525380993
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-45-3,-4-0,0",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        4.949747468305833,
+        -0.7071067811865479
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-45-3,-4-2,3",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 45
+      },
+      "expected": [
+        7.65685424949238,
+        -1.2426406871192852
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-90-0,0-0,0",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-90-0,0-2,3",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        5,
+        0.9999999999999998
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-90-1,0-0,0",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        6.123233995736766e-17,
+        1
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-90-1,0-2,3",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        5,
+        1.9999999999999998
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-90-0,1-0,0",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        -1,
+        6.123233995736766e-17
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-90-0,1-2,3",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        4,
+        0.9999999999999999
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-90-3,-4-0,0",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        4,
+        2.9999999999999996
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-90-3,-4-2,3",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 90
+      },
+      "expected": [
+        9,
+        3.9999999999999996
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-135-0,0-0,0",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-135-0,0-2,3",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        5.535533905932738,
+        3.707106781186547
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-135-1,0-0,0",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-135-1,0-2,3",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        4.82842712474619,
+        4.414213562373095
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-135-0,1-0,0",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        -0.7071067811865476,
+        -0.7071067811865475
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-135-0,1-2,3",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        4.82842712474619,
+        3
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-135-3,-4-0,0",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        0.7071067811865479,
+        4.949747468305833
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-135-3,-4-2,3",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 135
+      },
+      "expected": [
+        6.242640687119286,
+        8.65685424949238
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-180-0,0-0,0",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-180-0,0-2,3",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        4,
+        6
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-180-1,0-0,0",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        -1,
+        1.2246467991473532e-16
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-180-1,0-2,3",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        3.0000000000000004,
+        6
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-180-0,1-0,0",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        -1.2246467991473532e-16,
+        -1
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-180-0,1-2,3",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        4,
+        5
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-180-3,-4-0,0",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        -2.9999999999999996,
+        4
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-180-3,-4-2,3",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 180
+      },
+      "expected": [
+        1.0000000000000009,
+        10
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-270-0,0-0,0",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-270-0,0-2,3",
+      "input": {
+        "point": [
+          0,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        -0.9999999999999996,
+        5.000000000000001
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-270-1,0-0,0",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        -1.8369701987210297e-16,
+        -1
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-270-1,0-2,3",
+      "input": {
+        "point": [
+          1,
+          0
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        -1,
+        4.000000000000001
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-270-0,1-0,0",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        1,
+        -1.8369701987210297e-16
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-270-0,1-2,3",
+      "input": {
+        "point": [
+          0,
+          1
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        4.440892098500626e-16,
+        5
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-270-3,-4-0,0",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          0,
+          0
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        -4.000000000000001,
+        -2.999999999999999
+      ]
+    },
+    {
+      "category": "pivot-rotation",
+      "id": "pivot-rotation-270-3,-4-2,3",
+      "input": {
+        "point": [
+          3,
+          -4
+        ],
+        "pivot": [
+          2,
+          3
+        ],
+        "degrees": 270
+      },
+      "expected": [
+        -5,
+        2.0000000000000013
+      ]
+    }
+  ]
+}
