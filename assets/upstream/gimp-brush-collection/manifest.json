@@ -1,0 +1,72 @@
+{
+  "source": "https://github.com/vascoalexander/gimp-brush-collection",
+  "author": "Vasco Alexander Basque",
+  "license": "CC0-1.0",
+  "licenseSource": "https://github.com/vascoalexander/gimp-brush-collection/blob/master/README.md",
+  "sourceTree": "16b789971c39f7dd0024256d78f085978c6b459b",
+  "upstreamCount": 1022,
+  "upstreamBytes": 158424067,
+  "stored": [
+    {
+      "path": "Aqua/Aqua_049.gbr",
+      "gitBlobSha": "fd05d52f23d6570bde3b3d2ca32baa7839e23072",
+      "bytes": 4428
+    },
+    {
+      "path": "Dots/Dots_038.gbr",
+      "gitBlobSha": "0d30f749c6485515b8a6b8adfbae3b104673d045",
+      "bytes": 3157
+    },
+    {
+      "path": "Fibers/Fibers_063.gbr",
+      "gitBlobSha": "9b8ad9338c610038a617f7655940109e7444124a",
+      "bytes": 10493
+    },
+    {
+      "path": "Fuzzy/Fuzzy_097.gbr",
+      "gitBlobSha": "78799d8d58cf80ea1d3ec410c730a1145e18cc61",
+      "bytes": 629
+    },
+    {
+      "path": "Grain/Grain_022.gbr",
+      "gitBlobSha": "2224f12ee899643607cdc7337864359e341f9225",
+      "bytes": 1184
+    },
+    {
+      "path": "Opaque/Opaque_006.gbr",
+      "gitBlobSha": "b97f7de36763d7899d6a29e259da0fd3f69fcb76",
+      "bytes": 3161
+    },
+    {
+      "path": "Organic/Organic_000.gbr",
+      "gitBlobSha": "6f234eef1187f546be37d8b59cc4485cc4079d09",
+      "bytes": 262173
+    },
+    {
+      "path": "Shapes/Shapes_032.gbr",
+      "gitBlobSha": "b35e7a9e8b7e3eebb0fb8877705d79936a008584",
+      "bytes": 1979
+    },
+    {
+      "path": "Spiky/Spiky_009.gbr",
+      "gitBlobSha": "3a62f467ed75c2a4e503be9b763850e2b867fccc",
+      "bytes": 2191
+    },
+    {
+      "path": "Spot/Spot_004.gbr",
+      "gitBlobSha": "30f74d7367d8b092685de372f69fb1bdcd09784c",
+      "bytes": 449
+    },
+    {
+      "path": "Strokes_Thick/Strokes_Thick_097.gbr",
+      "gitBlobSha": "bbccd084ac5261043312381fbf910bd0eba6e240",
+      "bytes": 5153
+    },
+    {
+      "path": "Strokes_Thin/Strokes_Thin_015.gbr",
+      "gitBlobSha": "ba7bf8f29308113542353426d8a7a3768fecc946",
+      "bytes": 2317
+    }
+  ],
+  "status": "Original GIMP brush tips, not yet converted or tested in CG Art Studio."
+}
