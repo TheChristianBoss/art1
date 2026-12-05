@@ -1,0 +1,4843 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results.",
+  "interpretation": {
+    "brightness": "Additive normalized scalar offset, clamped.",
+    "contrast": "Linear gain around midpoint 0.5, clamped.",
+    "gamma": "Power law exponent 1/gamma; not sRGB transfer.",
+    "grayscale": "Rec.709 weighted linear-light RGB luminance replicated to all channels.",
+    "saturation": "Linear interpolation or extrapolation from Rec.709 weighted luminance in linear RGB, clamped; not HSV saturation.",
+    "balance": "Independent additive RGB offsets; no shadow/midtone/highlight weighting.",
+    "invert": "Straight RGB complement preserving alpha, including hidden RGB at zero alpha.",
+    "levels": "Normalize between input black and white, clamp, apply 1/gamma exponent, output range [0,1].",
+    "hue-shift": "HSV input with hue wrap and conversion to normalized RGB; does not test RGB-to-HSV conversion or HSL."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "brightness": 35,
+    "contrast": 35,
+    "gamma": 35,
+    "grayscale": 8,
+    "saturation": 40,
+    "balance": 40,
+    "invert": 32,
+    "levels": 35,
+    "hue-shift": 72
+  },
+  "cases": [
+    {
+      "category": "brightness",
+      "id": "brightness-0--0.5",
+      "input": {
+        "value": 0,
+        "offset": -0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0--0.25",
+      "input": {
+        "value": 0,
+        "offset": -0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0-0",
+      "input": {
+        "value": 0,
+        "offset": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0-0.25",
+      "input": {
+        "value": 0,
+        "offset": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0-0.5",
+      "input": {
+        "value": 0,
+        "offset": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.125--0.5",
+      "input": {
+        "value": 0.125,
+        "offset": -0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.125--0.25",
+      "input": {
+        "value": 0.125,
+        "offset": -0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.125-0",
+      "input": {
+        "value": 0.125,
+        "offset": 0
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.125-0.25",
+      "input": {
+        "value": 0.125,
+        "offset": 0.25
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.125-0.5",
+      "input": {
+        "value": 0.125,
+        "offset": 0.5
+      },
+      "expected": 0.625
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.25--0.5",
+      "input": {
+        "value": 0.25,
+        "offset": -0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.25--0.25",
+      "input": {
+        "value": 0.25,
+        "offset": -0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.25-0",
+      "input": {
+        "value": 0.25,
+        "offset": 0
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.25-0.25",
+      "input": {
+        "value": 0.25,
+        "offset": 0.25
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.25-0.5",
+      "input": {
+        "value": 0.25,
+        "offset": 0.5
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.5--0.5",
+      "input": {
+        "value": 0.5,
+        "offset": -0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.5--0.25",
+      "input": {
+        "value": 0.5,
+        "offset": -0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.5-0",
+      "input": {
+        "value": 0.5,
+        "offset": 0
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.5-0.25",
+      "input": {
+        "value": 0.5,
+        "offset": 0.25
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.5-0.5",
+      "input": {
+        "value": 0.5,
+        "offset": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.75--0.5",
+      "input": {
+        "value": 0.75,
+        "offset": -0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.75--0.25",
+      "input": {
+        "value": 0.75,
+        "offset": -0.25
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.75-0",
+      "input": {
+        "value": 0.75,
+        "offset": 0
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.75-0.25",
+      "input": {
+        "value": 0.75,
+        "offset": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.75-0.5",
+      "input": {
+        "value": 0.75,
+        "offset": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.875--0.5",
+      "input": {
+        "value": 0.875,
+        "offset": -0.5
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.875--0.25",
+      "input": {
+        "value": 0.875,
+        "offset": -0.25
+      },
+      "expected": 0.625
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.875-0",
+      "input": {
+        "value": 0.875,
+        "offset": 0
+      },
+      "expected": 0.875
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.875-0.25",
+      "input": {
+        "value": 0.875,
+        "offset": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-0.875-0.5",
+      "input": {
+        "value": 0.875,
+        "offset": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-1--0.5",
+      "input": {
+        "value": 1,
+        "offset": -0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-1--0.25",
+      "input": {
+        "value": 1,
+        "offset": -0.25
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-1-0",
+      "input": {
+        "value": 1,
+        "offset": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-1-0.25",
+      "input": {
+        "value": 1,
+        "offset": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "brightness",
+      "id": "brightness-1-0.5",
+      "input": {
+        "value": 1,
+        "offset": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0-0",
+      "input": {
+        "value": 0,
+        "factor": 0,
+        "pivot": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0-0.5",
+      "input": {
+        "value": 0,
+        "factor": 0.5,
+        "pivot": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0-1",
+      "input": {
+        "value": 0,
+        "factor": 1,
+        "pivot": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0-1.5",
+      "input": {
+        "value": 0,
+        "factor": 1.5,
+        "pivot": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0-2",
+      "input": {
+        "value": 0,
+        "factor": 2,
+        "pivot": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.125-0",
+      "input": {
+        "value": 0.125,
+        "factor": 0,
+        "pivot": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.125-0.5",
+      "input": {
+        "value": 0.125,
+        "factor": 0.5,
+        "pivot": 0.5
+      },
+      "expected": 0.3125
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.125-1",
+      "input": {
+        "value": 0.125,
+        "factor": 1,
+        "pivot": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.125-1.5",
+      "input": {
+        "value": 0.125,
+        "factor": 1.5,
+        "pivot": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.125-2",
+      "input": {
+        "value": 0.125,
+        "factor": 2,
+        "pivot": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.25-0",
+      "input": {
+        "value": 0.25,
+        "factor": 0,
+        "pivot": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.25-0.5",
+      "input": {
+        "value": 0.25,
+        "factor": 0.5,
+        "pivot": 0.5
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.25-1",
+      "input": {
+        "value": 0.25,
+        "factor": 1,
+        "pivot": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.25-1.5",
+      "input": {
+        "value": 0.25,
+        "factor": 1.5,
+        "pivot": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.25-2",
+      "input": {
+        "value": 0.25,
+        "factor": 2,
+        "pivot": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.5-0",
+      "input": {
+        "value": 0.5,
+        "factor": 0,
+        "pivot": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.5-0.5",
+      "input": {
+        "value": 0.5,
+        "factor": 0.5,
+        "pivot": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.5-1",
+      "input": {
+        "value": 0.5,
+        "factor": 1,
+        "pivot": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.5-1.5",
+      "input": {
+        "value": 0.5,
+        "factor": 1.5,
+        "pivot": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.5-2",
+      "input": {
+        "value": 0.5,
+        "factor": 2,
+        "pivot": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.75-0",
+      "input": {
+        "value": 0.75,
+        "factor": 0,
+        "pivot": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.75-0.5",
+      "input": {
+        "value": 0.75,
+        "factor": 0.5,
+        "pivot": 0.5
+      },
+      "expected": 0.625
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.75-1",
+      "input": {
+        "value": 0.75,
+        "factor": 1,
+        "pivot": 0.5
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.75-1.5",
+      "input": {
+        "value": 0.75,
+        "factor": 1.5,
+        "pivot": 0.5
+      },
+      "expected": 0.875
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.75-2",
+      "input": {
+        "value": 0.75,
+        "factor": 2,
+        "pivot": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.875-0",
+      "input": {
+        "value": 0.875,
+        "factor": 0,
+        "pivot": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.875-0.5",
+      "input": {
+        "value": 0.875,
+        "factor": 0.5,
+        "pivot": 0.5
+      },
+      "expected": 0.6875
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.875-1",
+      "input": {
+        "value": 0.875,
+        "factor": 1,
+        "pivot": 0.5
+      },
+      "expected": 0.875
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.875-1.5",
+      "input": {
+        "value": 0.875,
+        "factor": 1.5,
+        "pivot": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-0.875-2",
+      "input": {
+        "value": 0.875,
+        "factor": 2,
+        "pivot": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-1-0",
+      "input": {
+        "value": 1,
+        "factor": 0,
+        "pivot": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-1-0.5",
+      "input": {
+        "value": 1,
+        "factor": 0.5,
+        "pivot": 0.5
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-1-1",
+      "input": {
+        "value": 1,
+        "factor": 1,
+        "pivot": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-1-1.5",
+      "input": {
+        "value": 1,
+        "factor": 1.5,
+        "pivot": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "contrast",
+      "id": "contrast-1-2",
+      "input": {
+        "value": 1,
+        "factor": 2,
+        "pivot": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0-0.25",
+      "input": {
+        "value": 0,
+        "gamma": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0-0.5",
+      "input": {
+        "value": 0,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0-1",
+      "input": {
+        "value": 0,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0-2",
+      "input": {
+        "value": 0,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0-4",
+      "input": {
+        "value": 0,
+        "gamma": 4
+      },
+      "expected": 0
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.125-0.25",
+      "input": {
+        "value": 0.125,
+        "gamma": 0.25
+      },
+      "expected": 0.000244140625
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.125-0.5",
+      "input": {
+        "value": 0.125,
+        "gamma": 0.5
+      },
+      "expected": 0.015625
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.125-1",
+      "input": {
+        "value": 0.125,
+        "gamma": 1
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.125-2",
+      "input": {
+        "value": 0.125,
+        "gamma": 2
+      },
+      "expected": 0.3535533905932738
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.125-4",
+      "input": {
+        "value": 0.125,
+        "gamma": 4
+      },
+      "expected": 0.5946035575013605
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.25-0.25",
+      "input": {
+        "value": 0.25,
+        "gamma": 0.25
+      },
+      "expected": 0.00390625
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.25-0.5",
+      "input": {
+        "value": 0.25,
+        "gamma": 0.5
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.25-1",
+      "input": {
+        "value": 0.25,
+        "gamma": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.25-2",
+      "input": {
+        "value": 0.25,
+        "gamma": 2
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.25-4",
+      "input": {
+        "value": 0.25,
+        "gamma": 4
+      },
+      "expected": 0.7071067811865476
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.5-0.25",
+      "input": {
+        "value": 0.5,
+        "gamma": 0.25
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.5-0.5",
+      "input": {
+        "value": 0.5,
+        "gamma": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.5-1",
+      "input": {
+        "value": 0.5,
+        "gamma": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.5-2",
+      "input": {
+        "value": 0.5,
+        "gamma": 2
+      },
+      "expected": 0.7071067811865476
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.5-4",
+      "input": {
+        "value": 0.5,
+        "gamma": 4
+      },
+      "expected": 0.8408964152537145
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.75-0.25",
+      "input": {
+        "value": 0.75,
+        "gamma": 0.25
+      },
+      "expected": 0.31640625
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.75-0.5",
+      "input": {
+        "value": 0.75,
+        "gamma": 0.5
+      },
+      "expected": 0.5625
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.75-1",
+      "input": {
+        "value": 0.75,
+        "gamma": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.75-2",
+      "input": {
+        "value": 0.75,
+        "gamma": 2
+      },
+      "expected": 0.8660254037844386
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.75-4",
+      "input": {
+        "value": 0.75,
+        "gamma": 4
+      },
+      "expected": 0.9306048591020996
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.875-0.25",
+      "input": {
+        "value": 0.875,
+        "gamma": 0.25
+      },
+      "expected": 0.586181640625
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.875-0.5",
+      "input": {
+        "value": 0.875,
+        "gamma": 0.5
+      },
+      "expected": 0.765625
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.875-1",
+      "input": {
+        "value": 0.875,
+        "gamma": 1
+      },
+      "expected": 0.875
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.875-2",
+      "input": {
+        "value": 0.875,
+        "gamma": 2
+      },
+      "expected": 0.9354143466934853
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-0.875-4",
+      "input": {
+        "value": 0.875,
+        "gamma": 4
+      },
+      "expected": 0.9671682101338347
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-1-0.25",
+      "input": {
+        "value": 1,
+        "gamma": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-1-0.5",
+      "input": {
+        "value": 1,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-1-1",
+      "input": {
+        "value": 1,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-1-2",
+      "input": {
+        "value": 1,
+        "gamma": 2
+      },
+      "expected": 1
+    },
+    {
+      "category": "gamma",
+      "id": "gamma-1-4",
+      "input": {
+        "value": 1,
+        "gamma": 4
+      },
+      "expected": 1
+    },
+    {
+      "category": "grayscale",
+      "id": "grayscale-0",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-0-0",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "factor": 0
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-0-0.5",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "factor": 0.5
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-0-1",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "factor": 1
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-0-1.5",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "factor": 1.5
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-0-2",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "factor": 2
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-0-0,0,0",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-0-0.2,-0.1,0",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "offsets": [
+          0.2,
+          -0.1,
+          0
+        ]
+      },
+      "expected": [
+        0.2,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-0--0.25,0.1,0.25",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "offsets": [
+          -0.25,
+          0.1,
+          0.25
+        ]
+      },
+      "expected": [
+        0,
+        0.1,
+        0.25
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-0-0.5,0.5,0.5",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "offsets": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-0--0.5,-0.5,-0.5",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "offsets": [
+          -0.5,
+          -0.5,
+          -0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-0-0",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-0-0.25",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          0,
+          0.25
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        0.25
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-0-0.5",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          0,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-0-1",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "grayscale",
+      "id": "grayscale-1",
+      "input": {
+        "rgb": [
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-1-0",
+      "input": {
+        "rgb": [
+          1,
+          1,
+          1
+        ],
+        "factor": 0
+      },
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-1-0.5",
+      "input": {
+        "rgb": [
+          1,
+          1,
+          1
+        ],
+        "factor": 0.5
+      },
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-1-1",
+      "input": {
+        "rgb": [
+          1,
+          1,
+          1
+        ],
+        "factor": 1
+      },
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-1-1.5",
+      "input": {
+        "rgb": [
+          1,
+          1,
+          1
+        ],
+        "factor": 1.5
+      },
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-1-2",
+      "input": {
+        "rgb": [
+          1,
+          1,
+          1
+        ],
+        "factor": 2
+      },
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-1-0,0,0",
+      "input": {
+        "rgb": [
+          1,
+          1,
+          1
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-1-0.2,-0.1,0",
+      "input": {
+        "rgb": [
+          1,
+          1,
+          1
+        ],
+        "offsets": [
+          0.2,
+          -0.1,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0.9,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-1--0.25,0.1,0.25",
+      "input": {
+        "rgb": [
+          1,
+          1,
+          1
+        ],
+        "offsets": [
+          -0.25,
+          0.1,
+          0.25
+        ]
+      },
+      "expected": [
+        0.75,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-1-0.5,0.5,0.5",
+      "input": {
+        "rgb": [
+          1,
+          1,
+          1
+        ],
+        "offsets": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-1--0.5,-0.5,-0.5",
+      "input": {
+        "rgb": [
+          1,
+          1,
+          1
+        ],
+        "offsets": [
+          -0.5,
+          -0.5,
+          -0.5
+        ]
+      },
+      "expected": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-1-0",
+      "input": {
+        "rgba": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-1-0.25",
+      "input": {
+        "rgba": [
+          1,
+          1,
+          1,
+          0.25
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0.25
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-1-0.5",
+      "input": {
+        "rgba": [
+          1,
+          1,
+          1,
+          0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-1-1",
+      "input": {
+        "rgba": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "grayscale",
+      "id": "grayscale-2",
+      "input": {
+        "rgb": [
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.2126,
+        0.2126,
+        0.2126
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-2-0",
+      "input": {
+        "rgb": [
+          1,
+          0,
+          0
+        ],
+        "factor": 0
+      },
+      "expected": [
+        0.2126,
+        0.2126,
+        0.2126
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-2-0.5",
+      "input": {
+        "rgb": [
+          1,
+          0,
+          0
+        ],
+        "factor": 0.5
+      },
+      "expected": [
+        0.6063000000000001,
+        0.1063,
+        0.1063
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-2-1",
+      "input": {
+        "rgb": [
+          1,
+          0,
+          0
+        ],
+        "factor": 1
+      },
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-2-1.5",
+      "input": {
+        "rgb": [
+          1,
+          0,
+          0
+        ],
+        "factor": 1.5
+      },
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-2-2",
+      "input": {
+        "rgb": [
+          1,
+          0,
+          0
+        ],
+        "factor": 2
+      },
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-2-0,0,0",
+      "input": {
+        "rgb": [
+          1,
+          0,
+          0
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-2-0.2,-0.1,0",
+      "input": {
+        "rgb": [
+          1,
+          0,
+          0
+        ],
+        "offsets": [
+          0.2,
+          -0.1,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-2--0.25,0.1,0.25",
+      "input": {
+        "rgb": [
+          1,
+          0,
+          0
+        ],
+        "offsets": [
+          -0.25,
+          0.1,
+          0.25
+        ]
+      },
+      "expected": [
+        0.75,
+        0.1,
+        0.25
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-2-0.5,0.5,0.5",
+      "input": {
+        "rgb": [
+          1,
+          0,
+          0
+        ],
+        "offsets": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-2--0.5,-0.5,-0.5",
+      "input": {
+        "rgb": [
+          1,
+          0,
+          0
+        ],
+        "offsets": [
+          -0.5,
+          -0.5,
+          -0.5
+        ]
+      },
+      "expected": [
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-2-0",
+      "input": {
+        "rgba": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-2-0.25",
+      "input": {
+        "rgba": [
+          1,
+          0,
+          0,
+          0.25
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        0.25
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-2-0.5",
+      "input": {
+        "rgba": [
+          1,
+          0,
+          0,
+          0.5
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        0.5
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-2-1",
+      "input": {
+        "rgba": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "grayscale",
+      "id": "grayscale-3",
+      "input": {
+        "rgb": [
+          0,
+          1,
+          0
+        ]
+      },
+      "expected": [
+        0.7152,
+        0.7152,
+        0.7152
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-3-0",
+      "input": {
+        "rgb": [
+          0,
+          1,
+          0
+        ],
+        "factor": 0
+      },
+      "expected": [
+        0.7152,
+        0.7152,
+        0.7152
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-3-0.5",
+      "input": {
+        "rgb": [
+          0,
+          1,
+          0
+        ],
+        "factor": 0.5
+      },
+      "expected": [
+        0.3576,
+        0.8575999999999999,
+        0.3576
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-3-1",
+      "input": {
+        "rgb": [
+          0,
+          1,
+          0
+        ],
+        "factor": 1
+      },
+      "expected": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-3-1.5",
+      "input": {
+        "rgb": [
+          0,
+          1,
+          0
+        ],
+        "factor": 1.5
+      },
+      "expected": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-3-2",
+      "input": {
+        "rgb": [
+          0,
+          1,
+          0
+        ],
+        "factor": 2
+      },
+      "expected": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-3-0,0,0",
+      "input": {
+        "rgb": [
+          0,
+          1,
+          0
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-3-0.2,-0.1,0",
+      "input": {
+        "rgb": [
+          0,
+          1,
+          0
+        ],
+        "offsets": [
+          0.2,
+          -0.1,
+          0
+        ]
+      },
+      "expected": [
+        0.2,
+        0.9,
+        0
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-3--0.25,0.1,0.25",
+      "input": {
+        "rgb": [
+          0,
+          1,
+          0
+        ],
+        "offsets": [
+          -0.25,
+          0.1,
+          0.25
+        ]
+      },
+      "expected": [
+        0,
+        1,
+        0.25
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-3-0.5,0.5,0.5",
+      "input": {
+        "rgb": [
+          0,
+          1,
+          0
+        ],
+        "offsets": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.5,
+        1,
+        0.5
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-3--0.5,-0.5,-0.5",
+      "input": {
+        "rgb": [
+          0,
+          1,
+          0
+        ],
+        "offsets": [
+          -0.5,
+          -0.5,
+          -0.5
+        ]
+      },
+      "expected": [
+        0,
+        0.5,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-3-0",
+      "input": {
+        "rgba": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-3-0.25",
+      "input": {
+        "rgba": [
+          0,
+          1,
+          0,
+          0.25
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0.25
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-3-0.5",
+      "input": {
+        "rgba": [
+          0,
+          1,
+          0,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-3-1",
+      "input": {
+        "rgba": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "grayscale",
+      "id": "grayscale-4",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": [
+        0.0722,
+        0.0722,
+        0.0722
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-4-0",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "factor": 0
+      },
+      "expected": [
+        0.0722,
+        0.0722,
+        0.0722
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-4-0.5",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "factor": 0.5
+      },
+      "expected": [
+        0.0361,
+        0.0361,
+        0.5361
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-4-1",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "factor": 1
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-4-1.5",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "factor": 1.5
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-4-2",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "factor": 2
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-4-0,0,0",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-4-0.2,-0.1,0",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "offsets": [
+          0.2,
+          -0.1,
+          0
+        ]
+      },
+      "expected": [
+        0.2,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-4--0.25,0.1,0.25",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "offsets": [
+          -0.25,
+          0.1,
+          0.25
+        ]
+      },
+      "expected": [
+        0,
+        0.1,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-4-0.5,0.5,0.5",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "offsets": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-4--0.5,-0.5,-0.5",
+      "input": {
+        "rgb": [
+          0,
+          0,
+          1
+        ],
+        "offsets": [
+          -0.5,
+          -0.5,
+          -0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-4-0",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-4-0.25",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          1,
+          0.25
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        0,
+        0.25
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-4-0.5",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          1,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-4-1",
+      "input": {
+        "rgba": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "grayscale",
+      "id": "grayscale-5",
+      "input": {
+        "rgb": [
+          0.2,
+          0.5,
+          0.8
+        ]
+      },
+      "expected": [
+        0.45787999999999995,
+        0.45787999999999995,
+        0.45787999999999995
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-5-0",
+      "input": {
+        "rgb": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "factor": 0
+      },
+      "expected": [
+        0.45787999999999995,
+        0.45787999999999995,
+        0.45787999999999995
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-5-0.5",
+      "input": {
+        "rgb": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "factor": 0.5
+      },
+      "expected": [
+        0.32894,
+        0.47894,
+        0.62894
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-5-1",
+      "input": {
+        "rgb": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "factor": 1
+      },
+      "expected": [
+        0.2,
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-5-1.5",
+      "input": {
+        "rgb": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "factor": 1.5
+      },
+      "expected": [
+        0.07106000000000001,
+        0.5210600000000001,
+        0.9710600000000001
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-5-2",
+      "input": {
+        "rgb": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "factor": 2
+      },
+      "expected": [
+        0,
+        0.54212,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-5-0,0,0",
+      "input": {
+        "rgb": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.2,
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-5-0.2,-0.1,0",
+      "input": {
+        "rgb": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "offsets": [
+          0.2,
+          -0.1,
+          0
+        ]
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-5--0.25,0.1,0.25",
+      "input": {
+        "rgb": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "offsets": [
+          -0.25,
+          0.1,
+          0.25
+        ]
+      },
+      "expected": [
+        0,
+        0.6,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-5-0.5,0.5,0.5",
+      "input": {
+        "rgb": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "offsets": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.7,
+        1,
+        1
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-5--0.5,-0.5,-0.5",
+      "input": {
+        "rgb": [
+          0.2,
+          0.5,
+          0.8
+        ],
+        "offsets": [
+          -0.5,
+          -0.5,
+          -0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0.30000000000000004
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-5-0",
+      "input": {
+        "rgba": [
+          0.2,
+          0.5,
+          0.8,
+          0
+        ]
+      },
+      "expected": [
+        0.8,
+        0.5,
+        0.19999999999999996,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-5-0.25",
+      "input": {
+        "rgba": [
+          0.2,
+          0.5,
+          0.8,
+          0.25
+        ]
+      },
+      "expected": [
+        0.8,
+        0.5,
+        0.19999999999999996,
+        0.25
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-5-0.5",
+      "input": {
+        "rgba": [
+          0.2,
+          0.5,
+          0.8,
+          0.5
+        ]
+      },
+      "expected": [
+        0.8,
+        0.5,
+        0.19999999999999996,
+        0.5
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-5-1",
+      "input": {
+        "rgba": [
+          0.2,
+          0.5,
+          0.8,
+          1
+        ]
+      },
+      "expected": [
+        0.8,
+        0.5,
+        0.19999999999999996,
+        1
+      ]
+    },
+    {
+      "category": "grayscale",
+      "id": "grayscale-6",
+      "input": {
+        "rgb": [
+          0.8,
+          0.5,
+          0.2
+        ]
+      },
+      "expected": [
+        0.5421199999999999,
+        0.5421199999999999,
+        0.5421199999999999
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-6-0",
+      "input": {
+        "rgb": [
+          0.8,
+          0.5,
+          0.2
+        ],
+        "factor": 0
+      },
+      "expected": [
+        0.5421199999999999,
+        0.5421199999999999,
+        0.5421199999999999
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-6-0.5",
+      "input": {
+        "rgb": [
+          0.8,
+          0.5,
+          0.2
+        ],
+        "factor": 0.5
+      },
+      "expected": [
+        0.67106,
+        0.52106,
+        0.37105999999999995
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-6-1",
+      "input": {
+        "rgb": [
+          0.8,
+          0.5,
+          0.2
+        ],
+        "factor": 1
+      },
+      "expected": [
+        0.8,
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-6-1.5",
+      "input": {
+        "rgb": [
+          0.8,
+          0.5,
+          0.2
+        ],
+        "factor": 1.5
+      },
+      "expected": [
+        0.9289400000000001,
+        0.47894000000000003,
+        0.028940000000000077
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-6-2",
+      "input": {
+        "rgb": [
+          0.8,
+          0.5,
+          0.2
+        ],
+        "factor": 2
+      },
+      "expected": [
+        1,
+        0.45788000000000006,
+        0
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-6-0,0,0",
+      "input": {
+        "rgb": [
+          0.8,
+          0.5,
+          0.2
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.8,
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-6-0.2,-0.1,0",
+      "input": {
+        "rgb": [
+          0.8,
+          0.5,
+          0.2
+        ],
+        "offsets": [
+          0.2,
+          -0.1,
+          0
+        ]
+      },
+      "expected": [
+        1,
+        0.4,
+        0.2
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-6--0.25,0.1,0.25",
+      "input": {
+        "rgb": [
+          0.8,
+          0.5,
+          0.2
+        ],
+        "offsets": [
+          -0.25,
+          0.1,
+          0.25
+        ]
+      },
+      "expected": [
+        0.55,
+        0.6,
+        0.45
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-6-0.5,0.5,0.5",
+      "input": {
+        "rgb": [
+          0.8,
+          0.5,
+          0.2
+        ],
+        "offsets": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        1,
+        1,
+        0.7
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-6--0.5,-0.5,-0.5",
+      "input": {
+        "rgb": [
+          0.8,
+          0.5,
+          0.2
+        ],
+        "offsets": [
+          -0.5,
+          -0.5,
+          -0.5
+        ]
+      },
+      "expected": [
+        0.30000000000000004,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-6-0",
+      "input": {
+        "rgba": [
+          0.8,
+          0.5,
+          0.2,
+          0
+        ]
+      },
+      "expected": [
+        0.19999999999999996,
+        0.5,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-6-0.25",
+      "input": {
+        "rgba": [
+          0.8,
+          0.5,
+          0.2,
+          0.25
+        ]
+      },
+      "expected": [
+        0.19999999999999996,
+        0.5,
+        0.8,
+        0.25
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-6-0.5",
+      "input": {
+        "rgba": [
+          0.8,
+          0.5,
+          0.2,
+          0.5
+        ]
+      },
+      "expected": [
+        0.19999999999999996,
+        0.5,
+        0.8,
+        0.5
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-6-1",
+      "input": {
+        "rgba": [
+          0.8,
+          0.5,
+          0.2,
+          1
+        ]
+      },
+      "expected": [
+        0.19999999999999996,
+        0.5,
+        0.8,
+        1
+      ]
+    },
+    {
+      "category": "grayscale",
+      "id": "grayscale-7",
+      "input": {
+        "rgb": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-7-0",
+      "input": {
+        "rgb": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "factor": 0
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-7-0.5",
+      "input": {
+        "rgb": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "factor": 0.5
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-7-1",
+      "input": {
+        "rgb": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "factor": 1
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-7-1.5",
+      "input": {
+        "rgb": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "factor": 1.5
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "saturation",
+      "id": "saturation-7-2",
+      "input": {
+        "rgb": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "factor": 2
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-7-0,0,0",
+      "input": {
+        "rgb": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-7-0.2,-0.1,0",
+      "input": {
+        "rgb": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "offsets": [
+          0.2,
+          -0.1,
+          0
+        ]
+      },
+      "expected": [
+        0.6000000000000001,
+        0.30000000000000004,
+        0.4
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-7--0.25,0.1,0.25",
+      "input": {
+        "rgb": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "offsets": [
+          -0.25,
+          0.1,
+          0.25
+        ]
+      },
+      "expected": [
+        0.15000000000000002,
+        0.5,
+        0.65
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-7-0.5,0.5,0.5",
+      "input": {
+        "rgb": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "offsets": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "expected": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "category": "balance",
+      "id": "balance-7--0.5,-0.5,-0.5",
+      "input": {
+        "rgb": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "offsets": [
+          -0.5,
+          -0.5,
+          -0.5
+        ]
+      },
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-7-0",
+      "input": {
+        "rgba": [
+          0.4,
+          0.4,
+          0.4,
+          0
+        ]
+      },
+      "expected": [
+        0.6,
+        0.6,
+        0.6,
+        0
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-7-0.25",
+      "input": {
+        "rgba": [
+          0.4,
+          0.4,
+          0.4,
+          0.25
+        ]
+      },
+      "expected": [
+        0.6,
+        0.6,
+        0.6,
+        0.25
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-7-0.5",
+      "input": {
+        "rgba": [
+          0.4,
+          0.4,
+          0.4,
+          0.5
+        ]
+      },
+      "expected": [
+        0.6,
+        0.6,
+        0.6,
+        0.5
+      ]
+    },
+    {
+      "category": "invert",
+      "id": "invert-7-1",
+      "input": {
+        "rgba": [
+          0.4,
+          0.4,
+          0.4,
+          1
+        ]
+      },
+      "expected": [
+        0.6,
+        0.6,
+        0.6,
+        1
+      ]
+    },
+    {
+      "category": "levels",
+      "id": "levels-0-0-1-1",
+      "input": {
+        "value": 0,
+        "black": 0,
+        "white": 1,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "levels",
+      "id": "levels-0-0.125-0.875-1",
+      "input": {
+        "value": 0,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "levels",
+      "id": "levels-0-0.25-0.75-1",
+      "input": {
+        "value": 0,
+        "black": 0.25,
+        "white": 0.75,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "levels",
+      "id": "levels-0-0-1-2",
+      "input": {
+        "value": 0,
+        "black": 0,
+        "white": 1,
+        "gamma": 2
+      },
+      "expected": 0
+    },
+    {
+      "category": "levels",
+      "id": "levels-0-0.125-0.875-0.5",
+      "input": {
+        "value": 0,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.125-0-1-1",
+      "input": {
+        "value": 0.125,
+        "black": 0,
+        "white": 1,
+        "gamma": 1
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.125-0.125-0.875-1",
+      "input": {
+        "value": 0.125,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.125-0.25-0.75-1",
+      "input": {
+        "value": 0.125,
+        "black": 0.25,
+        "white": 0.75,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.125-0-1-2",
+      "input": {
+        "value": 0.125,
+        "black": 0,
+        "white": 1,
+        "gamma": 2
+      },
+      "expected": 0.3535533905932738
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.125-0.125-0.875-0.5",
+      "input": {
+        "value": 0.125,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.25-0-1-1",
+      "input": {
+        "value": 0.25,
+        "black": 0,
+        "white": 1,
+        "gamma": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.25-0.125-0.875-1",
+      "input": {
+        "value": 0.25,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 1
+      },
+      "expected": 0.16666666666666666
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.25-0.25-0.75-1",
+      "input": {
+        "value": 0.25,
+        "black": 0.25,
+        "white": 0.75,
+        "gamma": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.25-0-1-2",
+      "input": {
+        "value": 0.25,
+        "black": 0,
+        "white": 1,
+        "gamma": 2
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.25-0.125-0.875-0.5",
+      "input": {
+        "value": 0.25,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 0.5
+      },
+      "expected": 0.027777777777777776
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.5-0-1-1",
+      "input": {
+        "value": 0.5,
+        "black": 0,
+        "white": 1,
+        "gamma": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.5-0.125-0.875-1",
+      "input": {
+        "value": 0.5,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.5-0.25-0.75-1",
+      "input": {
+        "value": 0.5,
+        "black": 0.25,
+        "white": 0.75,
+        "gamma": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.5-0-1-2",
+      "input": {
+        "value": 0.5,
+        "black": 0,
+        "white": 1,
+        "gamma": 2
+      },
+      "expected": 0.7071067811865476
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.5-0.125-0.875-0.5",
+      "input": {
+        "value": 0.5,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.75-0-1-1",
+      "input": {
+        "value": 0.75,
+        "black": 0,
+        "white": 1,
+        "gamma": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.75-0.125-0.875-1",
+      "input": {
+        "value": 0.75,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 1
+      },
+      "expected": 0.8333333333333334
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.75-0.25-0.75-1",
+      "input": {
+        "value": 0.75,
+        "black": 0.25,
+        "white": 0.75,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.75-0-1-2",
+      "input": {
+        "value": 0.75,
+        "black": 0,
+        "white": 1,
+        "gamma": 2
+      },
+      "expected": 0.8660254037844386
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.75-0.125-0.875-0.5",
+      "input": {
+        "value": 0.75,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 0.5
+      },
+      "expected": 0.6944444444444445
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.875-0-1-1",
+      "input": {
+        "value": 0.875,
+        "black": 0,
+        "white": 1,
+        "gamma": 1
+      },
+      "expected": 0.875
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.875-0.125-0.875-1",
+      "input": {
+        "value": 0.875,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.875-0.25-0.75-1",
+      "input": {
+        "value": 0.875,
+        "black": 0.25,
+        "white": 0.75,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.875-0-1-2",
+      "input": {
+        "value": 0.875,
+        "black": 0,
+        "white": 1,
+        "gamma": 2
+      },
+      "expected": 0.9354143466934853
+    },
+    {
+      "category": "levels",
+      "id": "levels-0.875-0.125-0.875-0.5",
+      "input": {
+        "value": 0.875,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "levels",
+      "id": "levels-1-0-1-1",
+      "input": {
+        "value": 1,
+        "black": 0,
+        "white": 1,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "levels",
+      "id": "levels-1-0.125-0.875-1",
+      "input": {
+        "value": 1,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "levels",
+      "id": "levels-1-0.25-0.75-1",
+      "input": {
+        "value": 1,
+        "black": 0.25,
+        "white": 0.75,
+        "gamma": 1
+      },
+      "expected": 1
+    },
+    {
+      "category": "levels",
+      "id": "levels-1-0-1-2",
+      "input": {
+        "value": 1,
+        "black": 0,
+        "white": 1,
+        "gamma": 2
+      },
+      "expected": 1
+    },
+    {
+      "category": "levels",
+      "id": "levels-1-0.125-0.875-0.5",
+      "input": {
+        "value": 1,
+        "black": 0.125,
+        "white": 0.875,
+        "gamma": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0--120-0.5",
+      "input": {
+        "hsv": [
+          0,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0--120-1",
+      "input": {
+        "hsv": [
+          0,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0,
+        0,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0--30-0.5",
+      "input": {
+        "hsv": [
+          0,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0.6000000000000001
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0--30-1",
+      "input": {
+        "hsv": [
+          0,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0.8,
+        0,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0-0-0.5",
+      "input": {
+        "hsv": [
+          0,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0-0-1",
+      "input": {
+        "hsv": [
+          0,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0.8,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0-60-0.5",
+      "input": {
+        "hsv": [
+          0,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0.8,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0-60-1",
+      "input": {
+        "hsv": [
+          0,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0.8,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0-180-0.5",
+      "input": {
+        "hsv": [
+          0,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0-180-1",
+      "input": {
+        "hsv": [
+          0,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0-360-0.5",
+      "input": {
+        "hsv": [
+          0,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-0-360-1",
+      "input": {
+        "hsv": [
+          0,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0.8,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60--120-0.5",
+      "input": {
+        "hsv": [
+          60,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60--120-1",
+      "input": {
+        "hsv": [
+          60,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0.8,
+        0,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60--30-0.5",
+      "input": {
+        "hsv": [
+          60,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0.8,
+        0.6000000000000001,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60--30-1",
+      "input": {
+        "hsv": [
+          60,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60-0-0.5",
+      "input": {
+        "hsv": [
+          60,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0.8,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60-0-1",
+      "input": {
+        "hsv": [
+          60,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0.8,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60-60-0.5",
+      "input": {
+        "hsv": [
+          60,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60-60-1",
+      "input": {
+        "hsv": [
+          60,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60-180-0.5",
+      "input": {
+        "hsv": [
+          60,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60-180-1",
+      "input": {
+        "hsv": [
+          60,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0,
+        0,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60-360-0.5",
+      "input": {
+        "hsv": [
+          60,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0.8,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-60-360-1",
+      "input": {
+        "hsv": [
+          60,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0.8,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120--120-0.5",
+      "input": {
+        "hsv": [
+          120,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120--120-1",
+      "input": {
+        "hsv": [
+          120,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0.8,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120--30-0.5",
+      "input": {
+        "hsv": [
+          120,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0.6000000000000001,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120--30-1",
+      "input": {
+        "hsv": [
+          120,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120-0-0.5",
+      "input": {
+        "hsv": [
+          120,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120-0-1",
+      "input": {
+        "hsv": [
+          120,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120-60-0.5",
+      "input": {
+        "hsv": [
+          120,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120-60-1",
+      "input": {
+        "hsv": [
+          120,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120-180-0.5",
+      "input": {
+        "hsv": [
+          120,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120-180-1",
+      "input": {
+        "hsv": [
+          120,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0.8,
+        0,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120-360-0.5",
+      "input": {
+        "hsv": [
+          120,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-120-360-1",
+      "input": {
+        "hsv": [
+          120,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180--120-0.5",
+      "input": {
+        "hsv": [
+          180,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0.8,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180--120-1",
+      "input": {
+        "hsv": [
+          180,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0.8,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180--30-0.5",
+      "input": {
+        "hsv": [
+          180,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0.6000000000000001
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180--30-1",
+      "input": {
+        "hsv": [
+          180,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180-0-0.5",
+      "input": {
+        "hsv": [
+          180,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180-0-1",
+      "input": {
+        "hsv": [
+          180,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180-60-0.5",
+      "input": {
+        "hsv": [
+          180,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180-60-1",
+      "input": {
+        "hsv": [
+          180,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0,
+        0,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180-180-0.5",
+      "input": {
+        "hsv": [
+          180,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180-180-1",
+      "input": {
+        "hsv": [
+          180,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0.8,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180-360-0.5",
+      "input": {
+        "hsv": [
+          180,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-180-360-1",
+      "input": {
+        "hsv": [
+          180,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240--120-0.5",
+      "input": {
+        "hsv": [
+          240,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240--120-1",
+      "input": {
+        "hsv": [
+          240,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240--30-0.5",
+      "input": {
+        "hsv": [
+          240,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0.4,
+        0.6000000000000001,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240--30-1",
+      "input": {
+        "hsv": [
+          240,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240-0-0.5",
+      "input": {
+        "hsv": [
+          240,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240-0-1",
+      "input": {
+        "hsv": [
+          240,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0,
+        0,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240-60-0.5",
+      "input": {
+        "hsv": [
+          240,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240-60-1",
+      "input": {
+        "hsv": [
+          240,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0.8,
+        0,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240-180-0.5",
+      "input": {
+        "hsv": [
+          240,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0.8,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240-180-1",
+      "input": {
+        "hsv": [
+          240,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0.8,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240-360-0.5",
+      "input": {
+        "hsv": [
+          240,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0.4,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-240-360-1",
+      "input": {
+        "hsv": [
+          240,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0,
+        0,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300--120-0.5",
+      "input": {
+        "hsv": [
+          300,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300--120-1",
+      "input": {
+        "hsv": [
+          300,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -120
+      },
+      "expected": [
+        0,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300--30-0.5",
+      "input": {
+        "hsv": [
+          300,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0.6000000000000001,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300--30-1",
+      "input": {
+        "hsv": [
+          300,
+          1,
+          0.8
+        ],
+        "shiftDegrees": -30
+      },
+      "expected": [
+        0.4,
+        0,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300-0-0.5",
+      "input": {
+        "hsv": [
+          300,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300-0-1",
+      "input": {
+        "hsv": [
+          300,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 0
+      },
+      "expected": [
+        0.8,
+        0,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300-60-0.5",
+      "input": {
+        "hsv": [
+          300,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300-60-1",
+      "input": {
+        "hsv": [
+          300,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 60
+      },
+      "expected": [
+        0.8,
+        0,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300-180-0.5",
+      "input": {
+        "hsv": [
+          300,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0.4,
+        0.8,
+        0.4
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300-180-1",
+      "input": {
+        "hsv": [
+          300,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 180
+      },
+      "expected": [
+        0,
+        0.8,
+        0
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300-360-0.5",
+      "input": {
+        "hsv": [
+          300,
+          0.5,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0.8,
+        0.4,
+        0.8
+      ]
+    },
+    {
+      "category": "hue-shift",
+      "id": "hue-shift-300-360-1",
+      "input": {
+        "hsv": [
+          300,
+          1,
+          0.8
+        ],
+        "shiftDegrees": 360
+      },
+      "expected": [
+        0.8,
+        0,
+        0.8
+      ]
+    }
+  ]
+}
