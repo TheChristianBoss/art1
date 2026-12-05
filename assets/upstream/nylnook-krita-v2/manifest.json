@@ -1,0 +1,278 @@
+{
+  "source": "https://github.com/nylnook/nylnook-krita-brushes",
+  "commit": "ce681ee97a948cda787f2e30321014e140a964ae",
+  "license": "CC0-1.0",
+  "note": "Camille Bissuel, Nylnook Krita brushes v2, 2016-09-16. Original current v2 presets and direct brush tips only. Excludes v1, alternate bundles, source artwork and standalone icons. Some presets depend on Krita default resources; no compatibility claimed.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 6556,
+      "sha256": "6a1ee543e5282cd9061881edf462e6fdab181f328da71fc2c9a6950a80e94d01",
+      "gitBlobSha": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5928,
+      "sha256": "572fb112ba929d4daf6432dca36d58714ec1dc04023fa9196e9378ff0ad1844b",
+      "gitBlobSha": "e39a2a52cc20bb68771dac29b8b4c38c805569d0"
+    },
+    {
+      "path": "brushes/nylnook-bear-paw.png",
+      "bytes": 4013,
+      "sha256": "21deb5b3dbeb6ce2171d9ceb53629ee8f91e7e27a986d11383d40e64478934b5",
+      "gitBlobSha": "7236ffb890ddc5bbf3ad0469225e66417fcdf64a"
+    },
+    {
+      "path": "brushes/nylnook-iso-triangle.png",
+      "bytes": 16017,
+      "sha256": "0c9f45d04687bf51844fcddec2670c6621828291180d4a00f7b1e389696e9e6d",
+      "gitBlobSha": "0a508845cec9fa06cdd30e5a1278d6acf1afc7a8"
+    },
+    {
+      "path": "brushes/nylnook-mineral.gih",
+      "bytes": 115222,
+      "sha256": "3699fe187e5ebcaaa03b3957512817cd95b5cd07c41aab7e953abdc27753e0cd",
+      "gitBlobSha": "0702e91a846404218ef2b115d7616f054537e894"
+    },
+    {
+      "path": "brushes/nylnook-paint-texture.png",
+      "bytes": 119161,
+      "sha256": "4406383abd827b03e38d339468446babee81b8585cf9aabf4098b7b42982099f",
+      "gitBlobSha": "862b65f4445eb2879643845cded66f2a1ec08e36"
+    },
+    {
+      "path": "brushes/nylnook-paint.png",
+      "bytes": 46795,
+      "sha256": "a947b1bc1d43eefa233a46595aa256a57b2056120266d31a583a2fb7ff535f1d",
+      "gitBlobSha": "fb277abbab20575ee6427ced6e8bc85ab84212d6"
+    },
+    {
+      "path": "brushes/nylnook-pointy-triangle.png",
+      "bytes": 2639,
+      "sha256": "0089d207d1c598551e472a2135dae2b4ca74d254fe2d817b7bc3d9353ccbce3a",
+      "gitBlobSha": "7b7110a142e952d6a2ce3966c9ef94fd97c7a348"
+    },
+    {
+      "path": "brushes/nylnook-spray.png",
+      "bytes": 53990,
+      "sha256": "b06121ba6ce645fe0183abeba762cd84f3ec8c82adfd6499bdafe92c413842fc",
+      "gitBlobSha": "74665dcecece18a33d67cb3c2c6b2ec953e61b37"
+    },
+    {
+      "path": "paintoppresets/Nylnook Aboriginal Dots.kpp",
+      "bytes": 36567,
+      "sha256": "a0c9be302d4ae949cb31c888ab8ed7a61eaa0e84cfcacc5a5ec220a39405a6ce",
+      "gitBlobSha": "4f42995d4c8752cce17aa37a3095d5fd98c54e88"
+    },
+    {
+      "path": "paintoppresets/Nylnook Airbrush G.kpp",
+      "bytes": 27003,
+      "sha256": "160acc685d139c559ac8ac92d5b01f350bbbb6f3a5fa8002d577c5415ee01e2d",
+      "gitBlobSha": "a0f9044fb172b63583add3fb6ccdfea735ef9647"
+    },
+    {
+      "path": "paintoppresets/Nylnook Airbrush.kpp",
+      "bytes": 28085,
+      "sha256": "e5d0cc1e8e5992aa710aea79a3ebe478808cd2ac836097fd2f8f0971006453b1",
+      "gitBlobSha": "8aa1c26354e49149bd017e8809158504251c758f"
+    },
+    {
+      "path": "paintoppresets/Nylnook Basic Fill.kpp",
+      "bytes": 26223,
+      "sha256": "749bd3a6c3ac37fe3c5d9081be1818e096ba85f508d6e5549a38a9ade0c0611d",
+      "gitBlobSha": "5b4612daff56862bad59a035d921ee457ae7dbd8"
+    },
+    {
+      "path": "paintoppresets/Nylnook Basic Rotation G.kpp",
+      "bytes": 42502,
+      "sha256": "75ddb94b5cf310f12a843dc218c89b8aa78d46487281b97946aca62d00532bc7",
+      "gitBlobSha": "801b83f9de7acde8c2c8c08c83fc4d9cc102efbc"
+    },
+    {
+      "path": "paintoppresets/Nylnook Basic Rotation.kpp",
+      "bytes": 29919,
+      "sha256": "6c9067c71e954b638dac3c4374b8e66aaf3abfa978a20246cd5ac36c79958579",
+      "gitBlobSha": "7ee8382562fcdd757bbffa32ee43d2170b370116"
+    },
+    {
+      "path": "paintoppresets/Nylnook Basic.kpp",
+      "bytes": 24395,
+      "sha256": "e240c687e07844295fef1b061e61e019fe57f5f9b626f88f905d4f04b5869d7f",
+      "gitBlobSha": "b7bf29d0f1c3ce039b8086cdcb0beef730c57b9b"
+    },
+    {
+      "path": "paintoppresets/Nylnook Block & Mix G.kpp",
+      "bytes": 48332,
+      "sha256": "9065a3a99d0d87805fd128f7f8ddae4ad76414add240913efa2767ebd7df633f",
+      "gitBlobSha": "26b8f67e7e0ae2ac096654e962c74863c0a4747d"
+    },
+    {
+      "path": "paintoppresets/Nylnook Block & Mix.kpp",
+      "bytes": 34775,
+      "sha256": "f3a3e728be82806e996853aa5e7c736ec8f88624a265c19498015066df0f8376",
+      "gitBlobSha": "f1df3323fbdc2d1f8c70b5e1d69e5e9b42f99fd4"
+    },
+    {
+      "path": "paintoppresets/Nylnook Clone Tool.kpp",
+      "bytes": 40380,
+      "sha256": "25bda7d1db5bb5a99054ff242d256402c7f7970db4cdb321785853a51accfc02",
+      "gitBlobSha": "b6bfb76c980b9a72f706ca148101a6d4cea14122"
+    },
+    {
+      "path": "paintoppresets/Nylnook Erase Hard.kpp",
+      "bytes": 32173,
+      "sha256": "eac6999d9c0aaa6376176d18d4cf636ac2793b5c5b7e7bf6455e7a65310fa18b",
+      "gitBlobSha": "b48f5a78978746c8f9ff97673b7420c08b383b18"
+    },
+    {
+      "path": "paintoppresets/Nylnook Erase Soft.kpp",
+      "bytes": 33493,
+      "sha256": "73cbcad72a384780bc17adeaeaac4570f97514a252a05b0f7ba5ba7d812b294f",
+      "gitBlobSha": "2bb715e4a4834856c291deca45d8f87ea4cc82b7"
+    },
+    {
+      "path": "paintoppresets/Nylnook Fill or Erase Shape.kpp",
+      "bytes": 29914,
+      "sha256": "00e4d1ce481b5ee850f01bcfa7f233ddd8ed9bfe4ff35608ff2ff0264948de55",
+      "gitBlobSha": "c7a217466518f2e1db1b9c5ae6f205796f1e56b7"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Ball.kpp",
+      "bytes": 29721,
+      "sha256": "ea1c1ea22b6af9aa047908d454ba9d8af155a091eb5b7c68fb17288c2ec1f9b2",
+      "gitBlobSha": "1fc2b0b6c2a2122626edbd1cfb8c4779d0d2b6f6"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Detail.kpp",
+      "bytes": 46365,
+      "sha256": "52d8f62964655da8d0ee08f632273228cbdac98784e34752de73175623b98bd3",
+      "gitBlobSha": "291eee82b5cdd24df6e9f628ccf92bc02c08c24c"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Dotted.kpp",
+      "bytes": 36435,
+      "sha256": "3cf4d8dc0cf42b0bcb16068287b7d9aff2ff00d26d448d810edb0ef7b1edfcd8",
+      "gitBlobSha": "e7730c86c81461ece80069e554bf81991b5b5e77"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Large Charlie G.kpp",
+      "bytes": 41964,
+      "sha256": "cd8d5f01508b226a697178311647fda89675e8cd4708c2c67109023ed1ed0d4b",
+      "gitBlobSha": "77309b5f361fbe3dabbbb8b7efb312457b768704"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Large Charlie.kpp",
+      "bytes": 27416,
+      "sha256": "aa7e3aa0dbe51de04b117534fc0be36b6a2f992ccc6d768eda046be8d1fc03a4",
+      "gitBlobSha": "78e12b127dd97643fbc9f430701f614cfa378924"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Particles.kpp",
+      "bytes": 23545,
+      "sha256": "6d7cd94d7039270367e55b8e4200b9a3cd029b922b6b13c5ea455e841e04f6e6",
+      "gitBlobSha": "b04687695ef534efe9b47c12f194c5cd4b1f04b1"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Power Bear Paw G.kpp",
+      "bytes": 40446,
+      "sha256": "6509ec86e252ec862a6aaf47454d3cbcd5ff20eb0a591b08b1cd759f3e6c375a",
+      "gitBlobSha": "c3bdd8648277d972862feb760d77f3821e8e582d"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Power Bear Paw.kpp",
+      "bytes": 25394,
+      "sha256": "b851432a73a5c11b5806872d51110dba529253ad6e5be6c9df6c20678444e488",
+      "gitBlobSha": "5427691fbf6af2c10a0e4847b175704b58991238"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Power Rectangle G.kpp",
+      "bytes": 33955,
+      "sha256": "1d30abe82504c46d42e73ece3dc7b9639f826669fc1d05d2beeaf5caf13172a6",
+      "gitBlobSha": "4162b1b58f810ce8264cd0883dec40654b5c7903"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Power Rectangle.kpp",
+      "bytes": 33234,
+      "sha256": "861abc84b0c2b41f75d98b1df582a5a48a13aa88987576e4e70a2401e31b06c7",
+      "gitBlobSha": "df3ce150ce4f5dad0b62cee47e7fbe3f90a3e9a8"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Power Triangle G.kpp",
+      "bytes": 27557,
+      "sha256": "a4935302eb5c940a9d4d52759e1fabeb494203533f0083669644a88bf9548bab",
+      "gitBlobSha": "54dda13064b18399e22fb22086e31f70f68bfb97"
+    },
+    {
+      "path": "paintoppresets/Nylnook Ink Power Triangle.kpp",
+      "bytes": 27093,
+      "sha256": "ab1b2ea295b64ab0efbbff78c961e94ef21977ca78fad6b0b8cc235a870ecb8f",
+      "gitBlobSha": "9fb75657ba25bbbc033df527a23ab792d809f78f"
+    },
+    {
+      "path": "paintoppresets/Nylnook Paint & Blend G.kpp",
+      "bytes": 27090,
+      "sha256": "317e82f7343287d9cf445d44555e9ad36f096138c9a2514f85c7a81e4834ed0c",
+      "gitBlobSha": "e2e060f8de2a9776c34c7b77324284702d5ee59b"
+    },
+    {
+      "path": "paintoppresets/Nylnook Paint & Blend.kpp",
+      "bytes": 30581,
+      "sha256": "f8e28220be27685ebd581a20224a5fc1fa4d033de969f922e21c8487df24791c",
+      "gitBlobSha": "b788ea36019c4ce700f54b9ee3e1b1c25c746a85"
+    },
+    {
+      "path": "paintoppresets/Nylnook Paint Simple Watercolor.kpp",
+      "bytes": 25950,
+      "sha256": "b40ba1b2d5cbbd201c6f0a967bc64e8d88bfd207c8579c8a12436cdfb22b11b5",
+      "gitBlobSha": "b979fc8d77f4482a4c66ee8abe372f0a84abf8b5"
+    },
+    {
+      "path": "paintoppresets/Nylnook Paint Textured Colors G.kpp",
+      "bytes": 25533,
+      "sha256": "a8d6b239990535bf57c49afbae5d5d79f19f4f282dc465f28867f096ff258131",
+      "gitBlobSha": "97867d5e4927b11df88a533efb99facbc53cbbfe"
+    },
+    {
+      "path": "paintoppresets/Nylnook Paint Textured Colors.kpp",
+      "bytes": 26517,
+      "sha256": "2d53e0faee8a3eb7ded24a900fcb9c13096fa1eecbf4aa133ba2b42dd478a881",
+      "gitBlobSha": "fad74098ecc96e392de7b71ac3ffd8e3b6a302a7"
+    },
+    {
+      "path": "paintoppresets/Nylnook Pencil.kpp",
+      "bytes": 24230,
+      "sha256": "e0ad9c96ad8f92b6e56b22744c17ec43bd6cc386d4ca83f09bcd775a6bdc41c6",
+      "gitBlobSha": "64f7c28a88a63d9673668227ace19c8470b10be8"
+    },
+    {
+      "path": "paintoppresets/Nylnook Poska Round.kpp",
+      "bytes": 23366,
+      "sha256": "6cf9e8603a86b9006700130761ae8a408d4109558fb040bd5126d469c782c786",
+      "gitBlobSha": "f69b25490ab9b96e8011cc8312e8e518b6dfef33"
+    },
+    {
+      "path": "paintoppresets/Nylnook Poska Square G.kpp",
+      "bytes": 41889,
+      "sha256": "7e6f7a44bde93c9fd8eac3c8acc9338c102577ccc5921866e9d6a00fffbe2b9c",
+      "gitBlobSha": "776af178901c08e2c1fa64357f05833c6df24381"
+    },
+    {
+      "path": "paintoppresets/Nylnook Poska Square.kpp",
+      "bytes": 26511,
+      "sha256": "fa41db672f9cb3e5c2d9914336048598d8ca59e7c3ee585723eb2d1d001a9d36",
+      "gitBlobSha": "472f97e0624322181a15aac023c40a79139f2e04"
+    },
+    {
+      "path": "paintoppresets/Nylnook Poska Triangle G.kpp",
+      "bytes": 42412,
+      "sha256": "542922112a1788a1d0443f0a85c24b22a2d007c94277cb12f2d857283e0b24cf",
+      "gitBlobSha": "1fe0c0a7ade708ebea5f74f6fbeacd9bff43a65b"
+    },
+    {
+      "path": "paintoppresets/Nylnook Poska Triangle.kpp",
+      "bytes": 27251,
+      "sha256": "20e0d4dd57146bb0b03fd6ceda22e2e03d44e8df5b39fdeb65fd27a9d0f9e08f",
+      "gitBlobSha": "0d1390410422b669184509ddb7bb78d8a2de2e83"
+    }
+  ]
+}

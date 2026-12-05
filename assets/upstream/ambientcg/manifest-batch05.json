@@ -1,0 +1,51 @@
+{
+  "provider": "ambientCG",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://docs.ambientcg.com/license/",
+  "assets": [
+    {
+      "id": "Fabric084",
+      "file": "Fabric084_1K-JPG.zip",
+      "bytes": 9333044,
+      "sha256": "63ab4cd2731ebe2797d3f2ab3a1ab1158668564fdfb1b4f1bd0a9c6f3ae382d9",
+      "archiveMembers": 11,
+      "source": "https://ambientcg.com/view?id=Fabric084",
+      "download": "https://ambientcg.com/get?file=Fabric084_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Fabric087",
+      "file": "Fabric087_1K-JPG.zip",
+      "bytes": 10132372,
+      "sha256": "0e404e88ccd24e8c9316cff0c14340b2a8f1c4727c3ddee14826335e5a7fd243",
+      "archiveMembers": 11,
+      "source": "https://ambientcg.com/view?id=Fabric087",
+      "download": "https://ambientcg.com/get?file=Fabric087_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Fabric060",
+      "file": "Fabric060_1K-JPG.zip",
+      "bytes": 8646092,
+      "sha256": "4928f08c91e48fa61bb2d0d1fd4195a7bb21feefe2466120356cc0c912ae0f6a",
+      "archiveMembers": 11,
+      "source": "https://ambientcg.com/view?id=Fabric060",
+      "download": "https://ambientcg.com/get?file=Fabric060_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    },
+    {
+      "id": "Fabric082A",
+      "file": "Fabric082A_1K-JPG.zip",
+      "bytes": 5156029,
+      "sha256": "d9d2688fee6cd78733df349befffad23ee283b71747cb02fc03f514044235511",
+      "archiveMembers": 11,
+      "source": "https://ambientcg.com/view?id=Fabric082A",
+      "download": "https://ambientcg.com/get?file=Fabric082A_1K-JPG.zip",
+      "license": "CC0-1.0",
+      "status": "downloaded"
+    }
+  ]
+}
