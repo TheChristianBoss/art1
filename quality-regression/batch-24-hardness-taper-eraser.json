@@ -1,0 +1,2218 @@
+{
+  "schemaVersion": 1,
+  "origin": "Original CG Art Studio regression fixtures",
+  "scope": "Reference contracts only; not application execution results.",
+  "interpretation": {
+    "hardness": "Idealized radial coverage before raster antialiasing: solid inner disk, linear falloff, zero at and beyond outer radius. Hardness 1 is a hard disk with exclusive outer boundary.",
+    "diameter": "Linear pressure-to-diameter mapping, not a claim about existing presets.",
+    "taper": "Symmetric linear distance-based taper, no pressure or velocity dynamics.",
+    "erase": "Porter-Duff destination-out alpha, independent of RGB; no quantization.",
+    "texture-alpha": "Multiplicative independent coverage and opacity factors; single dab, not capped stroke accumulation."
+  },
+  "tolerance": 1e-9,
+  "counts": {
+    "hardness": 40,
+    "diameter": 42,
+    "taper": 44,
+    "erase": 30,
+    "texture-alpha": 75
+  },
+  "cases": [
+    {
+      "category": "hardness",
+      "id": "hardness-0-0",
+      "input": {
+        "hardness": 0,
+        "normalizedRadius": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0-0.125",
+      "input": {
+        "hardness": 0,
+        "normalizedRadius": 0.125
+      },
+      "expected": 0.875
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0-0.25",
+      "input": {
+        "hardness": 0,
+        "normalizedRadius": 0.25
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0-0.5",
+      "input": {
+        "hardness": 0,
+        "normalizedRadius": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0-0.75",
+      "input": {
+        "hardness": 0,
+        "normalizedRadius": 0.75
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0-0.875",
+      "input": {
+        "hardness": 0,
+        "normalizedRadius": 0.875
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0-1",
+      "input": {
+        "hardness": 0,
+        "normalizedRadius": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0-1.25",
+      "input": {
+        "hardness": 0,
+        "normalizedRadius": 1.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.25-0",
+      "input": {
+        "hardness": 0.25,
+        "normalizedRadius": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.25-0.125",
+      "input": {
+        "hardness": 0.25,
+        "normalizedRadius": 0.125
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.25-0.25",
+      "input": {
+        "hardness": 0.25,
+        "normalizedRadius": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.25-0.5",
+      "input": {
+        "hardness": 0.25,
+        "normalizedRadius": 0.5
+      },
+      "expected": 0.6666666666666666
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.25-0.75",
+      "input": {
+        "hardness": 0.25,
+        "normalizedRadius": 0.75
+      },
+      "expected": 0.3333333333333333
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.25-0.875",
+      "input": {
+        "hardness": 0.25,
+        "normalizedRadius": 0.875
+      },
+      "expected": 0.16666666666666666
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.25-1",
+      "input": {
+        "hardness": 0.25,
+        "normalizedRadius": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.25-1.25",
+      "input": {
+        "hardness": 0.25,
+        "normalizedRadius": 1.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.5-0",
+      "input": {
+        "hardness": 0.5,
+        "normalizedRadius": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.5-0.125",
+      "input": {
+        "hardness": 0.5,
+        "normalizedRadius": 0.125
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.5-0.25",
+      "input": {
+        "hardness": 0.5,
+        "normalizedRadius": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.5-0.5",
+      "input": {
+        "hardness": 0.5,
+        "normalizedRadius": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.5-0.75",
+      "input": {
+        "hardness": 0.5,
+        "normalizedRadius": 0.75
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.5-0.875",
+      "input": {
+        "hardness": 0.5,
+        "normalizedRadius": 0.875
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.5-1",
+      "input": {
+        "hardness": 0.5,
+        "normalizedRadius": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.5-1.25",
+      "input": {
+        "hardness": 0.5,
+        "normalizedRadius": 1.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.75-0",
+      "input": {
+        "hardness": 0.75,
+        "normalizedRadius": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.75-0.125",
+      "input": {
+        "hardness": 0.75,
+        "normalizedRadius": 0.125
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.75-0.25",
+      "input": {
+        "hardness": 0.75,
+        "normalizedRadius": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.75-0.5",
+      "input": {
+        "hardness": 0.75,
+        "normalizedRadius": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.75-0.75",
+      "input": {
+        "hardness": 0.75,
+        "normalizedRadius": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.75-0.875",
+      "input": {
+        "hardness": 0.75,
+        "normalizedRadius": 0.875
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.75-1",
+      "input": {
+        "hardness": 0.75,
+        "normalizedRadius": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-0.75-1.25",
+      "input": {
+        "hardness": 0.75,
+        "normalizedRadius": 1.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-1-0",
+      "input": {
+        "hardness": 1,
+        "normalizedRadius": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-1-0.125",
+      "input": {
+        "hardness": 1,
+        "normalizedRadius": 0.125
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-1-0.25",
+      "input": {
+        "hardness": 1,
+        "normalizedRadius": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-1-0.5",
+      "input": {
+        "hardness": 1,
+        "normalizedRadius": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-1-0.75",
+      "input": {
+        "hardness": 1,
+        "normalizedRadius": 0.75
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-1-0.875",
+      "input": {
+        "hardness": 1,
+        "normalizedRadius": 0.875
+      },
+      "expected": 1
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-1-1",
+      "input": {
+        "hardness": 1,
+        "normalizedRadius": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "hardness",
+      "id": "hardness-1-1.25",
+      "input": {
+        "hardness": 1,
+        "normalizedRadius": 1.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0-0-8",
+      "input": {
+        "pressure": 0,
+        "minDiameter": 0,
+        "maxDiameter": 8
+      },
+      "expected": 0
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0-0-32",
+      "input": {
+        "pressure": 0,
+        "minDiameter": 0,
+        "maxDiameter": 32
+      },
+      "expected": 0
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0-1-8",
+      "input": {
+        "pressure": 0,
+        "minDiameter": 1,
+        "maxDiameter": 8
+      },
+      "expected": 1
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0-1-32",
+      "input": {
+        "pressure": 0,
+        "minDiameter": 1,
+        "maxDiameter": 32
+      },
+      "expected": 1
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0-4-8",
+      "input": {
+        "pressure": 0,
+        "minDiameter": 4,
+        "maxDiameter": 8
+      },
+      "expected": 4
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0-4-32",
+      "input": {
+        "pressure": 0,
+        "minDiameter": 4,
+        "maxDiameter": 32
+      },
+      "expected": 4
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.1-0-8",
+      "input": {
+        "pressure": 0.1,
+        "minDiameter": 0,
+        "maxDiameter": 8
+      },
+      "expected": 0.8
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.1-0-32",
+      "input": {
+        "pressure": 0.1,
+        "minDiameter": 0,
+        "maxDiameter": 32
+      },
+      "expected": 3.2
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.1-1-8",
+      "input": {
+        "pressure": 0.1,
+        "minDiameter": 1,
+        "maxDiameter": 8
+      },
+      "expected": 1.7000000000000002
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.1-1-32",
+      "input": {
+        "pressure": 0.1,
+        "minDiameter": 1,
+        "maxDiameter": 32
+      },
+      "expected": 4.1
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.1-4-8",
+      "input": {
+        "pressure": 0.1,
+        "minDiameter": 4,
+        "maxDiameter": 8
+      },
+      "expected": 4.4
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.1-4-32",
+      "input": {
+        "pressure": 0.1,
+        "minDiameter": 4,
+        "maxDiameter": 32
+      },
+      "expected": 6.800000000000001
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.25-0-8",
+      "input": {
+        "pressure": 0.25,
+        "minDiameter": 0,
+        "maxDiameter": 8
+      },
+      "expected": 2
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.25-0-32",
+      "input": {
+        "pressure": 0.25,
+        "minDiameter": 0,
+        "maxDiameter": 32
+      },
+      "expected": 8
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.25-1-8",
+      "input": {
+        "pressure": 0.25,
+        "minDiameter": 1,
+        "maxDiameter": 8
+      },
+      "expected": 2.75
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.25-1-32",
+      "input": {
+        "pressure": 0.25,
+        "minDiameter": 1,
+        "maxDiameter": 32
+      },
+      "expected": 8.75
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.25-4-8",
+      "input": {
+        "pressure": 0.25,
+        "minDiameter": 4,
+        "maxDiameter": 8
+      },
+      "expected": 5
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.25-4-32",
+      "input": {
+        "pressure": 0.25,
+        "minDiameter": 4,
+        "maxDiameter": 32
+      },
+      "expected": 11
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.5-0-8",
+      "input": {
+        "pressure": 0.5,
+        "minDiameter": 0,
+        "maxDiameter": 8
+      },
+      "expected": 4
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.5-0-32",
+      "input": {
+        "pressure": 0.5,
+        "minDiameter": 0,
+        "maxDiameter": 32
+      },
+      "expected": 16
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.5-1-8",
+      "input": {
+        "pressure": 0.5,
+        "minDiameter": 1,
+        "maxDiameter": 8
+      },
+      "expected": 4.5
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.5-1-32",
+      "input": {
+        "pressure": 0.5,
+        "minDiameter": 1,
+        "maxDiameter": 32
+      },
+      "expected": 16.5
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.5-4-8",
+      "input": {
+        "pressure": 0.5,
+        "minDiameter": 4,
+        "maxDiameter": 8
+      },
+      "expected": 6
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.5-4-32",
+      "input": {
+        "pressure": 0.5,
+        "minDiameter": 4,
+        "maxDiameter": 32
+      },
+      "expected": 18
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.75-0-8",
+      "input": {
+        "pressure": 0.75,
+        "minDiameter": 0,
+        "maxDiameter": 8
+      },
+      "expected": 6
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.75-0-32",
+      "input": {
+        "pressure": 0.75,
+        "minDiameter": 0,
+        "maxDiameter": 32
+      },
+      "expected": 24
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.75-1-8",
+      "input": {
+        "pressure": 0.75,
+        "minDiameter": 1,
+        "maxDiameter": 8
+      },
+      "expected": 6.25
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.75-1-32",
+      "input": {
+        "pressure": 0.75,
+        "minDiameter": 1,
+        "maxDiameter": 32
+      },
+      "expected": 24.25
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.75-4-8",
+      "input": {
+        "pressure": 0.75,
+        "minDiameter": 4,
+        "maxDiameter": 8
+      },
+      "expected": 7
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.75-4-32",
+      "input": {
+        "pressure": 0.75,
+        "minDiameter": 4,
+        "maxDiameter": 32
+      },
+      "expected": 25
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.9-0-8",
+      "input": {
+        "pressure": 0.9,
+        "minDiameter": 0,
+        "maxDiameter": 8
+      },
+      "expected": 7.2
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.9-0-32",
+      "input": {
+        "pressure": 0.9,
+        "minDiameter": 0,
+        "maxDiameter": 32
+      },
+      "expected": 28.8
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.9-1-8",
+      "input": {
+        "pressure": 0.9,
+        "minDiameter": 1,
+        "maxDiameter": 8
+      },
+      "expected": 7.3
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.9-1-32",
+      "input": {
+        "pressure": 0.9,
+        "minDiameter": 1,
+        "maxDiameter": 32
+      },
+      "expected": 28.900000000000002
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.9-4-8",
+      "input": {
+        "pressure": 0.9,
+        "minDiameter": 4,
+        "maxDiameter": 8
+      },
+      "expected": 7.6
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-0.9-4-32",
+      "input": {
+        "pressure": 0.9,
+        "minDiameter": 4,
+        "maxDiameter": 32
+      },
+      "expected": 29.2
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-1-0-8",
+      "input": {
+        "pressure": 1,
+        "minDiameter": 0,
+        "maxDiameter": 8
+      },
+      "expected": 8
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-1-0-32",
+      "input": {
+        "pressure": 1,
+        "minDiameter": 0,
+        "maxDiameter": 32
+      },
+      "expected": 32
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-1-1-8",
+      "input": {
+        "pressure": 1,
+        "minDiameter": 1,
+        "maxDiameter": 8
+      },
+      "expected": 8
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-1-1-32",
+      "input": {
+        "pressure": 1,
+        "minDiameter": 1,
+        "maxDiameter": 32
+      },
+      "expected": 32
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-1-4-8",
+      "input": {
+        "pressure": 1,
+        "minDiameter": 4,
+        "maxDiameter": 8
+      },
+      "expected": 8
+    },
+    {
+      "category": "diameter",
+      "id": "diameter-1-4-32",
+      "input": {
+        "pressure": 1,
+        "minDiameter": 4,
+        "maxDiameter": 32
+      },
+      "expected": 32
+    },
+    {
+      "category": "taper",
+      "id": "taper-0-0.1",
+      "input": {
+        "normalizedDistance": 0,
+        "rampLength": 0.1
+      },
+      "expected": 0
+    },
+    {
+      "category": "taper",
+      "id": "taper-0-0.2",
+      "input": {
+        "normalizedDistance": 0,
+        "rampLength": 0.2
+      },
+      "expected": 0
+    },
+    {
+      "category": "taper",
+      "id": "taper-0-0.25",
+      "input": {
+        "normalizedDistance": 0,
+        "rampLength": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "taper",
+      "id": "taper-0-0.5",
+      "input": {
+        "normalizedDistance": 0,
+        "rampLength": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.05-0.1",
+      "input": {
+        "normalizedDistance": 0.05,
+        "rampLength": 0.1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.05-0.2",
+      "input": {
+        "normalizedDistance": 0.05,
+        "rampLength": 0.2
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.05-0.25",
+      "input": {
+        "normalizedDistance": 0.05,
+        "rampLength": 0.25
+      },
+      "expected": 0.2
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.05-0.5",
+      "input": {
+        "normalizedDistance": 0.05,
+        "rampLength": 0.5
+      },
+      "expected": 0.1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.1-0.1",
+      "input": {
+        "normalizedDistance": 0.1,
+        "rampLength": 0.1
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.1-0.2",
+      "input": {
+        "normalizedDistance": 0.1,
+        "rampLength": 0.2
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.1-0.25",
+      "input": {
+        "normalizedDistance": 0.1,
+        "rampLength": 0.25
+      },
+      "expected": 0.4
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.1-0.5",
+      "input": {
+        "normalizedDistance": 0.1,
+        "rampLength": 0.5
+      },
+      "expected": 0.2
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.2-0.1",
+      "input": {
+        "normalizedDistance": 0.2,
+        "rampLength": 0.1
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.2-0.2",
+      "input": {
+        "normalizedDistance": 0.2,
+        "rampLength": 0.2
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.2-0.25",
+      "input": {
+        "normalizedDistance": 0.2,
+        "rampLength": 0.25
+      },
+      "expected": 0.8
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.2-0.5",
+      "input": {
+        "normalizedDistance": 0.2,
+        "rampLength": 0.5
+      },
+      "expected": 0.4
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.25-0.1",
+      "input": {
+        "normalizedDistance": 0.25,
+        "rampLength": 0.1
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.25-0.2",
+      "input": {
+        "normalizedDistance": 0.25,
+        "rampLength": 0.2
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.25-0.25",
+      "input": {
+        "normalizedDistance": 0.25,
+        "rampLength": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.25-0.5",
+      "input": {
+        "normalizedDistance": 0.25,
+        "rampLength": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.5-0.1",
+      "input": {
+        "normalizedDistance": 0.5,
+        "rampLength": 0.1
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.5-0.2",
+      "input": {
+        "normalizedDistance": 0.5,
+        "rampLength": 0.2
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.5-0.25",
+      "input": {
+        "normalizedDistance": 0.5,
+        "rampLength": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.5-0.5",
+      "input": {
+        "normalizedDistance": 0.5,
+        "rampLength": 0.5
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.75-0.1",
+      "input": {
+        "normalizedDistance": 0.75,
+        "rampLength": 0.1
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.75-0.2",
+      "input": {
+        "normalizedDistance": 0.75,
+        "rampLength": 0.2
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.75-0.25",
+      "input": {
+        "normalizedDistance": 0.75,
+        "rampLength": 0.25
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.75-0.5",
+      "input": {
+        "normalizedDistance": 0.75,
+        "rampLength": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.8-0.1",
+      "input": {
+        "normalizedDistance": 0.8,
+        "rampLength": 0.1
+      },
+      "expected": 1
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.8-0.2",
+      "input": {
+        "normalizedDistance": 0.8,
+        "rampLength": 0.2
+      },
+      "expected": 0.9999999999999998
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.8-0.25",
+      "input": {
+        "normalizedDistance": 0.8,
+        "rampLength": 0.25
+      },
+      "expected": 0.7999999999999998
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.8-0.5",
+      "input": {
+        "normalizedDistance": 0.8,
+        "rampLength": 0.5
+      },
+      "expected": 0.3999999999999999
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.9-0.1",
+      "input": {
+        "normalizedDistance": 0.9,
+        "rampLength": 0.1
+      },
+      "expected": 0.9999999999999998
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.9-0.2",
+      "input": {
+        "normalizedDistance": 0.9,
+        "rampLength": 0.2
+      },
+      "expected": 0.4999999999999999
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.9-0.25",
+      "input": {
+        "normalizedDistance": 0.9,
+        "rampLength": 0.25
+      },
+      "expected": 0.3999999999999999
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.9-0.5",
+      "input": {
+        "normalizedDistance": 0.9,
+        "rampLength": 0.5
+      },
+      "expected": 0.19999999999999996
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.95-0.1",
+      "input": {
+        "normalizedDistance": 0.95,
+        "rampLength": 0.1
+      },
+      "expected": 0.5000000000000004
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.95-0.2",
+      "input": {
+        "normalizedDistance": 0.95,
+        "rampLength": 0.2
+      },
+      "expected": 0.2500000000000002
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.95-0.25",
+      "input": {
+        "normalizedDistance": 0.95,
+        "rampLength": 0.25
+      },
+      "expected": 0.20000000000000018
+    },
+    {
+      "category": "taper",
+      "id": "taper-0.95-0.5",
+      "input": {
+        "normalizedDistance": 0.95,
+        "rampLength": 0.5
+      },
+      "expected": 0.10000000000000009
+    },
+    {
+      "category": "taper",
+      "id": "taper-1-0.1",
+      "input": {
+        "normalizedDistance": 1,
+        "rampLength": 0.1
+      },
+      "expected": 0
+    },
+    {
+      "category": "taper",
+      "id": "taper-1-0.2",
+      "input": {
+        "normalizedDistance": 1,
+        "rampLength": 0.2
+      },
+      "expected": 0
+    },
+    {
+      "category": "taper",
+      "id": "taper-1-0.25",
+      "input": {
+        "normalizedDistance": 1,
+        "rampLength": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "taper",
+      "id": "taper-1-0.5",
+      "input": {
+        "normalizedDistance": 1,
+        "rampLength": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "erase",
+      "id": "erase-0-0",
+      "input": {
+        "destinationAlpha": 0,
+        "eraserAlpha": 0
+      },
+      "expected": 0
+    },
+    {
+      "category": "erase",
+      "id": "erase-0-0.25",
+      "input": {
+        "destinationAlpha": 0,
+        "eraserAlpha": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "erase",
+      "id": "erase-0-0.5",
+      "input": {
+        "destinationAlpha": 0,
+        "eraserAlpha": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "erase",
+      "id": "erase-0-0.75",
+      "input": {
+        "destinationAlpha": 0,
+        "eraserAlpha": 0.75
+      },
+      "expected": 0
+    },
+    {
+      "category": "erase",
+      "id": "erase-0-1",
+      "input": {
+        "destinationAlpha": 0,
+        "eraserAlpha": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.1-0",
+      "input": {
+        "destinationAlpha": 0.1,
+        "eraserAlpha": 0
+      },
+      "expected": 0.1
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.1-0.25",
+      "input": {
+        "destinationAlpha": 0.1,
+        "eraserAlpha": 0.25
+      },
+      "expected": 0.07500000000000001
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.1-0.5",
+      "input": {
+        "destinationAlpha": 0.1,
+        "eraserAlpha": 0.5
+      },
+      "expected": 0.05
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.1-0.75",
+      "input": {
+        "destinationAlpha": 0.1,
+        "eraserAlpha": 0.75
+      },
+      "expected": 0.025
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.1-1",
+      "input": {
+        "destinationAlpha": 0.1,
+        "eraserAlpha": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.25-0",
+      "input": {
+        "destinationAlpha": 0.25,
+        "eraserAlpha": 0
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.25-0.25",
+      "input": {
+        "destinationAlpha": 0.25,
+        "eraserAlpha": 0.25
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.25-0.5",
+      "input": {
+        "destinationAlpha": 0.25,
+        "eraserAlpha": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.25-0.75",
+      "input": {
+        "destinationAlpha": 0.25,
+        "eraserAlpha": 0.75
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.25-1",
+      "input": {
+        "destinationAlpha": 0.25,
+        "eraserAlpha": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.5-0",
+      "input": {
+        "destinationAlpha": 0.5,
+        "eraserAlpha": 0
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.5-0.25",
+      "input": {
+        "destinationAlpha": 0.5,
+        "eraserAlpha": 0.25
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.5-0.5",
+      "input": {
+        "destinationAlpha": 0.5,
+        "eraserAlpha": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.5-0.75",
+      "input": {
+        "destinationAlpha": 0.5,
+        "eraserAlpha": 0.75
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.5-1",
+      "input": {
+        "destinationAlpha": 0.5,
+        "eraserAlpha": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.75-0",
+      "input": {
+        "destinationAlpha": 0.75,
+        "eraserAlpha": 0
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.75-0.25",
+      "input": {
+        "destinationAlpha": 0.75,
+        "eraserAlpha": 0.25
+      },
+      "expected": 0.5625
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.75-0.5",
+      "input": {
+        "destinationAlpha": 0.75,
+        "eraserAlpha": 0.5
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.75-0.75",
+      "input": {
+        "destinationAlpha": 0.75,
+        "eraserAlpha": 0.75
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "erase",
+      "id": "erase-0.75-1",
+      "input": {
+        "destinationAlpha": 0.75,
+        "eraserAlpha": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "erase",
+      "id": "erase-1-0",
+      "input": {
+        "destinationAlpha": 1,
+        "eraserAlpha": 0
+      },
+      "expected": 1
+    },
+    {
+      "category": "erase",
+      "id": "erase-1-0.25",
+      "input": {
+        "destinationAlpha": 1,
+        "eraserAlpha": 0.25
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "erase",
+      "id": "erase-1-0.5",
+      "input": {
+        "destinationAlpha": 1,
+        "eraserAlpha": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "erase",
+      "id": "erase-1-0.75",
+      "input": {
+        "destinationAlpha": 1,
+        "eraserAlpha": 0.75
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "erase",
+      "id": "erase-1-1",
+      "input": {
+        "destinationAlpha": 1,
+        "eraserAlpha": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0-0.25",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0,
+        "brushOpacity": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0-0.5",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0,
+        "brushOpacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0-1",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0,
+        "brushOpacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0.25-0.25",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0.25-0.5",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0.25-1",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0.5-0.25",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0.5-0.5",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0.5-1",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0.75-0.25",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0.75-0.5",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-0.75-1",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-1-0.25",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 1,
+        "brushOpacity": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-1-0.5",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 1,
+        "brushOpacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0-1-1",
+      "input": {
+        "textureAlpha": 0,
+        "pressureOpacity": 1,
+        "brushOpacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0-0.25",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0,
+        "brushOpacity": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0-0.5",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0,
+        "brushOpacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0-1",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0,
+        "brushOpacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0.25-0.25",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.015625
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0.25-0.5",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.03125
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0.25-1",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 1
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0.5-0.25",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.03125
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0.5-0.5",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0.5-1",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 1
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0.75-0.25",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.046875
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0.75-0.5",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.09375
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-0.75-1",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 1
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-1-0.25",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 1,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-1-0.5",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 1,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.25-1-1",
+      "input": {
+        "textureAlpha": 0.25,
+        "pressureOpacity": 1,
+        "brushOpacity": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0-0.25",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0,
+        "brushOpacity": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0-0.5",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0,
+        "brushOpacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0-1",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0,
+        "brushOpacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0.25-0.25",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.03125
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0.25-0.5",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0.25-1",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 1
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0.5-0.25",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0.5-0.5",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0.5-1",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0.75-0.25",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.09375
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0.75-0.5",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-0.75-1",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 1
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-1-0.25",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 1,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-1-0.5",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 1,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.5-1-1",
+      "input": {
+        "textureAlpha": 0.5,
+        "pressureOpacity": 1,
+        "brushOpacity": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0-0.25",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0,
+        "brushOpacity": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0-0.5",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0,
+        "brushOpacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0-1",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0,
+        "brushOpacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0.25-0.25",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.046875
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0.25-0.5",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.09375
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0.25-1",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 1
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0.5-0.25",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.09375
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0.5-0.5",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0.5-1",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 1
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0.75-0.25",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.140625
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0.75-0.5",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.28125
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-0.75-1",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 1
+      },
+      "expected": 0.5625
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-1-0.25",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 1,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-1-0.5",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 1,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-0.75-1-1",
+      "input": {
+        "textureAlpha": 0.75,
+        "pressureOpacity": 1,
+        "brushOpacity": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0-0.25",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0,
+        "brushOpacity": 0.25
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0-0.5",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0,
+        "brushOpacity": 0.5
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0-1",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0,
+        "brushOpacity": 1
+      },
+      "expected": 0
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0.25-0.25",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.0625
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0.25-0.5",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0.25-1",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0.25,
+        "brushOpacity": 1
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0.5-0.25",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.125
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0.5-0.5",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0.5-1",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0.5,
+        "brushOpacity": 1
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0.75-0.25",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.1875
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0.75-0.5",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.375
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-0.75-1",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 0.75,
+        "brushOpacity": 1
+      },
+      "expected": 0.75
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-1-0.25",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 1,
+        "brushOpacity": 0.25
+      },
+      "expected": 0.25
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-1-0.5",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 1,
+        "brushOpacity": 0.5
+      },
+      "expected": 0.5
+    },
+    {
+      "category": "texture-alpha",
+      "id": "texture-alpha-1-1-1",
+      "input": {
+        "textureAlpha": 1,
+        "pressureOpacity": 1,
+        "brushOpacity": 1
+      },
+      "expected": 1
+    }
+  ]
+}
